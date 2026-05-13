@@ -1,0 +1,4161 @@
+﻿date,ticker,asset_name,asset_group,close
+2025-05-12,SPX,S&P 500,Global Equity,5195.31
+2025-05-13,SPX,S&P 500,Global Equity,5189.59
+2025-05-14,SPX,S&P 500,Global Equity,5186.61
+2025-05-15,SPX,S&P 500,Global Equity,5217.55
+2025-05-16,SPX,S&P 500,Global Equity,5214.22
+2025-05-19,SPX,S&P 500,Global Equity,5153.92
+2025-05-20,SPX,S&P 500,Global Equity,5169.93
+2025-05-21,SPX,S&P 500,Global Equity,5161.34
+2025-05-22,SPX,S&P 500,Global Equity,5155.0
+2025-05-23,SPX,S&P 500,Global Equity,5162.55
+2025-05-26,SPX,S&P 500,Global Equity,5175.07
+2025-05-27,SPX,S&P 500,Global Equity,5226.32
+2025-05-28,SPX,S&P 500,Global Equity,5257.02
+2025-05-29,SPX,S&P 500,Global Equity,5265.06
+2025-05-30,SPX,S&P 500,Global Equity,5237.5
+2025-06-02,SPX,S&P 500,Global Equity,5198.62
+2025-06-03,SPX,S&P 500,Global Equity,5212.59
+2025-06-04,SPX,S&P 500,Global Equity,5271.1
+2025-06-05,SPX,S&P 500,Global Equity,5276.83
+2025-06-06,SPX,S&P 500,Global Equity,5276.42
+2025-06-09,SPX,S&P 500,Global Equity,5303.02
+2025-06-10,SPX,S&P 500,Global Equity,5245.61
+2025-06-11,SPX,S&P 500,Global Equity,5236.77
+2025-06-12,SPX,S&P 500,Global Equity,5261.63
+2025-06-13,SPX,S&P 500,Global Equity,5302.78
+2025-06-16,SPX,S&P 500,Global Equity,5297.03
+2025-06-17,SPX,S&P 500,Global Equity,5317.46
+2025-06-18,SPX,S&P 500,Global Equity,5332.53
+2025-06-19,SPX,S&P 500,Global Equity,5370.44
+2025-06-20,SPX,S&P 500,Global Equity,5327.17
+2025-06-23,SPX,S&P 500,Global Equity,5355.9
+2025-06-24,SPX,S&P 500,Global Equity,5295.53
+2025-06-25,SPX,S&P 500,Global Equity,5188.97
+2025-06-26,SPX,S&P 500,Global Equity,5168.08
+2025-06-27,SPX,S&P 500,Global Equity,5134.45
+2025-06-30,SPX,S&P 500,Global Equity,5174.59
+2025-07-01,SPX,S&P 500,Global Equity,5206.2
+2025-07-02,SPX,S&P 500,Global Equity,5159.49
+2025-07-03,SPX,S&P 500,Global Equity,5198.41
+2025-07-04,SPX,S&P 500,Global Equity,5160.62
+2025-07-07,SPX,S&P 500,Global Equity,5160.81
+2025-07-08,SPX,S&P 500,Global Equity,5152.32
+2025-07-09,SPX,S&P 500,Global Equity,5160.56
+2025-07-10,SPX,S&P 500,Global Equity,5197.76
+2025-07-11,SPX,S&P 500,Global Equity,5227.61
+2025-07-14,SPX,S&P 500,Global Equity,5245.43
+2025-07-15,SPX,S&P 500,Global Equity,5275.75
+2025-07-16,SPX,S&P 500,Global Equity,5298.87
+2025-07-17,SPX,S&P 500,Global Equity,5275.07
+2025-07-18,SPX,S&P 500,Global Equity,5247.4
+2025-07-21,SPX,S&P 500,Global Equity,5230.11
+2025-07-22,SPX,S&P 500,Global Equity,5253.26
+2025-07-23,SPX,S&P 500,Global Equity,5244.85
+2025-07-24,SPX,S&P 500,Global Equity,5344.78
+2025-07-25,SPX,S&P 500,Global Equity,5311.54
+2025-07-28,SPX,S&P 500,Global Equity,5266.45
+2025-07-29,SPX,S&P 500,Global Equity,5300.24
+2025-07-30,SPX,S&P 500,Global Equity,5361.77
+2025-07-31,SPX,S&P 500,Global Equity,5384.54
+2025-08-01,SPX,S&P 500,Global Equity,5421.46
+2025-08-04,SPX,S&P 500,Global Equity,5484.05
+2025-08-05,SPX,S&P 500,Global Equity,5480.49
+2025-08-06,SPX,S&P 500,Global Equity,5418.5
+2025-08-07,SPX,S&P 500,Global Equity,5395.64
+2025-08-08,SPX,S&P 500,Global Equity,5436.82
+2025-08-11,SPX,S&P 500,Global Equity,5373.91
+2025-08-12,SPX,S&P 500,Global Equity,5375.08
+2025-08-13,SPX,S&P 500,Global Equity,5385.55
+2025-08-14,SPX,S&P 500,Global Equity,5371.38
+2025-08-15,SPX,S&P 500,Global Equity,5401.76
+2025-08-18,SPX,S&P 500,Global Equity,5426.0
+2025-08-19,SPX,S&P 500,Global Equity,5525.79
+2025-08-20,SPX,S&P 500,Global Equity,5552.07
+2025-08-21,SPX,S&P 500,Global Equity,5523.75
+2025-08-22,SPX,S&P 500,Global Equity,5497.57
+2025-08-25,SPX,S&P 500,Global Equity,5459.55
+2025-08-26,SPX,S&P 500,Global Equity,5499.62
+2025-08-27,SPX,S&P 500,Global Equity,5473.06
+2025-08-28,SPX,S&P 500,Global Equity,5468.3
+2025-08-29,SPX,S&P 500,Global Equity,5499.34
+2025-09-01,SPX,S&P 500,Global Equity,5465.7
+2025-09-02,SPX,S&P 500,Global Equity,5451.02
+2025-09-03,SPX,S&P 500,Global Equity,5368.86
+2025-09-04,SPX,S&P 500,Global Equity,5320.5
+2025-09-05,SPX,S&P 500,Global Equity,5294.48
+2025-09-08,SPX,S&P 500,Global Equity,5310.24
+2025-09-09,SPX,S&P 500,Global Equity,5359.09
+2025-09-10,SPX,S&P 500,Global Equity,5356.44
+2025-09-11,SPX,S&P 500,Global Equity,5365.82
+2025-09-12,SPX,S&P 500,Global Equity,5371.24
+2025-09-15,SPX,S&P 500,Global Equity,5416.1
+2025-09-16,SPX,S&P 500,Global Equity,5453.1
+2025-09-17,SPX,S&P 500,Global Equity,5463.39
+2025-09-18,SPX,S&P 500,Global Equity,5417.63
+2025-09-19,SPX,S&P 500,Global Equity,5455.3
+2025-09-22,SPX,S&P 500,Global Equity,5470.53
+2025-09-23,SPX,S&P 500,Global Equity,5522.92
+2025-09-24,SPX,S&P 500,Global Equity,5520.4
+2025-09-25,SPX,S&P 500,Global Equity,5605.57
+2025-09-26,SPX,S&P 500,Global Equity,5588.5
+2025-09-29,SPX,S&P 500,Global Equity,5658.89
+2025-09-30,SPX,S&P 500,Global Equity,5663.4
+2025-10-01,SPX,S&P 500,Global Equity,5639.46
+2025-10-02,SPX,S&P 500,Global Equity,5588.16
+2025-10-03,SPX,S&P 500,Global Equity,5581.18
+2025-10-06,SPX,S&P 500,Global Equity,5644.67
+2025-10-07,SPX,S&P 500,Global Equity,5681.65
+2025-10-08,SPX,S&P 500,Global Equity,5713.25
+2025-10-09,SPX,S&P 500,Global Equity,5605.13
+2025-10-10,SPX,S&P 500,Global Equity,5637.65
+2025-10-13,SPX,S&P 500,Global Equity,5663.55
+2025-10-14,SPX,S&P 500,Global Equity,5639.66
+2025-10-15,SPX,S&P 500,Global Equity,5612.55
+2025-10-16,SPX,S&P 500,Global Equity,5613.83
+2025-10-17,SPX,S&P 500,Global Equity,5692.87
+2025-10-20,SPX,S&P 500,Global Equity,5646.6
+2025-10-21,SPX,S&P 500,Global Equity,5629.23
+2025-10-22,SPX,S&P 500,Global Equity,5692.69
+2025-10-23,SPX,S&P 500,Global Equity,5674.72
+2025-10-24,SPX,S&P 500,Global Equity,5660.7
+2025-10-27,SPX,S&P 500,Global Equity,5667.81
+2025-10-28,SPX,S&P 500,Global Equity,5614.39
+2025-10-29,SPX,S&P 500,Global Equity,5627.27
+2025-10-30,SPX,S&P 500,Global Equity,5575.99
+2025-10-31,SPX,S&P 500,Global Equity,5618.77
+2025-11-03,SPX,S&P 500,Global Equity,5622.39
+2025-11-04,SPX,S&P 500,Global Equity,5728.72
+2025-11-05,SPX,S&P 500,Global Equity,5745.42
+2025-11-06,SPX,S&P 500,Global Equity,5812.17
+2025-11-07,SPX,S&P 500,Global Equity,5755.72
+2025-11-10,SPX,S&P 500,Global Equity,5754.32
+2025-11-11,SPX,S&P 500,Global Equity,5773.53
+2025-11-12,SPX,S&P 500,Global Equity,5858.61
+2025-11-13,SPX,S&P 500,Global Equity,5784.44
+2025-11-14,SPX,S&P 500,Global Equity,5834.91
+2025-11-17,SPX,S&P 500,Global Equity,5867.25
+2025-11-18,SPX,S&P 500,Global Equity,5944.07
+2025-11-19,SPX,S&P 500,Global Equity,5982.89
+2025-11-20,SPX,S&P 500,Global Equity,5990.4
+2025-11-21,SPX,S&P 500,Global Equity,5970.47
+2025-11-24,SPX,S&P 500,Global Equity,5915.91
+2025-11-25,SPX,S&P 500,Global Equity,5930.19
+2025-11-26,SPX,S&P 500,Global Equity,5926.13
+2025-11-27,SPX,S&P 500,Global Equity,6026.94
+2025-11-28,SPX,S&P 500,Global Equity,6002.56
+2025-12-01,SPX,S&P 500,Global Equity,6022.97
+2025-12-02,SPX,S&P 500,Global Equity,5952.37
+2025-12-03,SPX,S&P 500,Global Equity,5938.43
+2025-12-04,SPX,S&P 500,Global Equity,5955.64
+2025-12-05,SPX,S&P 500,Global Equity,5999.65
+2025-12-08,SPX,S&P 500,Global Equity,6073.85
+2025-12-09,SPX,S&P 500,Global Equity,6076.36
+2025-12-10,SPX,S&P 500,Global Equity,6026.59
+2025-12-11,SPX,S&P 500,Global Equity,6053.06
+2025-12-12,SPX,S&P 500,Global Equity,6082.38
+2025-12-15,SPX,S&P 500,Global Equity,6110.48
+2025-12-16,SPX,S&P 500,Global Equity,6080.3
+2025-12-17,SPX,S&P 500,Global Equity,6139.3
+2025-12-18,SPX,S&P 500,Global Equity,6147.38
+2025-12-19,SPX,S&P 500,Global Equity,6185.39
+2025-12-22,SPX,S&P 500,Global Equity,6251.87
+2025-12-23,SPX,S&P 500,Global Equity,6285.64
+2025-12-24,SPX,S&P 500,Global Equity,6303.17
+2025-12-25,SPX,S&P 500,Global Equity,6414.67
+2025-12-26,SPX,S&P 500,Global Equity,6429.97
+2025-12-29,SPX,S&P 500,Global Equity,6417.34
+2025-12-30,SPX,S&P 500,Global Equity,6425.46
+2025-12-31,SPX,S&P 500,Global Equity,6503.85
+2026-01-01,SPX,S&P 500,Global Equity,6512.01
+2026-01-02,SPX,S&P 500,Global Equity,6540.84
+2026-01-05,SPX,S&P 500,Global Equity,6604.97
+2026-01-06,SPX,S&P 500,Global Equity,6579.22
+2026-01-07,SPX,S&P 500,Global Equity,6489.47
+2026-01-08,SPX,S&P 500,Global Equity,6505.92
+2026-01-09,SPX,S&P 500,Global Equity,6518.57
+2026-01-12,SPX,S&P 500,Global Equity,6487.34
+2026-01-13,SPX,S&P 500,Global Equity,6532.83
+2026-01-14,SPX,S&P 500,Global Equity,6564.66
+2026-01-15,SPX,S&P 500,Global Equity,6512.28
+2026-01-16,SPX,S&P 500,Global Equity,6538.97
+2026-01-19,SPX,S&P 500,Global Equity,6528.21
+2026-01-20,SPX,S&P 500,Global Equity,6450.08
+2026-01-21,SPX,S&P 500,Global Equity,6472.61
+2026-01-22,SPX,S&P 500,Global Equity,6469.26
+2026-01-23,SPX,S&P 500,Global Equity,6429.53
+2026-01-26,SPX,S&P 500,Global Equity,6455.13
+2026-01-27,SPX,S&P 500,Global Equity,6478.9
+2026-01-28,SPX,S&P 500,Global Equity,6447.39
+2026-01-29,SPX,S&P 500,Global Equity,6466.36
+2026-01-30,SPX,S&P 500,Global Equity,6517.07
+2026-02-02,SPX,S&P 500,Global Equity,6471.49
+2026-02-03,SPX,S&P 500,Global Equity,6482.75
+2026-02-04,SPX,S&P 500,Global Equity,6474.35
+2026-02-05,SPX,S&P 500,Global Equity,6583.13
+2026-02-06,SPX,S&P 500,Global Equity,6476.25
+2026-02-09,SPX,S&P 500,Global Equity,6503.58
+2026-02-10,SPX,S&P 500,Global Equity,6478.89
+2026-02-11,SPX,S&P 500,Global Equity,6464.96
+2026-02-12,SPX,S&P 500,Global Equity,6554.58
+2026-02-13,SPX,S&P 500,Global Equity,6545.29
+2026-02-16,SPX,S&P 500,Global Equity,6653.82
+2026-02-17,SPX,S&P 500,Global Equity,6621.36
+2026-02-18,SPX,S&P 500,Global Equity,6631.09
+2026-02-19,SPX,S&P 500,Global Equity,6596.26
+2026-02-20,SPX,S&P 500,Global Equity,6551.13
+2026-02-23,SPX,S&P 500,Global Equity,6545.86
+2026-02-24,SPX,S&P 500,Global Equity,6522.61
+2026-02-25,SPX,S&P 500,Global Equity,6524.86
+2026-02-26,SPX,S&P 500,Global Equity,6406.77
+2026-02-27,SPX,S&P 500,Global Equity,6501.46
+2026-03-02,SPX,S&P 500,Global Equity,6484.84
+2026-03-03,SPX,S&P 500,Global Equity,6567.49
+2026-03-04,SPX,S&P 500,Global Equity,6506.86
+2026-03-05,SPX,S&P 500,Global Equity,6514.59
+2026-03-06,SPX,S&P 500,Global Equity,6672.2
+2026-03-09,SPX,S&P 500,Global Equity,6618.44
+2026-03-10,SPX,S&P 500,Global Equity,6532.18
+2026-03-11,SPX,S&P 500,Global Equity,6496.8
+2026-03-12,SPX,S&P 500,Global Equity,6514.77
+2026-03-13,SPX,S&P 500,Global Equity,6544.5
+2026-03-16,SPX,S&P 500,Global Equity,6605.83
+2026-03-17,SPX,S&P 500,Global Equity,6586.16
+2026-03-18,SPX,S&P 500,Global Equity,6495.89
+2026-03-19,SPX,S&P 500,Global Equity,6467.72
+2026-03-20,SPX,S&P 500,Global Equity,6526.57
+2026-03-23,SPX,S&P 500,Global Equity,6545.73
+2026-03-24,SPX,S&P 500,Global Equity,6438.3
+2026-03-25,SPX,S&P 500,Global Equity,6431.84
+2026-03-26,SPX,S&P 500,Global Equity,6499.34
+2026-03-27,SPX,S&P 500,Global Equity,6605.64
+2026-03-30,SPX,S&P 500,Global Equity,6631.2
+2026-03-31,SPX,S&P 500,Global Equity,6643.69
+2026-04-01,SPX,S&P 500,Global Equity,6574.05
+2026-04-02,SPX,S&P 500,Global Equity,6526.23
+2026-04-03,SPX,S&P 500,Global Equity,6525.43
+2026-04-06,SPX,S&P 500,Global Equity,6548.64
+2026-04-07,SPX,S&P 500,Global Equity,6576.16
+2026-04-08,SPX,S&P 500,Global Equity,6548.3
+2026-04-09,SPX,S&P 500,Global Equity,6485.44
+2026-04-10,SPX,S&P 500,Global Equity,6442.76
+2026-04-13,SPX,S&P 500,Global Equity,6380.98
+2026-04-14,SPX,S&P 500,Global Equity,6411.85
+2026-04-15,SPX,S&P 500,Global Equity,6291.39
+2026-04-16,SPX,S&P 500,Global Equity,6272.93
+2026-04-17,SPX,S&P 500,Global Equity,6293.95
+2026-04-20,SPX,S&P 500,Global Equity,6369.13
+2026-04-21,SPX,S&P 500,Global Equity,6371.39
+2026-04-22,SPX,S&P 500,Global Equity,6421.15
+2026-04-23,SPX,S&P 500,Global Equity,6399.44
+2026-04-24,SPX,S&P 500,Global Equity,6360.2
+2026-04-27,SPX,S&P 500,Global Equity,6324.81
+2026-04-28,SPX,S&P 500,Global Equity,6401.07
+2026-04-29,SPX,S&P 500,Global Equity,6450.99
+2026-04-30,SPX,S&P 500,Global Equity,6475.16
+2026-05-01,SPX,S&P 500,Global Equity,6646.7
+2026-05-04,SPX,S&P 500,Global Equity,6643.98
+2026-05-05,SPX,S&P 500,Global Equity,6675.94
+2026-05-06,SPX,S&P 500,Global Equity,6691.33
+2026-05-07,SPX,S&P 500,Global Equity,6678.37
+2026-05-08,SPX,S&P 500,Global Equity,6800.99
+2025-05-12,NDX,Nasdaq 100,Global Equity,18392.67
+2025-05-13,NDX,Nasdaq 100,Global Equity,18129.44
+2025-05-14,NDX,Nasdaq 100,Global Equity,18060.88
+2025-05-15,NDX,Nasdaq 100,Global Equity,18150.23
+2025-05-16,NDX,Nasdaq 100,Global Equity,18308.24
+2025-05-19,NDX,Nasdaq 100,Global Equity,18058.44
+2025-05-20,NDX,Nasdaq 100,Global Equity,17640.62
+2025-05-21,NDX,Nasdaq 100,Global Equity,17297.7
+2025-05-22,NDX,Nasdaq 100,Global Equity,17295.3
+2025-05-23,NDX,Nasdaq 100,Global Equity,17287.58
+2025-05-26,NDX,Nasdaq 100,Global Equity,17361.77
+2025-05-27,NDX,Nasdaq 100,Global Equity,17233.51
+2025-05-28,NDX,Nasdaq 100,Global Equity,17024.41
+2025-05-29,NDX,Nasdaq 100,Global Equity,16675.49
+2025-05-30,NDX,Nasdaq 100,Global Equity,16745.98
+2025-06-02,NDX,Nasdaq 100,Global Equity,16824.35
+2025-06-03,NDX,Nasdaq 100,Global Equity,17013.49
+2025-06-04,NDX,Nasdaq 100,Global Equity,17168.99
+2025-06-05,NDX,Nasdaq 100,Global Equity,17149.28
+2025-06-06,NDX,Nasdaq 100,Global Equity,17407.2
+2025-06-09,NDX,Nasdaq 100,Global Equity,17397.73
+2025-06-10,NDX,Nasdaq 100,Global Equity,17292.69
+2025-06-11,NDX,Nasdaq 100,Global Equity,17213.98
+2025-06-12,NDX,Nasdaq 100,Global Equity,17124.19
+2025-06-13,NDX,Nasdaq 100,Global Equity,16750.76
+2025-06-16,NDX,Nasdaq 100,Global Equity,16794.0
+2025-06-17,NDX,Nasdaq 100,Global Equity,16853.94
+2025-06-18,NDX,Nasdaq 100,Global Equity,16805.81
+2025-06-19,NDX,Nasdaq 100,Global Equity,16695.81
+2025-06-20,NDX,Nasdaq 100,Global Equity,16776.85
+2025-06-23,NDX,Nasdaq 100,Global Equity,17095.18
+2025-06-24,NDX,Nasdaq 100,Global Equity,17118.17
+2025-06-25,NDX,Nasdaq 100,Global Equity,17042.97
+2025-06-26,NDX,Nasdaq 100,Global Equity,16952.97
+2025-06-27,NDX,Nasdaq 100,Global Equity,16956.15
+2025-06-30,NDX,Nasdaq 100,Global Equity,16746.37
+2025-07-01,NDX,Nasdaq 100,Global Equity,16739.35
+2025-07-02,NDX,Nasdaq 100,Global Equity,16764.84
+2025-07-03,NDX,Nasdaq 100,Global Equity,17104.06
+2025-07-04,NDX,Nasdaq 100,Global Equity,17287.98
+2025-07-07,NDX,Nasdaq 100,Global Equity,17489.98
+2025-07-08,NDX,Nasdaq 100,Global Equity,17373.15
+2025-07-09,NDX,Nasdaq 100,Global Equity,17508.97
+2025-07-10,NDX,Nasdaq 100,Global Equity,17312.82
+2025-07-11,NDX,Nasdaq 100,Global Equity,17382.25
+2025-07-14,NDX,Nasdaq 100,Global Equity,17471.0
+2025-07-15,NDX,Nasdaq 100,Global Equity,17342.32
+2025-07-16,NDX,Nasdaq 100,Global Equity,17717.73
+2025-07-17,NDX,Nasdaq 100,Global Equity,17834.35
+2025-07-18,NDX,Nasdaq 100,Global Equity,17488.64
+2025-07-21,NDX,Nasdaq 100,Global Equity,17600.02
+2025-07-22,NDX,Nasdaq 100,Global Equity,17534.09
+2025-07-23,NDX,Nasdaq 100,Global Equity,17543.11
+2025-07-24,NDX,Nasdaq 100,Global Equity,17637.11
+2025-07-25,NDX,Nasdaq 100,Global Equity,17717.1
+2025-07-28,NDX,Nasdaq 100,Global Equity,17344.87
+2025-07-29,NDX,Nasdaq 100,Global Equity,17140.3
+2025-07-30,NDX,Nasdaq 100,Global Equity,17285.1
+2025-07-31,NDX,Nasdaq 100,Global Equity,17526.47
+2025-08-01,NDX,Nasdaq 100,Global Equity,17881.41
+2025-08-04,NDX,Nasdaq 100,Global Equity,18224.18
+2025-08-05,NDX,Nasdaq 100,Global Equity,17834.55
+2025-08-06,NDX,Nasdaq 100,Global Equity,17981.69
+2025-08-07,NDX,Nasdaq 100,Global Equity,17622.39
+2025-08-08,NDX,Nasdaq 100,Global Equity,17922.88
+2025-08-11,NDX,Nasdaq 100,Global Equity,17971.96
+2025-08-12,NDX,Nasdaq 100,Global Equity,17757.5
+2025-08-13,NDX,Nasdaq 100,Global Equity,18132.63
+2025-08-14,NDX,Nasdaq 100,Global Equity,18255.12
+2025-08-15,NDX,Nasdaq 100,Global Equity,17892.03
+2025-08-18,NDX,Nasdaq 100,Global Equity,17946.12
+2025-08-19,NDX,Nasdaq 100,Global Equity,17806.89
+2025-08-20,NDX,Nasdaq 100,Global Equity,17825.84
+2025-08-21,NDX,Nasdaq 100,Global Equity,17736.54
+2025-08-22,NDX,Nasdaq 100,Global Equity,17989.77
+2025-08-25,NDX,Nasdaq 100,Global Equity,17717.99
+2025-08-26,NDX,Nasdaq 100,Global Equity,17773.86
+2025-08-27,NDX,Nasdaq 100,Global Equity,18108.98
+2025-08-28,NDX,Nasdaq 100,Global Equity,17947.98
+2025-08-29,NDX,Nasdaq 100,Global Equity,17983.75
+2025-09-01,NDX,Nasdaq 100,Global Equity,18017.79
+2025-09-02,NDX,Nasdaq 100,Global Equity,17883.04
+2025-09-03,NDX,Nasdaq 100,Global Equity,18000.36
+2025-09-04,NDX,Nasdaq 100,Global Equity,18014.26
+2025-09-05,NDX,Nasdaq 100,Global Equity,17831.25
+2025-09-08,NDX,Nasdaq 100,Global Equity,18156.69
+2025-09-09,NDX,Nasdaq 100,Global Equity,18303.09
+2025-09-10,NDX,Nasdaq 100,Global Equity,18266.48
+2025-09-11,NDX,Nasdaq 100,Global Equity,18139.97
+2025-09-12,NDX,Nasdaq 100,Global Equity,17986.33
+2025-09-15,NDX,Nasdaq 100,Global Equity,18214.75
+2025-09-16,NDX,Nasdaq 100,Global Equity,18182.82
+2025-09-17,NDX,Nasdaq 100,Global Equity,18266.85
+2025-09-18,NDX,Nasdaq 100,Global Equity,18228.01
+2025-09-19,NDX,Nasdaq 100,Global Equity,18342.82
+2025-09-22,NDX,Nasdaq 100,Global Equity,18317.61
+2025-09-23,NDX,Nasdaq 100,Global Equity,18462.0
+2025-09-24,NDX,Nasdaq 100,Global Equity,18424.31
+2025-09-25,NDX,Nasdaq 100,Global Equity,18583.02
+2025-09-26,NDX,Nasdaq 100,Global Equity,18712.86
+2025-09-29,NDX,Nasdaq 100,Global Equity,18689.03
+2025-09-30,NDX,Nasdaq 100,Global Equity,18519.87
+2025-10-01,NDX,Nasdaq 100,Global Equity,18337.11
+2025-10-02,NDX,Nasdaq 100,Global Equity,18195.06
+2025-10-03,NDX,Nasdaq 100,Global Equity,18008.05
+2025-10-06,NDX,Nasdaq 100,Global Equity,18173.37
+2025-10-07,NDX,Nasdaq 100,Global Equity,18166.65
+2025-10-08,NDX,Nasdaq 100,Global Equity,18468.88
+2025-10-09,NDX,Nasdaq 100,Global Equity,18914.26
+2025-10-10,NDX,Nasdaq 100,Global Equity,18923.13
+2025-10-13,NDX,Nasdaq 100,Global Equity,18620.23
+2025-10-14,NDX,Nasdaq 100,Global Equity,18550.87
+2025-10-15,NDX,Nasdaq 100,Global Equity,18542.01
+2025-10-16,NDX,Nasdaq 100,Global Equity,18258.65
+2025-10-17,NDX,Nasdaq 100,Global Equity,18217.57
+2025-10-20,NDX,Nasdaq 100,Global Equity,18279.98
+2025-10-21,NDX,Nasdaq 100,Global Equity,18199.96
+2025-10-22,NDX,Nasdaq 100,Global Equity,18061.83
+2025-10-23,NDX,Nasdaq 100,Global Equity,17927.17
+2025-10-24,NDX,Nasdaq 100,Global Equity,18273.23
+2025-10-27,NDX,Nasdaq 100,Global Equity,18253.1
+2025-10-28,NDX,Nasdaq 100,Global Equity,18105.08
+2025-10-29,NDX,Nasdaq 100,Global Equity,18045.68
+2025-10-30,NDX,Nasdaq 100,Global Equity,18238.49
+2025-10-31,NDX,Nasdaq 100,Global Equity,18119.98
+2025-11-03,NDX,Nasdaq 100,Global Equity,18224.67
+2025-11-04,NDX,Nasdaq 100,Global Equity,18377.52
+2025-11-05,NDX,Nasdaq 100,Global Equity,18536.2
+2025-11-06,NDX,Nasdaq 100,Global Equity,18823.31
+2025-11-07,NDX,Nasdaq 100,Global Equity,18729.82
+2025-11-10,NDX,Nasdaq 100,Global Equity,18968.22
+2025-11-11,NDX,Nasdaq 100,Global Equity,18826.49
+2025-11-12,NDX,Nasdaq 100,Global Equity,18764.49
+2025-11-13,NDX,Nasdaq 100,Global Equity,19016.78
+2025-11-14,NDX,Nasdaq 100,Global Equity,19198.11
+2025-11-17,NDX,Nasdaq 100,Global Equity,19216.06
+2025-11-18,NDX,Nasdaq 100,Global Equity,18993.41
+2025-11-19,NDX,Nasdaq 100,Global Equity,19123.14
+2025-11-20,NDX,Nasdaq 100,Global Equity,19014.53
+2025-11-21,NDX,Nasdaq 100,Global Equity,18848.04
+2025-11-24,NDX,Nasdaq 100,Global Equity,18737.64
+2025-11-25,NDX,Nasdaq 100,Global Equity,18803.94
+2025-11-26,NDX,Nasdaq 100,Global Equity,18403.01
+2025-11-27,NDX,Nasdaq 100,Global Equity,18490.16
+2025-11-28,NDX,Nasdaq 100,Global Equity,18541.37
+2025-12-01,NDX,Nasdaq 100,Global Equity,18444.96
+2025-12-02,NDX,Nasdaq 100,Global Equity,18662.95
+2025-12-03,NDX,Nasdaq 100,Global Equity,18799.95
+2025-12-04,NDX,Nasdaq 100,Global Equity,18697.38
+2025-12-05,NDX,Nasdaq 100,Global Equity,18582.61
+2025-12-08,NDX,Nasdaq 100,Global Equity,18734.64
+2025-12-09,NDX,Nasdaq 100,Global Equity,18452.64
+2025-12-10,NDX,Nasdaq 100,Global Equity,18403.84
+2025-12-11,NDX,Nasdaq 100,Global Equity,18297.16
+2025-12-12,NDX,Nasdaq 100,Global Equity,18325.37
+2025-12-15,NDX,Nasdaq 100,Global Equity,18380.4
+2025-12-16,NDX,Nasdaq 100,Global Equity,18401.52
+2025-12-17,NDX,Nasdaq 100,Global Equity,18634.36
+2025-12-18,NDX,Nasdaq 100,Global Equity,18692.25
+2025-12-19,NDX,Nasdaq 100,Global Equity,18643.22
+2025-12-22,NDX,Nasdaq 100,Global Equity,18418.43
+2025-12-23,NDX,Nasdaq 100,Global Equity,18569.58
+2025-12-24,NDX,Nasdaq 100,Global Equity,18683.65
+2025-12-25,NDX,Nasdaq 100,Global Equity,18978.85
+2025-12-26,NDX,Nasdaq 100,Global Equity,18840.06
+2025-12-29,NDX,Nasdaq 100,Global Equity,18854.76
+2025-12-30,NDX,Nasdaq 100,Global Equity,18852.02
+2025-12-31,NDX,Nasdaq 100,Global Equity,18842.93
+2026-01-01,NDX,Nasdaq 100,Global Equity,18852.62
+2026-01-02,NDX,Nasdaq 100,Global Equity,18520.22
+2026-01-05,NDX,Nasdaq 100,Global Equity,18686.91
+2026-01-06,NDX,Nasdaq 100,Global Equity,18820.78
+2026-01-07,NDX,Nasdaq 100,Global Equity,19049.3
+2026-01-08,NDX,Nasdaq 100,Global Equity,19503.8
+2026-01-09,NDX,Nasdaq 100,Global Equity,19442.5
+2026-01-12,NDX,Nasdaq 100,Global Equity,19438.51
+2026-01-13,NDX,Nasdaq 100,Global Equity,19443.28
+2026-01-14,NDX,Nasdaq 100,Global Equity,19841.96
+2026-01-15,NDX,Nasdaq 100,Global Equity,19482.89
+2026-01-16,NDX,Nasdaq 100,Global Equity,19583.28
+2026-01-19,NDX,Nasdaq 100,Global Equity,19281.3
+2026-01-20,NDX,Nasdaq 100,Global Equity,18758.58
+2026-01-21,NDX,Nasdaq 100,Global Equity,18359.97
+2026-01-22,NDX,Nasdaq 100,Global Equity,18092.58
+2026-01-23,NDX,Nasdaq 100,Global Equity,18294.23
+2026-01-26,NDX,Nasdaq 100,Global Equity,18125.56
+2026-01-27,NDX,Nasdaq 100,Global Equity,18080.04
+2026-01-28,NDX,Nasdaq 100,Global Equity,17856.57
+2026-01-29,NDX,Nasdaq 100,Global Equity,17968.25
+2026-01-30,NDX,Nasdaq 100,Global Equity,17757.15
+2026-02-02,NDX,Nasdaq 100,Global Equity,17973.65
+2026-02-03,NDX,Nasdaq 100,Global Equity,17756.46
+2026-02-04,NDX,Nasdaq 100,Global Equity,17584.25
+2026-02-05,NDX,Nasdaq 100,Global Equity,17577.41
+2026-02-06,NDX,Nasdaq 100,Global Equity,17552.34
+2026-02-09,NDX,Nasdaq 100,Global Equity,17785.21
+2026-02-10,NDX,Nasdaq 100,Global Equity,17777.52
+2026-02-11,NDX,Nasdaq 100,Global Equity,17521.85
+2026-02-12,NDX,Nasdaq 100,Global Equity,17388.98
+2026-02-13,NDX,Nasdaq 100,Global Equity,17254.85
+2026-02-16,NDX,Nasdaq 100,Global Equity,17356.95
+2026-02-17,NDX,Nasdaq 100,Global Equity,17397.54
+2026-02-18,NDX,Nasdaq 100,Global Equity,17346.42
+2026-02-19,NDX,Nasdaq 100,Global Equity,17475.73
+2026-02-20,NDX,Nasdaq 100,Global Equity,17349.64
+2026-02-23,NDX,Nasdaq 100,Global Equity,17296.12
+2026-02-24,NDX,Nasdaq 100,Global Equity,17300.57
+2026-02-25,NDX,Nasdaq 100,Global Equity,17550.06
+2026-02-26,NDX,Nasdaq 100,Global Equity,17503.67
+2026-02-27,NDX,Nasdaq 100,Global Equity,17411.37
+2026-03-02,NDX,Nasdaq 100,Global Equity,17192.84
+2026-03-03,NDX,Nasdaq 100,Global Equity,17290.07
+2026-03-04,NDX,Nasdaq 100,Global Equity,17157.0
+2026-03-05,NDX,Nasdaq 100,Global Equity,17193.16
+2026-03-06,NDX,Nasdaq 100,Global Equity,16824.48
+2026-03-09,NDX,Nasdaq 100,Global Equity,16984.38
+2026-03-10,NDX,Nasdaq 100,Global Equity,16722.7
+2026-03-11,NDX,Nasdaq 100,Global Equity,16562.91
+2026-03-12,NDX,Nasdaq 100,Global Equity,16724.42
+2026-03-13,NDX,Nasdaq 100,Global Equity,16467.77
+2026-03-16,NDX,Nasdaq 100,Global Equity,16432.59
+2026-03-17,NDX,Nasdaq 100,Global Equity,16424.52
+2026-03-18,NDX,Nasdaq 100,Global Equity,16231.97
+2026-03-19,NDX,Nasdaq 100,Global Equity,16441.27
+2026-03-20,NDX,Nasdaq 100,Global Equity,16680.73
+2026-03-23,NDX,Nasdaq 100,Global Equity,16316.39
+2026-03-24,NDX,Nasdaq 100,Global Equity,16050.09
+2026-03-25,NDX,Nasdaq 100,Global Equity,16169.08
+2026-03-26,NDX,Nasdaq 100,Global Equity,15931.04
+2026-03-27,NDX,Nasdaq 100,Global Equity,15849.99
+2026-03-30,NDX,Nasdaq 100,Global Equity,15856.11
+2026-03-31,NDX,Nasdaq 100,Global Equity,15956.37
+2026-04-01,NDX,Nasdaq 100,Global Equity,15904.44
+2026-04-02,NDX,Nasdaq 100,Global Equity,15906.37
+2026-04-03,NDX,Nasdaq 100,Global Equity,15763.16
+2026-04-06,NDX,Nasdaq 100,Global Equity,15964.17
+2026-04-07,NDX,Nasdaq 100,Global Equity,15868.54
+2026-04-08,NDX,Nasdaq 100,Global Equity,15913.07
+2026-04-09,NDX,Nasdaq 100,Global Equity,15815.9
+2026-04-10,NDX,Nasdaq 100,Global Equity,15822.36
+2026-04-13,NDX,Nasdaq 100,Global Equity,15783.6
+2026-04-14,NDX,Nasdaq 100,Global Equity,15746.26
+2026-04-15,NDX,Nasdaq 100,Global Equity,15568.59
+2026-04-16,NDX,Nasdaq 100,Global Equity,15689.16
+2026-04-17,NDX,Nasdaq 100,Global Equity,15912.72
+2026-04-20,NDX,Nasdaq 100,Global Equity,15944.09
+2026-04-21,NDX,Nasdaq 100,Global Equity,16057.69
+2026-04-22,NDX,Nasdaq 100,Global Equity,16190.14
+2026-04-23,NDX,Nasdaq 100,Global Equity,16339.18
+2026-04-24,NDX,Nasdaq 100,Global Equity,16382.61
+2026-04-27,NDX,Nasdaq 100,Global Equity,16410.63
+2026-04-28,NDX,Nasdaq 100,Global Equity,16551.12
+2026-04-29,NDX,Nasdaq 100,Global Equity,16554.71
+2026-04-30,NDX,Nasdaq 100,Global Equity,16377.11
+2026-05-01,NDX,Nasdaq 100,Global Equity,16373.02
+2026-05-04,NDX,Nasdaq 100,Global Equity,16040.18
+2026-05-05,NDX,Nasdaq 100,Global Equity,16031.13
+2026-05-06,NDX,Nasdaq 100,Global Equity,16092.6
+2026-05-07,NDX,Nasdaq 100,Global Equity,16293.21
+2026-05-08,NDX,Nasdaq 100,Global Equity,16310.64
+2025-05-12,EEM,Emerging Market ETF,Emerging Market,42.36
+2025-05-13,EEM,Emerging Market ETF,Emerging Market,42.37
+2025-05-14,EEM,Emerging Market ETF,Emerging Market,41.99
+2025-05-15,EEM,Emerging Market ETF,Emerging Market,41.47
+2025-05-16,EEM,Emerging Market ETF,Emerging Market,41.12
+2025-05-19,EEM,Emerging Market ETF,Emerging Market,40.63
+2025-05-20,EEM,Emerging Market ETF,Emerging Market,40.88
+2025-05-21,EEM,Emerging Market ETF,Emerging Market,40.82
+2025-05-22,EEM,Emerging Market ETF,Emerging Market,41.05
+2025-05-23,EEM,Emerging Market ETF,Emerging Market,41.09
+2025-05-26,EEM,Emerging Market ETF,Emerging Market,41.5
+2025-05-27,EEM,Emerging Market ETF,Emerging Market,41.92
+2025-05-28,EEM,Emerging Market ETF,Emerging Market,41.7
+2025-05-29,EEM,Emerging Market ETF,Emerging Market,41.62
+2025-05-30,EEM,Emerging Market ETF,Emerging Market,41.45
+2025-06-02,EEM,Emerging Market ETF,Emerging Market,40.87
+2025-06-03,EEM,Emerging Market ETF,Emerging Market,41.15
+2025-06-04,EEM,Emerging Market ETF,Emerging Market,41.62
+2025-06-05,EEM,Emerging Market ETF,Emerging Market,41.64
+2025-06-06,EEM,Emerging Market ETF,Emerging Market,41.49
+2025-06-09,EEM,Emerging Market ETF,Emerging Market,41.93
+2025-06-10,EEM,Emerging Market ETF,Emerging Market,41.07
+2025-06-11,EEM,Emerging Market ETF,Emerging Market,41.17
+2025-06-12,EEM,Emerging Market ETF,Emerging Market,41.25
+2025-06-13,EEM,Emerging Market ETF,Emerging Market,41.07
+2025-06-16,EEM,Emerging Market ETF,Emerging Market,41.62
+2025-06-17,EEM,Emerging Market ETF,Emerging Market,42.02
+2025-06-18,EEM,Emerging Market ETF,Emerging Market,41.95
+2025-06-19,EEM,Emerging Market ETF,Emerging Market,41.95
+2025-06-20,EEM,Emerging Market ETF,Emerging Market,41.84
+2025-06-23,EEM,Emerging Market ETF,Emerging Market,41.68
+2025-06-24,EEM,Emerging Market ETF,Emerging Market,41.22
+2025-06-25,EEM,Emerging Market ETF,Emerging Market,41.77
+2025-06-26,EEM,Emerging Market ETF,Emerging Market,42.19
+2025-06-27,EEM,Emerging Market ETF,Emerging Market,42.52
+2025-06-30,EEM,Emerging Market ETF,Emerging Market,42.14
+2025-07-01,EEM,Emerging Market ETF,Emerging Market,42.96
+2025-07-02,EEM,Emerging Market ETF,Emerging Market,43.75
+2025-07-03,EEM,Emerging Market ETF,Emerging Market,43.86
+2025-07-04,EEM,Emerging Market ETF,Emerging Market,43.53
+2025-07-07,EEM,Emerging Market ETF,Emerging Market,43.22
+2025-07-08,EEM,Emerging Market ETF,Emerging Market,43.41
+2025-07-09,EEM,Emerging Market ETF,Emerging Market,43.08
+2025-07-10,EEM,Emerging Market ETF,Emerging Market,43.1
+2025-07-11,EEM,Emerging Market ETF,Emerging Market,43.54
+2025-07-14,EEM,Emerging Market ETF,Emerging Market,42.98
+2025-07-15,EEM,Emerging Market ETF,Emerging Market,43.78
+2025-07-16,EEM,Emerging Market ETF,Emerging Market,44.42
+2025-07-17,EEM,Emerging Market ETF,Emerging Market,43.94
+2025-07-18,EEM,Emerging Market ETF,Emerging Market,43.4
+2025-07-21,EEM,Emerging Market ETF,Emerging Market,43.31
+2025-07-22,EEM,Emerging Market ETF,Emerging Market,42.93
+2025-07-23,EEM,Emerging Market ETF,Emerging Market,42.84
+2025-07-24,EEM,Emerging Market ETF,Emerging Market,41.86
+2025-07-25,EEM,Emerging Market ETF,Emerging Market,41.78
+2025-07-28,EEM,Emerging Market ETF,Emerging Market,42.47
+2025-07-29,EEM,Emerging Market ETF,Emerging Market,42.05
+2025-07-30,EEM,Emerging Market ETF,Emerging Market,41.96
+2025-07-31,EEM,Emerging Market ETF,Emerging Market,41.4
+2025-08-01,EEM,Emerging Market ETF,Emerging Market,41.64
+2025-08-04,EEM,Emerging Market ETF,Emerging Market,41.56
+2025-08-05,EEM,Emerging Market ETF,Emerging Market,42.29
+2025-08-06,EEM,Emerging Market ETF,Emerging Market,42.37
+2025-08-07,EEM,Emerging Market ETF,Emerging Market,42.23
+2025-08-08,EEM,Emerging Market ETF,Emerging Market,42.44
+2025-08-11,EEM,Emerging Market ETF,Emerging Market,42.24
+2025-08-12,EEM,Emerging Market ETF,Emerging Market,41.73
+2025-08-13,EEM,Emerging Market ETF,Emerging Market,41.83
+2025-08-14,EEM,Emerging Market ETF,Emerging Market,41.76
+2025-08-15,EEM,Emerging Market ETF,Emerging Market,41.82
+2025-08-18,EEM,Emerging Market ETF,Emerging Market,41.95
+2025-08-19,EEM,Emerging Market ETF,Emerging Market,41.75
+2025-08-20,EEM,Emerging Market ETF,Emerging Market,41.9
+2025-08-21,EEM,Emerging Market ETF,Emerging Market,42.54
+2025-08-22,EEM,Emerging Market ETF,Emerging Market,42.1
+2025-08-25,EEM,Emerging Market ETF,Emerging Market,42.75
+2025-08-26,EEM,Emerging Market ETF,Emerging Market,42.64
+2025-08-27,EEM,Emerging Market ETF,Emerging Market,42.33
+2025-08-28,EEM,Emerging Market ETF,Emerging Market,43.24
+2025-08-29,EEM,Emerging Market ETF,Emerging Market,43.29
+2025-09-01,EEM,Emerging Market ETF,Emerging Market,43.8
+2025-09-02,EEM,Emerging Market ETF,Emerging Market,44.11
+2025-09-03,EEM,Emerging Market ETF,Emerging Market,43.42
+2025-09-04,EEM,Emerging Market ETF,Emerging Market,43.45
+2025-09-05,EEM,Emerging Market ETF,Emerging Market,43.23
+2025-09-08,EEM,Emerging Market ETF,Emerging Market,42.69
+2025-09-09,EEM,Emerging Market ETF,Emerging Market,41.99
+2025-09-10,EEM,Emerging Market ETF,Emerging Market,42.02
+2025-09-11,EEM,Emerging Market ETF,Emerging Market,42.22
+2025-09-12,EEM,Emerging Market ETF,Emerging Market,42.35
+2025-09-15,EEM,Emerging Market ETF,Emerging Market,42.22
+2025-09-16,EEM,Emerging Market ETF,Emerging Market,41.9
+2025-09-17,EEM,Emerging Market ETF,Emerging Market,41.52
+2025-09-18,EEM,Emerging Market ETF,Emerging Market,41.29
+2025-09-19,EEM,Emerging Market ETF,Emerging Market,40.9
+2025-09-22,EEM,Emerging Market ETF,Emerging Market,40.81
+2025-09-23,EEM,Emerging Market ETF,Emerging Market,40.79
+2025-09-24,EEM,Emerging Market ETF,Emerging Market,40.45
+2025-09-25,EEM,Emerging Market ETF,Emerging Market,40.36
+2025-09-26,EEM,Emerging Market ETF,Emerging Market,40.07
+2025-09-29,EEM,Emerging Market ETF,Emerging Market,40.06
+2025-09-30,EEM,Emerging Market ETF,Emerging Market,40.24
+2025-10-01,EEM,Emerging Market ETF,Emerging Market,40.3
+2025-10-02,EEM,Emerging Market ETF,Emerging Market,40.46
+2025-10-03,EEM,Emerging Market ETF,Emerging Market,39.86
+2025-10-06,EEM,Emerging Market ETF,Emerging Market,39.72
+2025-10-07,EEM,Emerging Market ETF,Emerging Market,39.82
+2025-10-08,EEM,Emerging Market ETF,Emerging Market,40.05
+2025-10-09,EEM,Emerging Market ETF,Emerging Market,39.47
+2025-10-10,EEM,Emerging Market ETF,Emerging Market,39.53
+2025-10-13,EEM,Emerging Market ETF,Emerging Market,39.96
+2025-10-14,EEM,Emerging Market ETF,Emerging Market,39.9
+2025-10-15,EEM,Emerging Market ETF,Emerging Market,39.88
+2025-10-16,EEM,Emerging Market ETF,Emerging Market,40.05
+2025-10-17,EEM,Emerging Market ETF,Emerging Market,40.14
+2025-10-20,EEM,Emerging Market ETF,Emerging Market,40.4
+2025-10-21,EEM,Emerging Market ETF,Emerging Market,40.44
+2025-10-22,EEM,Emerging Market ETF,Emerging Market,40.51
+2025-10-23,EEM,Emerging Market ETF,Emerging Market,40.24
+2025-10-24,EEM,Emerging Market ETF,Emerging Market,40.19
+2025-10-27,EEM,Emerging Market ETF,Emerging Market,40.66
+2025-10-28,EEM,Emerging Market ETF,Emerging Market,40.6
+2025-10-29,EEM,Emerging Market ETF,Emerging Market,40.56
+2025-10-30,EEM,Emerging Market ETF,Emerging Market,40.4
+2025-10-31,EEM,Emerging Market ETF,Emerging Market,40.71
+2025-11-03,EEM,Emerging Market ETF,Emerging Market,40.42
+2025-11-04,EEM,Emerging Market ETF,Emerging Market,40.78
+2025-11-05,EEM,Emerging Market ETF,Emerging Market,40.46
+2025-11-06,EEM,Emerging Market ETF,Emerging Market,40.1
+2025-11-07,EEM,Emerging Market ETF,Emerging Market,40.2
+2025-11-10,EEM,Emerging Market ETF,Emerging Market,40.27
+2025-11-11,EEM,Emerging Market ETF,Emerging Market,40.41
+2025-11-12,EEM,Emerging Market ETF,Emerging Market,40.83
+2025-11-13,EEM,Emerging Market ETF,Emerging Market,40.7
+2025-11-14,EEM,Emerging Market ETF,Emerging Market,40.9
+2025-11-17,EEM,Emerging Market ETF,Emerging Market,40.59
+2025-11-18,EEM,Emerging Market ETF,Emerging Market,41.08
+2025-11-19,EEM,Emerging Market ETF,Emerging Market,41.35
+2025-11-20,EEM,Emerging Market ETF,Emerging Market,41.58
+2025-11-21,EEM,Emerging Market ETF,Emerging Market,41.69
+2025-11-24,EEM,Emerging Market ETF,Emerging Market,41.43
+2025-11-25,EEM,Emerging Market ETF,Emerging Market,41.34
+2025-11-26,EEM,Emerging Market ETF,Emerging Market,41.56
+2025-11-27,EEM,Emerging Market ETF,Emerging Market,41.58
+2025-11-28,EEM,Emerging Market ETF,Emerging Market,41.66
+2025-12-01,EEM,Emerging Market ETF,Emerging Market,41.18
+2025-12-02,EEM,Emerging Market ETF,Emerging Market,41.28
+2025-12-03,EEM,Emerging Market ETF,Emerging Market,41.06
+2025-12-04,EEM,Emerging Market ETF,Emerging Market,40.69
+2025-12-05,EEM,Emerging Market ETF,Emerging Market,40.66
+2025-12-08,EEM,Emerging Market ETF,Emerging Market,40.01
+2025-12-09,EEM,Emerging Market ETF,Emerging Market,40.29
+2025-12-10,EEM,Emerging Market ETF,Emerging Market,40.63
+2025-12-11,EEM,Emerging Market ETF,Emerging Market,40.64
+2025-12-12,EEM,Emerging Market ETF,Emerging Market,40.3
+2025-12-15,EEM,Emerging Market ETF,Emerging Market,39.98
+2025-12-16,EEM,Emerging Market ETF,Emerging Market,39.95
+2025-12-17,EEM,Emerging Market ETF,Emerging Market,39.11
+2025-12-18,EEM,Emerging Market ETF,Emerging Market,39.19
+2025-12-19,EEM,Emerging Market ETF,Emerging Market,39.45
+2025-12-22,EEM,Emerging Market ETF,Emerging Market,39.36
+2025-12-23,EEM,Emerging Market ETF,Emerging Market,39.2
+2025-12-24,EEM,Emerging Market ETF,Emerging Market,39.28
+2025-12-25,EEM,Emerging Market ETF,Emerging Market,39.42
+2025-12-26,EEM,Emerging Market ETF,Emerging Market,39.83
+2025-12-29,EEM,Emerging Market ETF,Emerging Market,39.85
+2025-12-30,EEM,Emerging Market ETF,Emerging Market,39.61
+2025-12-31,EEM,Emerging Market ETF,Emerging Market,39.46
+2026-01-01,EEM,Emerging Market ETF,Emerging Market,39.53
+2026-01-02,EEM,Emerging Market ETF,Emerging Market,40.1
+2026-01-05,EEM,Emerging Market ETF,Emerging Market,39.99
+2026-01-06,EEM,Emerging Market ETF,Emerging Market,39.62
+2026-01-07,EEM,Emerging Market ETF,Emerging Market,39.31
+2026-01-08,EEM,Emerging Market ETF,Emerging Market,38.57
+2026-01-09,EEM,Emerging Market ETF,Emerging Market,38.69
+2026-01-12,EEM,Emerging Market ETF,Emerging Market,38.22
+2026-01-13,EEM,Emerging Market ETF,Emerging Market,37.79
+2026-01-14,EEM,Emerging Market ETF,Emerging Market,37.12
+2026-01-15,EEM,Emerging Market ETF,Emerging Market,36.74
+2026-01-16,EEM,Emerging Market ETF,Emerging Market,36.93
+2026-01-19,EEM,Emerging Market ETF,Emerging Market,36.49
+2026-01-20,EEM,Emerging Market ETF,Emerging Market,35.91
+2026-01-21,EEM,Emerging Market ETF,Emerging Market,35.96
+2026-01-22,EEM,Emerging Market ETF,Emerging Market,35.84
+2026-01-23,EEM,Emerging Market ETF,Emerging Market,35.97
+2026-01-26,EEM,Emerging Market ETF,Emerging Market,36.2
+2026-01-27,EEM,Emerging Market ETF,Emerging Market,36.19
+2026-01-28,EEM,Emerging Market ETF,Emerging Market,35.75
+2026-01-29,EEM,Emerging Market ETF,Emerging Market,35.7
+2026-01-30,EEM,Emerging Market ETF,Emerging Market,35.85
+2026-02-02,EEM,Emerging Market ETF,Emerging Market,35.6
+2026-02-03,EEM,Emerging Market ETF,Emerging Market,35.08
+2026-02-04,EEM,Emerging Market ETF,Emerging Market,35.36
+2026-02-05,EEM,Emerging Market ETF,Emerging Market,35.17
+2026-02-06,EEM,Emerging Market ETF,Emerging Market,34.98
+2026-02-09,EEM,Emerging Market ETF,Emerging Market,34.92
+2026-02-10,EEM,Emerging Market ETF,Emerging Market,35.18
+2026-02-11,EEM,Emerging Market ETF,Emerging Market,35.2
+2026-02-12,EEM,Emerging Market ETF,Emerging Market,35.03
+2026-02-13,EEM,Emerging Market ETF,Emerging Market,35.18
+2026-02-16,EEM,Emerging Market ETF,Emerging Market,35.8
+2026-02-17,EEM,Emerging Market ETF,Emerging Market,36.18
+2026-02-18,EEM,Emerging Market ETF,Emerging Market,36.34
+2026-02-19,EEM,Emerging Market ETF,Emerging Market,35.91
+2026-02-20,EEM,Emerging Market ETF,Emerging Market,37.06
+2026-02-23,EEM,Emerging Market ETF,Emerging Market,36.59
+2026-02-24,EEM,Emerging Market ETF,Emerging Market,36.41
+2026-02-25,EEM,Emerging Market ETF,Emerging Market,36.11
+2026-02-26,EEM,Emerging Market ETF,Emerging Market,36.58
+2026-02-27,EEM,Emerging Market ETF,Emerging Market,36.66
+2026-03-02,EEM,Emerging Market ETF,Emerging Market,36.12
+2026-03-03,EEM,Emerging Market ETF,Emerging Market,36.15
+2026-03-04,EEM,Emerging Market ETF,Emerging Market,36.27
+2026-03-05,EEM,Emerging Market ETF,Emerging Market,36.11
+2026-03-06,EEM,Emerging Market ETF,Emerging Market,35.66
+2026-03-09,EEM,Emerging Market ETF,Emerging Market,35.37
+2026-03-10,EEM,Emerging Market ETF,Emerging Market,35.17
+2026-03-11,EEM,Emerging Market ETF,Emerging Market,35.13
+2026-03-12,EEM,Emerging Market ETF,Emerging Market,34.91
+2026-03-13,EEM,Emerging Market ETF,Emerging Market,35.09
+2026-03-16,EEM,Emerging Market ETF,Emerging Market,34.75
+2026-03-17,EEM,Emerging Market ETF,Emerging Market,34.16
+2026-03-18,EEM,Emerging Market ETF,Emerging Market,33.88
+2026-03-19,EEM,Emerging Market ETF,Emerging Market,34.25
+2026-03-20,EEM,Emerging Market ETF,Emerging Market,34.03
+2026-03-23,EEM,Emerging Market ETF,Emerging Market,34.7
+2026-03-24,EEM,Emerging Market ETF,Emerging Market,34.82
+2026-03-25,EEM,Emerging Market ETF,Emerging Market,34.41
+2026-03-26,EEM,Emerging Market ETF,Emerging Market,34.11
+2026-03-27,EEM,Emerging Market ETF,Emerging Market,34.15
+2026-03-30,EEM,Emerging Market ETF,Emerging Market,33.75
+2026-03-31,EEM,Emerging Market ETF,Emerging Market,34.44
+2026-04-01,EEM,Emerging Market ETF,Emerging Market,34.1
+2026-04-02,EEM,Emerging Market ETF,Emerging Market,34.27
+2026-04-03,EEM,Emerging Market ETF,Emerging Market,34.69
+2026-04-06,EEM,Emerging Market ETF,Emerging Market,34.62
+2026-04-07,EEM,Emerging Market ETF,Emerging Market,34.28
+2026-04-08,EEM,Emerging Market ETF,Emerging Market,34.17
+2026-04-09,EEM,Emerging Market ETF,Emerging Market,34.25
+2026-04-10,EEM,Emerging Market ETF,Emerging Market,34.49
+2026-04-13,EEM,Emerging Market ETF,Emerging Market,34.48
+2026-04-14,EEM,Emerging Market ETF,Emerging Market,34.02
+2026-04-15,EEM,Emerging Market ETF,Emerging Market,34.01
+2026-04-16,EEM,Emerging Market ETF,Emerging Market,33.78
+2026-04-17,EEM,Emerging Market ETF,Emerging Market,33.09
+2026-04-20,EEM,Emerging Market ETF,Emerging Market,32.86
+2026-04-21,EEM,Emerging Market ETF,Emerging Market,32.42
+2026-04-22,EEM,Emerging Market ETF,Emerging Market,32.57
+2026-04-23,EEM,Emerging Market ETF,Emerging Market,33.12
+2026-04-24,EEM,Emerging Market ETF,Emerging Market,33.65
+2026-04-27,EEM,Emerging Market ETF,Emerging Market,33.46
+2026-04-28,EEM,Emerging Market ETF,Emerging Market,33.29
+2026-04-29,EEM,Emerging Market ETF,Emerging Market,33.48
+2026-04-30,EEM,Emerging Market ETF,Emerging Market,33.78
+2026-05-01,EEM,Emerging Market ETF,Emerging Market,33.63
+2026-05-04,EEM,Emerging Market ETF,Emerging Market,33.57
+2026-05-05,EEM,Emerging Market ETF,Emerging Market,34.22
+2026-05-06,EEM,Emerging Market ETF,Emerging Market,34.16
+2026-05-07,EEM,Emerging Market ETF,Emerging Market,33.99
+2026-05-08,EEM,Emerging Market ETF,Emerging Market,34.01
+2025-05-12,KOSPI,KOSPI,Country Index,2713.84
+2025-05-13,KOSPI,KOSPI,Country Index,2690.91
+2025-05-14,KOSPI,KOSPI,Country Index,2685.95
+2025-05-15,KOSPI,KOSPI,Country Index,2660.12
+2025-05-16,KOSPI,KOSPI,Country Index,2654.71
+2025-05-19,KOSPI,KOSPI,Country Index,2698.03
+2025-05-20,KOSPI,KOSPI,Country Index,2716.11
+2025-05-21,KOSPI,KOSPI,Country Index,2715.14
+2025-05-22,KOSPI,KOSPI,Country Index,2694.85
+2025-05-23,KOSPI,KOSPI,Country Index,2689.03
+2025-05-26,KOSPI,KOSPI,Country Index,2714.43
+2025-05-27,KOSPI,KOSPI,Country Index,2702.95
+2025-05-28,KOSPI,KOSPI,Country Index,2737.82
+2025-05-29,KOSPI,KOSPI,Country Index,2707.48
+2025-05-30,KOSPI,KOSPI,Country Index,2702.49
+2025-06-02,KOSPI,KOSPI,Country Index,2744.27
+2025-06-03,KOSPI,KOSPI,Country Index,2699.26
+2025-06-04,KOSPI,KOSPI,Country Index,2728.38
+2025-06-05,KOSPI,KOSPI,Country Index,2687.36
+2025-06-06,KOSPI,KOSPI,Country Index,2687.25
+2025-06-09,KOSPI,KOSPI,Country Index,2685.29
+2025-06-10,KOSPI,KOSPI,Country Index,2706.12
+2025-06-11,KOSPI,KOSPI,Country Index,2635.63
+2025-06-12,KOSPI,KOSPI,Country Index,2594.7
+2025-06-13,KOSPI,KOSPI,Country Index,2584.25
+2025-06-16,KOSPI,KOSPI,Country Index,2587.1
+2025-06-17,KOSPI,KOSPI,Country Index,2569.52
+2025-06-18,KOSPI,KOSPI,Country Index,2566.75
+2025-06-19,KOSPI,KOSPI,Country Index,2542.92
+2025-06-20,KOSPI,KOSPI,Country Index,2536.28
+2025-06-23,KOSPI,KOSPI,Country Index,2520.05
+2025-06-24,KOSPI,KOSPI,Country Index,2527.27
+2025-06-25,KOSPI,KOSPI,Country Index,2541.75
+2025-06-26,KOSPI,KOSPI,Country Index,2574.69
+2025-06-27,KOSPI,KOSPI,Country Index,2562.31
+2025-06-30,KOSPI,KOSPI,Country Index,2557.33
+2025-07-01,KOSPI,KOSPI,Country Index,2560.27
+2025-07-02,KOSPI,KOSPI,Country Index,2555.73
+2025-07-03,KOSPI,KOSPI,Country Index,2556.42
+2025-07-04,KOSPI,KOSPI,Country Index,2524.26
+2025-07-07,KOSPI,KOSPI,Country Index,2533.94
+2025-07-08,KOSPI,KOSPI,Country Index,2515.89
+2025-07-09,KOSPI,KOSPI,Country Index,2497.02
+2025-07-10,KOSPI,KOSPI,Country Index,2464.84
+2025-07-11,KOSPI,KOSPI,Country Index,2490.61
+2025-07-14,KOSPI,KOSPI,Country Index,2489.02
+2025-07-15,KOSPI,KOSPI,Country Index,2514.67
+2025-07-16,KOSPI,KOSPI,Country Index,2521.75
+2025-07-17,KOSPI,KOSPI,Country Index,2486.44
+2025-07-18,KOSPI,KOSPI,Country Index,2464.64
+2025-07-21,KOSPI,KOSPI,Country Index,2481.54
+2025-07-22,KOSPI,KOSPI,Country Index,2466.33
+2025-07-23,KOSPI,KOSPI,Country Index,2444.34
+2025-07-24,KOSPI,KOSPI,Country Index,2441.39
+2025-07-25,KOSPI,KOSPI,Country Index,2438.41
+2025-07-28,KOSPI,KOSPI,Country Index,2418.05
+2025-07-29,KOSPI,KOSPI,Country Index,2411.88
+2025-07-30,KOSPI,KOSPI,Country Index,2402.51
+2025-07-31,KOSPI,KOSPI,Country Index,2349.99
+2025-08-01,KOSPI,KOSPI,Country Index,2360.3
+2025-08-04,KOSPI,KOSPI,Country Index,2344.23
+2025-08-05,KOSPI,KOSPI,Country Index,2370.35
+2025-08-06,KOSPI,KOSPI,Country Index,2347.22
+2025-08-07,KOSPI,KOSPI,Country Index,2315.68
+2025-08-08,KOSPI,KOSPI,Country Index,2338.96
+2025-08-11,KOSPI,KOSPI,Country Index,2307.28
+2025-08-12,KOSPI,KOSPI,Country Index,2294.57
+2025-08-13,KOSPI,KOSPI,Country Index,2305.93
+2025-08-14,KOSPI,KOSPI,Country Index,2299.11
+2025-08-15,KOSPI,KOSPI,Country Index,2266.33
+2025-08-18,KOSPI,KOSPI,Country Index,2269.49
+2025-08-19,KOSPI,KOSPI,Country Index,2265.21
+2025-08-20,KOSPI,KOSPI,Country Index,2289.36
+2025-08-21,KOSPI,KOSPI,Country Index,2300.18
+2025-08-22,KOSPI,KOSPI,Country Index,2358.86
+2025-08-25,KOSPI,KOSPI,Country Index,2325.12
+2025-08-26,KOSPI,KOSPI,Country Index,2323.92
+2025-08-27,KOSPI,KOSPI,Country Index,2302.05
+2025-08-28,KOSPI,KOSPI,Country Index,2323.83
+2025-08-29,KOSPI,KOSPI,Country Index,2339.2
+2025-09-01,KOSPI,KOSPI,Country Index,2353.31
+2025-09-02,KOSPI,KOSPI,Country Index,2336.85
+2025-09-03,KOSPI,KOSPI,Country Index,2321.13
+2025-09-04,KOSPI,KOSPI,Country Index,2280.17
+2025-09-05,KOSPI,KOSPI,Country Index,2312.39
+2025-09-08,KOSPI,KOSPI,Country Index,2321.45
+2025-09-09,KOSPI,KOSPI,Country Index,2315.38
+2025-09-10,KOSPI,KOSPI,Country Index,2332.83
+2025-09-11,KOSPI,KOSPI,Country Index,2346.81
+2025-09-12,KOSPI,KOSPI,Country Index,2365.37
+2025-09-15,KOSPI,KOSPI,Country Index,2331.84
+2025-09-16,KOSPI,KOSPI,Country Index,2316.84
+2025-09-17,KOSPI,KOSPI,Country Index,2319.87
+2025-09-18,KOSPI,KOSPI,Country Index,2326.09
+2025-09-19,KOSPI,KOSPI,Country Index,2344.26
+2025-09-22,KOSPI,KOSPI,Country Index,2323.45
+2025-09-23,KOSPI,KOSPI,Country Index,2325.29
+2025-09-24,KOSPI,KOSPI,Country Index,2368.26
+2025-09-25,KOSPI,KOSPI,Country Index,2381.6
+2025-09-26,KOSPI,KOSPI,Country Index,2398.69
+2025-09-29,KOSPI,KOSPI,Country Index,2397.82
+2025-09-30,KOSPI,KOSPI,Country Index,2413.05
+2025-10-01,KOSPI,KOSPI,Country Index,2449.7
+2025-10-02,KOSPI,KOSPI,Country Index,2451.63
+2025-10-03,KOSPI,KOSPI,Country Index,2476.91
+2025-10-06,KOSPI,KOSPI,Country Index,2458.34
+2025-10-07,KOSPI,KOSPI,Country Index,2470.59
+2025-10-08,KOSPI,KOSPI,Country Index,2489.58
+2025-10-09,KOSPI,KOSPI,Country Index,2473.75
+2025-10-10,KOSPI,KOSPI,Country Index,2497.0
+2025-10-13,KOSPI,KOSPI,Country Index,2482.91
+2025-10-14,KOSPI,KOSPI,Country Index,2466.24
+2025-10-15,KOSPI,KOSPI,Country Index,2466.62
+2025-10-16,KOSPI,KOSPI,Country Index,2507.61
+2025-10-17,KOSPI,KOSPI,Country Index,2514.78
+2025-10-20,KOSPI,KOSPI,Country Index,2535.44
+2025-10-21,KOSPI,KOSPI,Country Index,2520.42
+2025-10-22,KOSPI,KOSPI,Country Index,2522.91
+2025-10-23,KOSPI,KOSPI,Country Index,2498.59
+2025-10-24,KOSPI,KOSPI,Country Index,2487.44
+2025-10-27,KOSPI,KOSPI,Country Index,2506.17
+2025-10-28,KOSPI,KOSPI,Country Index,2506.49
+2025-10-29,KOSPI,KOSPI,Country Index,2538.63
+2025-10-30,KOSPI,KOSPI,Country Index,2535.56
+2025-10-31,KOSPI,KOSPI,Country Index,2532.67
+2025-11-03,KOSPI,KOSPI,Country Index,2561.59
+2025-11-04,KOSPI,KOSPI,Country Index,2548.99
+2025-11-05,KOSPI,KOSPI,Country Index,2517.64
+2025-11-06,KOSPI,KOSPI,Country Index,2547.11
+2025-11-07,KOSPI,KOSPI,Country Index,2557.76
+2025-11-10,KOSPI,KOSPI,Country Index,2512.44
+2025-11-11,KOSPI,KOSPI,Country Index,2515.16
+2025-11-12,KOSPI,KOSPI,Country Index,2508.34
+2025-11-13,KOSPI,KOSPI,Country Index,2547.39
+2025-11-14,KOSPI,KOSPI,Country Index,2533.51
+2025-11-17,KOSPI,KOSPI,Country Index,2522.94
+2025-11-18,KOSPI,KOSPI,Country Index,2505.37
+2025-11-19,KOSPI,KOSPI,Country Index,2484.88
+2025-11-20,KOSPI,KOSPI,Country Index,2472.05
+2025-11-21,KOSPI,KOSPI,Country Index,2443.84
+2025-11-24,KOSPI,KOSPI,Country Index,2424.37
+2025-11-25,KOSPI,KOSPI,Country Index,2393.2
+2025-11-26,KOSPI,KOSPI,Country Index,2364.66
+2025-11-27,KOSPI,KOSPI,Country Index,2335.19
+2025-11-28,KOSPI,KOSPI,Country Index,2326.7
+2025-12-01,KOSPI,KOSPI,Country Index,2315.01
+2025-12-02,KOSPI,KOSPI,Country Index,2292.69
+2025-12-03,KOSPI,KOSPI,Country Index,2303.77
+2025-12-04,KOSPI,KOSPI,Country Index,2304.58
+2025-12-05,KOSPI,KOSPI,Country Index,2297.84
+2025-12-08,KOSPI,KOSPI,Country Index,2290.46
+2025-12-09,KOSPI,KOSPI,Country Index,2323.12
+2025-12-10,KOSPI,KOSPI,Country Index,2329.47
+2025-12-11,KOSPI,KOSPI,Country Index,2340.47
+2025-12-12,KOSPI,KOSPI,Country Index,2290.56
+2025-12-15,KOSPI,KOSPI,Country Index,2279.29
+2025-12-16,KOSPI,KOSPI,Country Index,2238.63
+2025-12-17,KOSPI,KOSPI,Country Index,2231.83
+2025-12-18,KOSPI,KOSPI,Country Index,2240.17
+2025-12-19,KOSPI,KOSPI,Country Index,2228.53
+2025-12-22,KOSPI,KOSPI,Country Index,2239.48
+2025-12-23,KOSPI,KOSPI,Country Index,2221.08
+2025-12-24,KOSPI,KOSPI,Country Index,2232.94
+2025-12-25,KOSPI,KOSPI,Country Index,2204.38
+2025-12-26,KOSPI,KOSPI,Country Index,2200.33
+2025-12-29,KOSPI,KOSPI,Country Index,2208.96
+2025-12-30,KOSPI,KOSPI,Country Index,2219.73
+2025-12-31,KOSPI,KOSPI,Country Index,2217.97
+2026-01-01,KOSPI,KOSPI,Country Index,2255.1
+2026-01-02,KOSPI,KOSPI,Country Index,2247.66
+2026-01-05,KOSPI,KOSPI,Country Index,2239.46
+2026-01-06,KOSPI,KOSPI,Country Index,2187.28
+2026-01-07,KOSPI,KOSPI,Country Index,2220.44
+2026-01-08,KOSPI,KOSPI,Country Index,2213.67
+2026-01-09,KOSPI,KOSPI,Country Index,2191.67
+2026-01-12,KOSPI,KOSPI,Country Index,2216.33
+2026-01-13,KOSPI,KOSPI,Country Index,2239.59
+2026-01-14,KOSPI,KOSPI,Country Index,2241.56
+2026-01-15,KOSPI,KOSPI,Country Index,2214.07
+2026-01-16,KOSPI,KOSPI,Country Index,2221.74
+2026-01-19,KOSPI,KOSPI,Country Index,2209.72
+2026-01-20,KOSPI,KOSPI,Country Index,2187.39
+2026-01-21,KOSPI,KOSPI,Country Index,2206.4
+2026-01-22,KOSPI,KOSPI,Country Index,2165.95
+2026-01-23,KOSPI,KOSPI,Country Index,2175.89
+2026-01-26,KOSPI,KOSPI,Country Index,2183.84
+2026-01-27,KOSPI,KOSPI,Country Index,2221.31
+2026-01-28,KOSPI,KOSPI,Country Index,2226.8
+2026-01-29,KOSPI,KOSPI,Country Index,2187.15
+2026-01-30,KOSPI,KOSPI,Country Index,2170.89
+2026-02-02,KOSPI,KOSPI,Country Index,2168.73
+2026-02-03,KOSPI,KOSPI,Country Index,2171.91
+2026-02-04,KOSPI,KOSPI,Country Index,2186.61
+2026-02-05,KOSPI,KOSPI,Country Index,2146.74
+2026-02-06,KOSPI,KOSPI,Country Index,2137.32
+2026-02-09,KOSPI,KOSPI,Country Index,2151.53
+2026-02-10,KOSPI,KOSPI,Country Index,2176.33
+2026-02-11,KOSPI,KOSPI,Country Index,2207.28
+2026-02-12,KOSPI,KOSPI,Country Index,2196.43
+2026-02-13,KOSPI,KOSPI,Country Index,2213.41
+2026-02-16,KOSPI,KOSPI,Country Index,2242.08
+2026-02-17,KOSPI,KOSPI,Country Index,2261.34
+2026-02-18,KOSPI,KOSPI,Country Index,2271.67
+2026-02-19,KOSPI,KOSPI,Country Index,2284.07
+2026-02-20,KOSPI,KOSPI,Country Index,2265.16
+2026-02-23,KOSPI,KOSPI,Country Index,2233.78
+2026-02-24,KOSPI,KOSPI,Country Index,2249.0
+2026-02-25,KOSPI,KOSPI,Country Index,2238.93
+2026-02-26,KOSPI,KOSPI,Country Index,2235.02
+2026-02-27,KOSPI,KOSPI,Country Index,2220.69
+2026-03-02,KOSPI,KOSPI,Country Index,2210.01
+2026-03-03,KOSPI,KOSPI,Country Index,2211.18
+2026-03-04,KOSPI,KOSPI,Country Index,2188.83
+2026-03-05,KOSPI,KOSPI,Country Index,2187.03
+2026-03-06,KOSPI,KOSPI,Country Index,2188.6
+2026-03-09,KOSPI,KOSPI,Country Index,2184.2
+2026-03-10,KOSPI,KOSPI,Country Index,2167.51
+2026-03-11,KOSPI,KOSPI,Country Index,2179.2
+2026-03-12,KOSPI,KOSPI,Country Index,2211.13
+2026-03-13,KOSPI,KOSPI,Country Index,2197.11
+2026-03-16,KOSPI,KOSPI,Country Index,2217.52
+2026-03-17,KOSPI,KOSPI,Country Index,2231.68
+2026-03-18,KOSPI,KOSPI,Country Index,2178.81
+2026-03-19,KOSPI,KOSPI,Country Index,2162.31
+2026-03-20,KOSPI,KOSPI,Country Index,2148.3
+2026-03-23,KOSPI,KOSPI,Country Index,2160.34
+2026-03-24,KOSPI,KOSPI,Country Index,2161.63
+2026-03-25,KOSPI,KOSPI,Country Index,2168.24
+2026-03-26,KOSPI,KOSPI,Country Index,2177.93
+2026-03-27,KOSPI,KOSPI,Country Index,2159.31
+2026-03-30,KOSPI,KOSPI,Country Index,2143.72
+2026-03-31,KOSPI,KOSPI,Country Index,2119.64
+2026-04-01,KOSPI,KOSPI,Country Index,2114.85
+2026-04-02,KOSPI,KOSPI,Country Index,2111.06
+2026-04-03,KOSPI,KOSPI,Country Index,2112.56
+2026-04-06,KOSPI,KOSPI,Country Index,2097.98
+2026-04-07,KOSPI,KOSPI,Country Index,2112.7
+2026-04-08,KOSPI,KOSPI,Country Index,2127.77
+2026-04-09,KOSPI,KOSPI,Country Index,2154.39
+2026-04-10,KOSPI,KOSPI,Country Index,2166.11
+2026-04-13,KOSPI,KOSPI,Country Index,2168.26
+2026-04-14,KOSPI,KOSPI,Country Index,2179.44
+2026-04-15,KOSPI,KOSPI,Country Index,2189.56
+2026-04-16,KOSPI,KOSPI,Country Index,2176.3
+2026-04-17,KOSPI,KOSPI,Country Index,2199.06
+2026-04-20,KOSPI,KOSPI,Country Index,2230.13
+2026-04-21,KOSPI,KOSPI,Country Index,2266.57
+2026-04-22,KOSPI,KOSPI,Country Index,2266.22
+2026-04-23,KOSPI,KOSPI,Country Index,2271.48
+2026-04-24,KOSPI,KOSPI,Country Index,2278.54
+2026-04-27,KOSPI,KOSPI,Country Index,2277.54
+2026-04-28,KOSPI,KOSPI,Country Index,2288.59
+2026-04-29,KOSPI,KOSPI,Country Index,2285.31
+2026-04-30,KOSPI,KOSPI,Country Index,2280.62
+2026-05-01,KOSPI,KOSPI,Country Index,2313.81
+2026-05-04,KOSPI,KOSPI,Country Index,2316.12
+2026-05-05,KOSPI,KOSPI,Country Index,2316.51
+2026-05-06,KOSPI,KOSPI,Country Index,2332.94
+2026-05-07,KOSPI,KOSPI,Country Index,2334.96
+2026-05-08,KOSPI,KOSPI,Country Index,2339.77
+2025-05-12,NIKKEI,Nikkei 225,Country Index,38488.3
+2025-05-13,NIKKEI,Nikkei 225,Country Index,38054.9
+2025-05-14,NIKKEI,Nikkei 225,Country Index,38057.65
+2025-05-15,NIKKEI,Nikkei 225,Country Index,37661.82
+2025-05-16,NIKKEI,Nikkei 225,Country Index,37753.29
+2025-05-19,NIKKEI,Nikkei 225,Country Index,37347.09
+2025-05-20,NIKKEI,Nikkei 225,Country Index,37690.87
+2025-05-21,NIKKEI,Nikkei 225,Country Index,37979.03
+2025-05-22,NIKKEI,Nikkei 225,Country Index,38101.4
+2025-05-23,NIKKEI,Nikkei 225,Country Index,38087.55
+2025-05-26,NIKKEI,Nikkei 225,Country Index,38261.66
+2025-05-27,NIKKEI,Nikkei 225,Country Index,37572.06
+2025-05-28,NIKKEI,Nikkei 225,Country Index,37205.78
+2025-05-29,NIKKEI,Nikkei 225,Country Index,37179.12
+2025-05-30,NIKKEI,Nikkei 225,Country Index,37327.88
+2025-06-02,NIKKEI,Nikkei 225,Country Index,37327.5
+2025-06-03,NIKKEI,Nikkei 225,Country Index,36999.84
+2025-06-04,NIKKEI,Nikkei 225,Country Index,37075.83
+2025-06-05,NIKKEI,Nikkei 225,Country Index,36945.87
+2025-06-06,NIKKEI,Nikkei 225,Country Index,36601.18
+2025-06-09,NIKKEI,Nikkei 225,Country Index,36746.41
+2025-06-10,NIKKEI,Nikkei 225,Country Index,36704.41
+2025-06-11,NIKKEI,Nikkei 225,Country Index,37153.32
+2025-06-12,NIKKEI,Nikkei 225,Country Index,37420.71
+2025-06-13,NIKKEI,Nikkei 225,Country Index,37714.94
+2025-06-16,NIKKEI,Nikkei 225,Country Index,37863.76
+2025-06-17,NIKKEI,Nikkei 225,Country Index,37593.64
+2025-06-18,NIKKEI,Nikkei 225,Country Index,37293.27
+2025-06-19,NIKKEI,Nikkei 225,Country Index,36805.62
+2025-06-20,NIKKEI,Nikkei 225,Country Index,37845.38
+2025-06-23,NIKKEI,Nikkei 225,Country Index,37491.24
+2025-06-24,NIKKEI,Nikkei 225,Country Index,37449.99
+2025-06-25,NIKKEI,Nikkei 225,Country Index,37355.0
+2025-06-26,NIKKEI,Nikkei 225,Country Index,37288.1
+2025-06-27,NIKKEI,Nikkei 225,Country Index,37113.64
+2025-06-30,NIKKEI,Nikkei 225,Country Index,36486.77
+2025-07-01,NIKKEI,Nikkei 225,Country Index,36171.62
+2025-07-02,NIKKEI,Nikkei 225,Country Index,35723.8
+2025-07-03,NIKKEI,Nikkei 225,Country Index,35709.87
+2025-07-04,NIKKEI,Nikkei 225,Country Index,35506.21
+2025-07-07,NIKKEI,Nikkei 225,Country Index,35302.01
+2025-07-08,NIKKEI,Nikkei 225,Country Index,35401.1
+2025-07-09,NIKKEI,Nikkei 225,Country Index,35231.09
+2025-07-10,NIKKEI,Nikkei 225,Country Index,35568.07
+2025-07-11,NIKKEI,Nikkei 225,Country Index,35461.96
+2025-07-14,NIKKEI,Nikkei 225,Country Index,35561.18
+2025-07-15,NIKKEI,Nikkei 225,Country Index,35135.92
+2025-07-16,NIKKEI,Nikkei 225,Country Index,35376.39
+2025-07-17,NIKKEI,Nikkei 225,Country Index,35260.54
+2025-07-18,NIKKEI,Nikkei 225,Country Index,35416.65
+2025-07-21,NIKKEI,Nikkei 225,Country Index,35545.87
+2025-07-22,NIKKEI,Nikkei 225,Country Index,35504.44
+2025-07-23,NIKKEI,Nikkei 225,Country Index,35593.75
+2025-07-24,NIKKEI,Nikkei 225,Country Index,35478.33
+2025-07-25,NIKKEI,Nikkei 225,Country Index,35945.68
+2025-07-28,NIKKEI,Nikkei 225,Country Index,36277.36
+2025-07-29,NIKKEI,Nikkei 225,Country Index,36455.19
+2025-07-30,NIKKEI,Nikkei 225,Country Index,36056.87
+2025-07-31,NIKKEI,Nikkei 225,Country Index,35689.38
+2025-08-01,NIKKEI,Nikkei 225,Country Index,35472.1
+2025-08-04,NIKKEI,Nikkei 225,Country Index,35396.13
+2025-08-05,NIKKEI,Nikkei 225,Country Index,35552.2
+2025-08-06,NIKKEI,Nikkei 225,Country Index,35253.7
+2025-08-07,NIKKEI,Nikkei 225,Country Index,35651.07
+2025-08-08,NIKKEI,Nikkei 225,Country Index,35654.38
+2025-08-11,NIKKEI,Nikkei 225,Country Index,34973.63
+2025-08-12,NIKKEI,Nikkei 225,Country Index,34815.68
+2025-08-13,NIKKEI,Nikkei 225,Country Index,33959.62
+2025-08-14,NIKKEI,Nikkei 225,Country Index,33715.18
+2025-08-15,NIKKEI,Nikkei 225,Country Index,33536.51
+2025-08-18,NIKKEI,Nikkei 225,Country Index,33338.42
+2025-08-19,NIKKEI,Nikkei 225,Country Index,33231.02
+2025-08-20,NIKKEI,Nikkei 225,Country Index,33101.48
+2025-08-21,NIKKEI,Nikkei 225,Country Index,32908.98
+2025-08-22,NIKKEI,Nikkei 225,Country Index,33372.3
+2025-08-25,NIKKEI,Nikkei 225,Country Index,33750.37
+2025-08-26,NIKKEI,Nikkei 225,Country Index,33376.52
+2025-08-27,NIKKEI,Nikkei 225,Country Index,33765.95
+2025-08-28,NIKKEI,Nikkei 225,Country Index,33237.16
+2025-08-29,NIKKEI,Nikkei 225,Country Index,32971.01
+2025-09-01,NIKKEI,Nikkei 225,Country Index,33439.55
+2025-09-02,NIKKEI,Nikkei 225,Country Index,32718.52
+2025-09-03,NIKKEI,Nikkei 225,Country Index,32887.6
+2025-09-04,NIKKEI,Nikkei 225,Country Index,32486.21
+2025-09-05,NIKKEI,Nikkei 225,Country Index,32432.04
+2025-09-08,NIKKEI,Nikkei 225,Country Index,32366.79
+2025-09-09,NIKKEI,Nikkei 225,Country Index,32878.99
+2025-09-10,NIKKEI,Nikkei 225,Country Index,32616.07
+2025-09-11,NIKKEI,Nikkei 225,Country Index,32585.21
+2025-09-12,NIKKEI,Nikkei 225,Country Index,32770.06
+2025-09-15,NIKKEI,Nikkei 225,Country Index,32682.65
+2025-09-16,NIKKEI,Nikkei 225,Country Index,32418.75
+2025-09-17,NIKKEI,Nikkei 225,Country Index,32392.32
+2025-09-18,NIKKEI,Nikkei 225,Country Index,32413.35
+2025-09-19,NIKKEI,Nikkei 225,Country Index,32678.32
+2025-09-22,NIKKEI,Nikkei 225,Country Index,32378.8
+2025-09-23,NIKKEI,Nikkei 225,Country Index,32234.57
+2025-09-24,NIKKEI,Nikkei 225,Country Index,32328.05
+2025-09-25,NIKKEI,Nikkei 225,Country Index,32271.98
+2025-09-26,NIKKEI,Nikkei 225,Country Index,32211.2
+2025-09-29,NIKKEI,Nikkei 225,Country Index,32202.8
+2025-09-30,NIKKEI,Nikkei 225,Country Index,31987.56
+2025-10-01,NIKKEI,Nikkei 225,Country Index,31743.04
+2025-10-02,NIKKEI,Nikkei 225,Country Index,31875.34
+2025-10-03,NIKKEI,Nikkei 225,Country Index,31544.03
+2025-10-06,NIKKEI,Nikkei 225,Country Index,31894.49
+2025-10-07,NIKKEI,Nikkei 225,Country Index,31962.55
+2025-10-08,NIKKEI,Nikkei 225,Country Index,31578.15
+2025-10-09,NIKKEI,Nikkei 225,Country Index,31667.24
+2025-10-10,NIKKEI,Nikkei 225,Country Index,31722.78
+2025-10-13,NIKKEI,Nikkei 225,Country Index,31958.72
+2025-10-14,NIKKEI,Nikkei 225,Country Index,32317.92
+2025-10-15,NIKKEI,Nikkei 225,Country Index,32213.93
+2025-10-16,NIKKEI,Nikkei 225,Country Index,32006.89
+2025-10-17,NIKKEI,Nikkei 225,Country Index,31833.2
+2025-10-20,NIKKEI,Nikkei 225,Country Index,31548.07
+2025-10-21,NIKKEI,Nikkei 225,Country Index,31336.86
+2025-10-22,NIKKEI,Nikkei 225,Country Index,31435.0
+2025-10-23,NIKKEI,Nikkei 225,Country Index,31454.07
+2025-10-24,NIKKEI,Nikkei 225,Country Index,31322.76
+2025-10-27,NIKKEI,Nikkei 225,Country Index,31119.5
+2025-10-28,NIKKEI,Nikkei 225,Country Index,31239.62
+2025-10-29,NIKKEI,Nikkei 225,Country Index,31109.03
+2025-10-30,NIKKEI,Nikkei 225,Country Index,30820.72
+2025-10-31,NIKKEI,Nikkei 225,Country Index,30796.08
+2025-11-03,NIKKEI,Nikkei 225,Country Index,30739.29
+2025-11-04,NIKKEI,Nikkei 225,Country Index,30448.15
+2025-11-05,NIKKEI,Nikkei 225,Country Index,30709.3
+2025-11-06,NIKKEI,Nikkei 225,Country Index,30978.9
+2025-11-07,NIKKEI,Nikkei 225,Country Index,31014.59
+2025-11-10,NIKKEI,Nikkei 225,Country Index,31077.53
+2025-11-11,NIKKEI,Nikkei 225,Country Index,31258.17
+2025-11-12,NIKKEI,Nikkei 225,Country Index,31274.63
+2025-11-13,NIKKEI,Nikkei 225,Country Index,31565.6
+2025-11-14,NIKKEI,Nikkei 225,Country Index,32089.03
+2025-11-17,NIKKEI,Nikkei 225,Country Index,32141.25
+2025-11-18,NIKKEI,Nikkei 225,Country Index,32303.76
+2025-11-19,NIKKEI,Nikkei 225,Country Index,32600.31
+2025-11-20,NIKKEI,Nikkei 225,Country Index,32524.62
+2025-11-21,NIKKEI,Nikkei 225,Country Index,32205.09
+2025-11-24,NIKKEI,Nikkei 225,Country Index,32511.21
+2025-11-25,NIKKEI,Nikkei 225,Country Index,32055.94
+2025-11-26,NIKKEI,Nikkei 225,Country Index,32629.54
+2025-11-27,NIKKEI,Nikkei 225,Country Index,32928.64
+2025-11-28,NIKKEI,Nikkei 225,Country Index,33016.78
+2025-12-01,NIKKEI,Nikkei 225,Country Index,33062.12
+2025-12-02,NIKKEI,Nikkei 225,Country Index,33641.31
+2025-12-03,NIKKEI,Nikkei 225,Country Index,33368.2
+2025-12-04,NIKKEI,Nikkei 225,Country Index,33029.11
+2025-12-05,NIKKEI,Nikkei 225,Country Index,32869.41
+2025-12-08,NIKKEI,Nikkei 225,Country Index,32815.02
+2025-12-09,NIKKEI,Nikkei 225,Country Index,32528.04
+2025-12-10,NIKKEI,Nikkei 225,Country Index,32601.56
+2025-12-11,NIKKEI,Nikkei 225,Country Index,32669.06
+2025-12-12,NIKKEI,Nikkei 225,Country Index,32441.25
+2025-12-15,NIKKEI,Nikkei 225,Country Index,32959.17
+2025-12-16,NIKKEI,Nikkei 225,Country Index,32546.78
+2025-12-17,NIKKEI,Nikkei 225,Country Index,32174.41
+2025-12-18,NIKKEI,Nikkei 225,Country Index,32310.66
+2025-12-19,NIKKEI,Nikkei 225,Country Index,32267.48
+2025-12-22,NIKKEI,Nikkei 225,Country Index,32415.09
+2025-12-23,NIKKEI,Nikkei 225,Country Index,32243.2
+2025-12-24,NIKKEI,Nikkei 225,Country Index,31944.32
+2025-12-25,NIKKEI,Nikkei 225,Country Index,31764.92
+2025-12-26,NIKKEI,Nikkei 225,Country Index,31574.04
+2025-12-29,NIKKEI,Nikkei 225,Country Index,31745.82
+2025-12-30,NIKKEI,Nikkei 225,Country Index,31614.43
+2025-12-31,NIKKEI,Nikkei 225,Country Index,31855.38
+2026-01-01,NIKKEI,Nikkei 225,Country Index,32044.65
+2026-01-02,NIKKEI,Nikkei 225,Country Index,32371.73
+2026-01-05,NIKKEI,Nikkei 225,Country Index,32658.06
+2026-01-06,NIKKEI,Nikkei 225,Country Index,32909.74
+2026-01-07,NIKKEI,Nikkei 225,Country Index,33157.72
+2026-01-08,NIKKEI,Nikkei 225,Country Index,33001.23
+2026-01-09,NIKKEI,Nikkei 225,Country Index,32924.28
+2026-01-12,NIKKEI,Nikkei 225,Country Index,32355.94
+2026-01-13,NIKKEI,Nikkei 225,Country Index,32448.61
+2026-01-14,NIKKEI,Nikkei 225,Country Index,32242.92
+2026-01-15,NIKKEI,Nikkei 225,Country Index,32366.93
+2026-01-16,NIKKEI,Nikkei 225,Country Index,32529.19
+2026-01-19,NIKKEI,Nikkei 225,Country Index,32110.49
+2026-01-20,NIKKEI,Nikkei 225,Country Index,31799.49
+2026-01-21,NIKKEI,Nikkei 225,Country Index,31691.41
+2026-01-22,NIKKEI,Nikkei 225,Country Index,31532.23
+2026-01-23,NIKKEI,Nikkei 225,Country Index,31578.19
+2026-01-26,NIKKEI,Nikkei 225,Country Index,31226.77
+2026-01-27,NIKKEI,Nikkei 225,Country Index,31235.36
+2026-01-28,NIKKEI,Nikkei 225,Country Index,30728.3
+2026-01-29,NIKKEI,Nikkei 225,Country Index,30092.69
+2026-01-30,NIKKEI,Nikkei 225,Country Index,30290.71
+2026-02-02,NIKKEI,Nikkei 225,Country Index,29881.99
+2026-02-03,NIKKEI,Nikkei 225,Country Index,29689.99
+2026-02-04,NIKKEI,Nikkei 225,Country Index,29257.03
+2026-02-05,NIKKEI,Nikkei 225,Country Index,28832.45
+2026-02-06,NIKKEI,Nikkei 225,Country Index,28690.45
+2026-02-09,NIKKEI,Nikkei 225,Country Index,28545.9
+2026-02-10,NIKKEI,Nikkei 225,Country Index,28779.63
+2026-02-11,NIKKEI,Nikkei 225,Country Index,28869.46
+2026-02-12,NIKKEI,Nikkei 225,Country Index,28764.64
+2026-02-13,NIKKEI,Nikkei 225,Country Index,28938.64
+2026-02-16,NIKKEI,Nikkei 225,Country Index,29212.44
+2026-02-17,NIKKEI,Nikkei 225,Country Index,29293.24
+2026-02-18,NIKKEI,Nikkei 225,Country Index,29146.93
+2026-02-19,NIKKEI,Nikkei 225,Country Index,29396.15
+2026-02-20,NIKKEI,Nikkei 225,Country Index,29857.23
+2026-02-23,NIKKEI,Nikkei 225,Country Index,30011.61
+2026-02-24,NIKKEI,Nikkei 225,Country Index,30483.72
+2026-02-25,NIKKEI,Nikkei 225,Country Index,30719.28
+2026-02-26,NIKKEI,Nikkei 225,Country Index,30934.5
+2026-02-27,NIKKEI,Nikkei 225,Country Index,30581.95
+2026-03-02,NIKKEI,Nikkei 225,Country Index,30227.24
+2026-03-03,NIKKEI,Nikkei 225,Country Index,30182.85
+2026-03-04,NIKKEI,Nikkei 225,Country Index,29674.71
+2026-03-05,NIKKEI,Nikkei 225,Country Index,29479.31
+2026-03-06,NIKKEI,Nikkei 225,Country Index,29694.91
+2026-03-09,NIKKEI,Nikkei 225,Country Index,29480.56
+2026-03-10,NIKKEI,Nikkei 225,Country Index,29604.18
+2026-03-11,NIKKEI,Nikkei 225,Country Index,29199.19
+2026-03-12,NIKKEI,Nikkei 225,Country Index,29038.49
+2026-03-13,NIKKEI,Nikkei 225,Country Index,29298.08
+2026-03-16,NIKKEI,Nikkei 225,Country Index,29334.07
+2026-03-17,NIKKEI,Nikkei 225,Country Index,29393.82
+2026-03-18,NIKKEI,Nikkei 225,Country Index,29849.61
+2026-03-19,NIKKEI,Nikkei 225,Country Index,30197.76
+2026-03-20,NIKKEI,Nikkei 225,Country Index,29927.4
+2026-03-23,NIKKEI,Nikkei 225,Country Index,30284.44
+2026-03-24,NIKKEI,Nikkei 225,Country Index,30090.58
+2026-03-25,NIKKEI,Nikkei 225,Country Index,30069.81
+2026-03-26,NIKKEI,Nikkei 225,Country Index,30059.42
+2026-03-27,NIKKEI,Nikkei 225,Country Index,30352.11
+2026-03-30,NIKKEI,Nikkei 225,Country Index,30013.62
+2026-03-31,NIKKEI,Nikkei 225,Country Index,30130.7
+2026-04-01,NIKKEI,Nikkei 225,Country Index,30269.86
+2026-04-02,NIKKEI,Nikkei 225,Country Index,30493.28
+2026-04-03,NIKKEI,Nikkei 225,Country Index,30423.25
+2026-04-06,NIKKEI,Nikkei 225,Country Index,30705.1
+2026-04-07,NIKKEI,Nikkei 225,Country Index,30490.2
+2026-04-08,NIKKEI,Nikkei 225,Country Index,30816.02
+2026-04-09,NIKKEI,Nikkei 225,Country Index,30913.46
+2026-04-10,NIKKEI,Nikkei 225,Country Index,30497.4
+2026-04-13,NIKKEI,Nikkei 225,Country Index,30611.51
+2026-04-14,NIKKEI,Nikkei 225,Country Index,30660.28
+2026-04-15,NIKKEI,Nikkei 225,Country Index,30553.98
+2026-04-16,NIKKEI,Nikkei 225,Country Index,30338.2
+2026-04-17,NIKKEI,Nikkei 225,Country Index,30267.5
+2026-04-20,NIKKEI,Nikkei 225,Country Index,29851.87
+2026-04-21,NIKKEI,Nikkei 225,Country Index,30330.9
+2026-04-22,NIKKEI,Nikkei 225,Country Index,30005.76
+2026-04-23,NIKKEI,Nikkei 225,Country Index,29817.61
+2026-04-24,NIKKEI,Nikkei 225,Country Index,30142.59
+2026-04-27,NIKKEI,Nikkei 225,Country Index,30311.07
+2026-04-28,NIKKEI,Nikkei 225,Country Index,30519.65
+2026-04-29,NIKKEI,Nikkei 225,Country Index,30960.75
+2026-04-30,NIKKEI,Nikkei 225,Country Index,30870.43
+2026-05-01,NIKKEI,Nikkei 225,Country Index,30565.06
+2026-05-04,NIKKEI,Nikkei 225,Country Index,30811.73
+2026-05-05,NIKKEI,Nikkei 225,Country Index,31046.29
+2026-05-06,NIKKEI,Nikkei 225,Country Index,30951.24
+2026-05-07,NIKKEI,Nikkei 225,Country Index,30580.31
+2026-05-08,NIKKEI,Nikkei 225,Country Index,30941.25
+2025-05-12,VIX,VIX,Volatility,14.75
+2025-05-13,VIX,VIX,Volatility,14.14
+2025-05-14,VIX,VIX,Volatility,14.47
+2025-05-15,VIX,VIX,Volatility,13.85
+2025-05-16,VIX,VIX,Volatility,13.65
+2025-05-19,VIX,VIX,Volatility,13.19
+2025-05-20,VIX,VIX,Volatility,12.94
+2025-05-21,VIX,VIX,Volatility,12.62
+2025-05-22,VIX,VIX,Volatility,12.39
+2025-05-23,VIX,VIX,Volatility,12.66
+2025-05-26,VIX,VIX,Volatility,12.78
+2025-05-27,VIX,VIX,Volatility,13.02
+2025-05-28,VIX,VIX,Volatility,13.45
+2025-05-29,VIX,VIX,Volatility,13.31
+2025-05-30,VIX,VIX,Volatility,13.34
+2025-06-02,VIX,VIX,Volatility,13.56
+2025-06-03,VIX,VIX,Volatility,14.26
+2025-06-04,VIX,VIX,Volatility,14.65
+2025-06-05,VIX,VIX,Volatility,15.27
+2025-06-06,VIX,VIX,Volatility,15.74
+2025-06-09,VIX,VIX,Volatility,16.25
+2025-06-10,VIX,VIX,Volatility,15.39
+2025-06-11,VIX,VIX,Volatility,15.8
+2025-06-12,VIX,VIX,Volatility,15.91
+2025-06-13,VIX,VIX,Volatility,15.95
+2025-06-16,VIX,VIX,Volatility,15.7
+2025-06-17,VIX,VIX,Volatility,15.51
+2025-06-18,VIX,VIX,Volatility,15.71
+2025-06-19,VIX,VIX,Volatility,16.12
+2025-06-20,VIX,VIX,Volatility,15.4
+2025-06-23,VIX,VIX,Volatility,15.51
+2025-06-24,VIX,VIX,Volatility,15.26
+2025-06-25,VIX,VIX,Volatility,14.83
+2025-06-26,VIX,VIX,Volatility,15.01
+2025-06-27,VIX,VIX,Volatility,14.87
+2025-06-30,VIX,VIX,Volatility,14.59
+2025-07-01,VIX,VIX,Volatility,14.26
+2025-07-02,VIX,VIX,Volatility,14.39
+2025-07-03,VIX,VIX,Volatility,14.39
+2025-07-04,VIX,VIX,Volatility,13.92
+2025-07-07,VIX,VIX,Volatility,13.58
+2025-07-08,VIX,VIX,Volatility,13.51
+2025-07-09,VIX,VIX,Volatility,13.68
+2025-07-10,VIX,VIX,Volatility,13.25
+2025-07-11,VIX,VIX,Volatility,13.45
+2025-07-14,VIX,VIX,Volatility,13.12
+2025-07-15,VIX,VIX,Volatility,14.2
+2025-07-16,VIX,VIX,Volatility,13.8
+2025-07-17,VIX,VIX,Volatility,13.48
+2025-07-18,VIX,VIX,Volatility,13.56
+2025-07-21,VIX,VIX,Volatility,13.19
+2025-07-22,VIX,VIX,Volatility,13.52
+2025-07-23,VIX,VIX,Volatility,14.26
+2025-07-24,VIX,VIX,Volatility,14.09
+2025-07-25,VIX,VIX,Volatility,14.17
+2025-07-28,VIX,VIX,Volatility,13.95
+2025-07-29,VIX,VIX,Volatility,13.94
+2025-07-30,VIX,VIX,Volatility,14.54
+2025-07-31,VIX,VIX,Volatility,14.93
+2025-08-01,VIX,VIX,Volatility,14.52
+2025-08-04,VIX,VIX,Volatility,15.2
+2025-08-05,VIX,VIX,Volatility,15.72
+2025-08-06,VIX,VIX,Volatility,15.95
+2025-08-07,VIX,VIX,Volatility,15.63
+2025-08-08,VIX,VIX,Volatility,15.66
+2025-08-11,VIX,VIX,Volatility,15.28
+2025-08-12,VIX,VIX,Volatility,15.49
+2025-08-13,VIX,VIX,Volatility,15.33
+2025-08-14,VIX,VIX,Volatility,14.3
+2025-08-15,VIX,VIX,Volatility,14.69
+2025-08-18,VIX,VIX,Volatility,14.77
+2025-08-19,VIX,VIX,Volatility,15.24
+2025-08-20,VIX,VIX,Volatility,15.17
+2025-08-21,VIX,VIX,Volatility,15.25
+2025-08-22,VIX,VIX,Volatility,15.75
+2025-08-25,VIX,VIX,Volatility,15.92
+2025-08-26,VIX,VIX,Volatility,16.05
+2025-08-27,VIX,VIX,Volatility,17.59
+2025-08-28,VIX,VIX,Volatility,17.49
+2025-08-29,VIX,VIX,Volatility,17.57
+2025-09-01,VIX,VIX,Volatility,18.47
+2025-09-02,VIX,VIX,Volatility,18.01
+2025-09-03,VIX,VIX,Volatility,17.44
+2025-09-04,VIX,VIX,Volatility,16.68
+2025-09-05,VIX,VIX,Volatility,16.93
+2025-09-08,VIX,VIX,Volatility,17.24
+2025-09-09,VIX,VIX,Volatility,17.61
+2025-09-10,VIX,VIX,Volatility,16.89
+2025-09-11,VIX,VIX,Volatility,17.38
+2025-09-12,VIX,VIX,Volatility,18.0
+2025-09-15,VIX,VIX,Volatility,17.93
+2025-09-16,VIX,VIX,Volatility,17.94
+2025-09-17,VIX,VIX,Volatility,18.29
+2025-09-18,VIX,VIX,Volatility,18.48
+2025-09-19,VIX,VIX,Volatility,18.83
+2025-09-22,VIX,VIX,Volatility,18.21
+2025-09-23,VIX,VIX,Volatility,18.1
+2025-09-24,VIX,VIX,Volatility,17.43
+2025-09-25,VIX,VIX,Volatility,17.75
+2025-09-26,VIX,VIX,Volatility,18.03
+2025-09-29,VIX,VIX,Volatility,17.97
+2025-09-30,VIX,VIX,Volatility,18.12
+2025-10-01,VIX,VIX,Volatility,17.27
+2025-10-02,VIX,VIX,Volatility,17.7
+2025-10-03,VIX,VIX,Volatility,17.45
+2025-10-06,VIX,VIX,Volatility,17.51
+2025-10-07,VIX,VIX,Volatility,18.09
+2025-10-08,VIX,VIX,Volatility,17.68
+2025-10-09,VIX,VIX,Volatility,18.31
+2025-10-10,VIX,VIX,Volatility,18.37
+2025-10-13,VIX,VIX,Volatility,18.39
+2025-10-14,VIX,VIX,Volatility,18.69
+2025-10-15,VIX,VIX,Volatility,17.99
+2025-10-16,VIX,VIX,Volatility,18.31
+2025-10-17,VIX,VIX,Volatility,18.34
+2025-10-20,VIX,VIX,Volatility,18.91
+2025-10-21,VIX,VIX,Volatility,18.79
+2025-10-22,VIX,VIX,Volatility,18.59
+2025-10-23,VIX,VIX,Volatility,18.8
+2025-10-24,VIX,VIX,Volatility,18.76
+2025-10-27,VIX,VIX,Volatility,18.11
+2025-10-28,VIX,VIX,Volatility,18.01
+2025-10-29,VIX,VIX,Volatility,18.69
+2025-10-30,VIX,VIX,Volatility,18.65
+2025-10-31,VIX,VIX,Volatility,18.17
+2025-11-03,VIX,VIX,Volatility,18.56
+2025-11-04,VIX,VIX,Volatility,17.54
+2025-11-05,VIX,VIX,Volatility,16.43
+2025-11-06,VIX,VIX,Volatility,16.43
+2025-11-07,VIX,VIX,Volatility,16.53
+2025-11-10,VIX,VIX,Volatility,16.64
+2025-11-11,VIX,VIX,Volatility,16.21
+2025-11-12,VIX,VIX,Volatility,16.14
+2025-11-13,VIX,VIX,Volatility,15.47
+2025-11-14,VIX,VIX,Volatility,15.58
+2025-11-17,VIX,VIX,Volatility,14.83
+2025-11-18,VIX,VIX,Volatility,14.77
+2025-11-19,VIX,VIX,Volatility,14.9
+2025-11-20,VIX,VIX,Volatility,14.12
+2025-11-21,VIX,VIX,Volatility,13.91
+2025-11-24,VIX,VIX,Volatility,14.24
+2025-11-25,VIX,VIX,Volatility,14.91
+2025-11-26,VIX,VIX,Volatility,14.25
+2025-11-27,VIX,VIX,Volatility,14.4
+2025-11-28,VIX,VIX,Volatility,13.88
+2025-12-01,VIX,VIX,Volatility,13.32
+2025-12-02,VIX,VIX,Volatility,13.97
+2025-12-03,VIX,VIX,Volatility,14.26
+2025-12-04,VIX,VIX,Volatility,13.92
+2025-12-05,VIX,VIX,Volatility,14.02
+2025-12-08,VIX,VIX,Volatility,14.29
+2025-12-09,VIX,VIX,Volatility,14.38
+2025-12-10,VIX,VIX,Volatility,15.35
+2025-12-11,VIX,VIX,Volatility,15.64
+2025-12-12,VIX,VIX,Volatility,14.24
+2025-12-15,VIX,VIX,Volatility,14.12
+2025-12-16,VIX,VIX,Volatility,13.82
+2025-12-17,VIX,VIX,Volatility,13.74
+2025-12-18,VIX,VIX,Volatility,13.75
+2025-12-19,VIX,VIX,Volatility,13.48
+2025-12-22,VIX,VIX,Volatility,13.05
+2025-12-23,VIX,VIX,Volatility,13.58
+2025-12-24,VIX,VIX,Volatility,13.83
+2025-12-25,VIX,VIX,Volatility,13.55
+2025-12-26,VIX,VIX,Volatility,13.83
+2025-12-29,VIX,VIX,Volatility,14.11
+2025-12-30,VIX,VIX,Volatility,14.65
+2025-12-31,VIX,VIX,Volatility,14.19
+2026-01-01,VIX,VIX,Volatility,14.52
+2026-01-02,VIX,VIX,Volatility,14.25
+2026-01-05,VIX,VIX,Volatility,14.75
+2026-01-06,VIX,VIX,Volatility,14.66
+2026-01-07,VIX,VIX,Volatility,13.66
+2026-01-08,VIX,VIX,Volatility,13.67
+2026-01-09,VIX,VIX,Volatility,12.94
+2026-01-12,VIX,VIX,Volatility,12.85
+2026-01-13,VIX,VIX,Volatility,12.82
+2026-01-14,VIX,VIX,Volatility,12.67
+2026-01-15,VIX,VIX,Volatility,12.1
+2026-01-16,VIX,VIX,Volatility,11.69
+2026-01-19,VIX,VIX,Volatility,11.39
+2026-01-20,VIX,VIX,Volatility,11.3
+2026-01-21,VIX,VIX,Volatility,11.73
+2026-01-22,VIX,VIX,Volatility,11.97
+2026-01-23,VIX,VIX,Volatility,11.8
+2026-01-26,VIX,VIX,Volatility,12.24
+2026-01-27,VIX,VIX,Volatility,11.74
+2026-01-28,VIX,VIX,Volatility,11.97
+2026-01-29,VIX,VIX,Volatility,11.9
+2026-01-30,VIX,VIX,Volatility,11.98
+2026-02-02,VIX,VIX,Volatility,12.25
+2026-02-03,VIX,VIX,Volatility,12.04
+2026-02-04,VIX,VIX,Volatility,12.36
+2026-02-05,VIX,VIX,Volatility,12.4
+2026-02-06,VIX,VIX,Volatility,13.34
+2026-02-09,VIX,VIX,Volatility,13.26
+2026-02-10,VIX,VIX,Volatility,13.81
+2026-02-11,VIX,VIX,Volatility,14.12
+2026-02-12,VIX,VIX,Volatility,13.67
+2026-02-13,VIX,VIX,Volatility,14.27
+2026-02-16,VIX,VIX,Volatility,13.86
+2026-02-17,VIX,VIX,Volatility,12.98
+2026-02-18,VIX,VIX,Volatility,13.35
+2026-02-19,VIX,VIX,Volatility,13.82
+2026-02-20,VIX,VIX,Volatility,13.89
+2026-02-23,VIX,VIX,Volatility,13.82
+2026-02-24,VIX,VIX,Volatility,14.53
+2026-02-25,VIX,VIX,Volatility,14.88
+2026-02-26,VIX,VIX,Volatility,14.64
+2026-02-27,VIX,VIX,Volatility,15.01
+2026-03-02,VIX,VIX,Volatility,14.5
+2026-03-03,VIX,VIX,Volatility,14.31
+2026-03-04,VIX,VIX,Volatility,13.9
+2026-03-05,VIX,VIX,Volatility,13.03
+2026-03-06,VIX,VIX,Volatility,12.62
+2026-03-09,VIX,VIX,Volatility,13.12
+2026-03-10,VIX,VIX,Volatility,12.74
+2026-03-11,VIX,VIX,Volatility,12.57
+2026-03-12,VIX,VIX,Volatility,12.18
+2026-03-13,VIX,VIX,Volatility,12.54
+2026-03-16,VIX,VIX,Volatility,12.58
+2026-03-17,VIX,VIX,Volatility,12.81
+2026-03-18,VIX,VIX,Volatility,12.82
+2026-03-19,VIX,VIX,Volatility,12.42
+2026-03-20,VIX,VIX,Volatility,12.1
+2026-03-23,VIX,VIX,Volatility,12.45
+2026-03-24,VIX,VIX,Volatility,12.48
+2026-03-25,VIX,VIX,Volatility,12.81
+2026-03-26,VIX,VIX,Volatility,11.65
+2026-03-27,VIX,VIX,Volatility,12.08
+2026-03-30,VIX,VIX,Volatility,11.95
+2026-03-31,VIX,VIX,Volatility,12.77
+2026-04-01,VIX,VIX,Volatility,12.63
+2026-04-02,VIX,VIX,Volatility,12.69
+2026-04-03,VIX,VIX,Volatility,12.99
+2026-04-06,VIX,VIX,Volatility,12.71
+2026-04-07,VIX,VIX,Volatility,13.09
+2026-04-08,VIX,VIX,Volatility,12.89
+2026-04-09,VIX,VIX,Volatility,13.44
+2026-04-10,VIX,VIX,Volatility,13.82
+2026-04-13,VIX,VIX,Volatility,14.08
+2026-04-14,VIX,VIX,Volatility,13.84
+2026-04-15,VIX,VIX,Volatility,13.81
+2026-04-16,VIX,VIX,Volatility,13.99
+2026-04-17,VIX,VIX,Volatility,13.2
+2026-04-20,VIX,VIX,Volatility,13.04
+2026-04-21,VIX,VIX,Volatility,13.46
+2026-04-22,VIX,VIX,Volatility,13.01
+2026-04-23,VIX,VIX,Volatility,13.56
+2026-04-24,VIX,VIX,Volatility,13.37
+2026-04-27,VIX,VIX,Volatility,13.55
+2026-04-28,VIX,VIX,Volatility,13.15
+2026-04-29,VIX,VIX,Volatility,13.4
+2026-04-30,VIX,VIX,Volatility,13.64
+2026-05-01,VIX,VIX,Volatility,14.17
+2026-05-04,VIX,VIX,Volatility,14.8
+2026-05-05,VIX,VIX,Volatility,15.43
+2026-05-06,VIX,VIX,Volatility,15.59
+2026-05-07,VIX,VIX,Volatility,15.09
+2026-05-08,VIX,VIX,Volatility,15.75
+2025-05-12,US10Y,US 10Y Yield,Rates,4.1
+2025-05-13,US10Y,US 10Y Yield,Rates,4.101
+2025-05-14,US10Y,US 10Y Yield,Rates,4.102
+2025-05-15,US10Y,US 10Y Yield,Rates,4.102
+2025-05-16,US10Y,US 10Y Yield,Rates,4.102
+2025-05-19,US10Y,US 10Y Yield,Rates,4.102
+2025-05-20,US10Y,US 10Y Yield,Rates,4.103
+2025-05-21,US10Y,US 10Y Yield,Rates,4.105
+2025-05-22,US10Y,US 10Y Yield,Rates,4.104
+2025-05-23,US10Y,US 10Y Yield,Rates,4.107
+2025-05-26,US10Y,US 10Y Yield,Rates,4.109
+2025-05-27,US10Y,US 10Y Yield,Rates,4.109
+2025-05-28,US10Y,US 10Y Yield,Rates,4.11
+2025-05-29,US10Y,US 10Y Yield,Rates,4.112
+2025-05-30,US10Y,US 10Y Yield,Rates,4.114
+2025-06-02,US10Y,US 10Y Yield,Rates,4.114
+2025-06-03,US10Y,US 10Y Yield,Rates,4.116
+2025-06-04,US10Y,US 10Y Yield,Rates,4.116
+2025-06-05,US10Y,US 10Y Yield,Rates,4.118
+2025-06-06,US10Y,US 10Y Yield,Rates,4.118
+2025-06-09,US10Y,US 10Y Yield,Rates,4.118
+2025-06-10,US10Y,US 10Y Yield,Rates,4.118
+2025-06-11,US10Y,US 10Y Yield,Rates,4.117
+2025-06-12,US10Y,US 10Y Yield,Rates,4.117
+2025-06-13,US10Y,US 10Y Yield,Rates,4.117
+2025-06-16,US10Y,US 10Y Yield,Rates,4.117
+2025-06-17,US10Y,US 10Y Yield,Rates,4.116
+2025-06-18,US10Y,US 10Y Yield,Rates,4.117
+2025-06-19,US10Y,US 10Y Yield,Rates,4.118
+2025-06-20,US10Y,US 10Y Yield,Rates,4.121
+2025-06-23,US10Y,US 10Y Yield,Rates,4.121
+2025-06-24,US10Y,US 10Y Yield,Rates,4.121
+2025-06-25,US10Y,US 10Y Yield,Rates,4.122
+2025-06-26,US10Y,US 10Y Yield,Rates,4.123
+2025-06-27,US10Y,US 10Y Yield,Rates,4.124
+2025-06-30,US10Y,US 10Y Yield,Rates,4.126
+2025-07-01,US10Y,US 10Y Yield,Rates,4.125
+2025-07-02,US10Y,US 10Y Yield,Rates,4.125
+2025-07-03,US10Y,US 10Y Yield,Rates,4.127
+2025-07-04,US10Y,US 10Y Yield,Rates,4.128
+2025-07-07,US10Y,US 10Y Yield,Rates,4.129
+2025-07-08,US10Y,US 10Y Yield,Rates,4.13
+2025-07-09,US10Y,US 10Y Yield,Rates,4.132
+2025-07-10,US10Y,US 10Y Yield,Rates,4.134
+2025-07-11,US10Y,US 10Y Yield,Rates,4.135
+2025-07-14,US10Y,US 10Y Yield,Rates,4.135
+2025-07-15,US10Y,US 10Y Yield,Rates,4.135
+2025-07-16,US10Y,US 10Y Yield,Rates,4.135
+2025-07-17,US10Y,US 10Y Yield,Rates,4.136
+2025-07-18,US10Y,US 10Y Yield,Rates,4.136
+2025-07-21,US10Y,US 10Y Yield,Rates,4.136
+2025-07-22,US10Y,US 10Y Yield,Rates,4.137
+2025-07-23,US10Y,US 10Y Yield,Rates,4.138
+2025-07-24,US10Y,US 10Y Yield,Rates,4.137
+2025-07-25,US10Y,US 10Y Yield,Rates,4.137
+2025-07-28,US10Y,US 10Y Yield,Rates,4.139
+2025-07-29,US10Y,US 10Y Yield,Rates,4.138
+2025-07-30,US10Y,US 10Y Yield,Rates,4.139
+2025-07-31,US10Y,US 10Y Yield,Rates,4.139
+2025-08-01,US10Y,US 10Y Yield,Rates,4.139
+2025-08-04,US10Y,US 10Y Yield,Rates,4.14
+2025-08-05,US10Y,US 10Y Yield,Rates,4.143
+2025-08-06,US10Y,US 10Y Yield,Rates,4.143
+2025-08-07,US10Y,US 10Y Yield,Rates,4.144
+2025-08-08,US10Y,US 10Y Yield,Rates,4.143
+2025-08-11,US10Y,US 10Y Yield,Rates,4.143
+2025-08-12,US10Y,US 10Y Yield,Rates,4.145
+2025-08-13,US10Y,US 10Y Yield,Rates,4.145
+2025-08-14,US10Y,US 10Y Yield,Rates,4.146
+2025-08-15,US10Y,US 10Y Yield,Rates,4.147
+2025-08-18,US10Y,US 10Y Yield,Rates,4.147
+2025-08-19,US10Y,US 10Y Yield,Rates,4.149
+2025-08-20,US10Y,US 10Y Yield,Rates,4.152
+2025-08-21,US10Y,US 10Y Yield,Rates,4.151
+2025-08-22,US10Y,US 10Y Yield,Rates,4.153
+2025-08-25,US10Y,US 10Y Yield,Rates,4.153
+2025-08-26,US10Y,US 10Y Yield,Rates,4.156
+2025-08-27,US10Y,US 10Y Yield,Rates,4.157
+2025-08-28,US10Y,US 10Y Yield,Rates,4.158
+2025-08-29,US10Y,US 10Y Yield,Rates,4.157
+2025-09-01,US10Y,US 10Y Yield,Rates,4.157
+2025-09-02,US10Y,US 10Y Yield,Rates,4.158
+2025-09-03,US10Y,US 10Y Yield,Rates,4.157
+2025-09-04,US10Y,US 10Y Yield,Rates,4.156
+2025-09-05,US10Y,US 10Y Yield,Rates,4.157
+2025-09-08,US10Y,US 10Y Yield,Rates,4.156
+2025-09-09,US10Y,US 10Y Yield,Rates,4.156
+2025-09-10,US10Y,US 10Y Yield,Rates,4.156
+2025-09-11,US10Y,US 10Y Yield,Rates,4.157
+2025-09-12,US10Y,US 10Y Yield,Rates,4.157
+2025-09-15,US10Y,US 10Y Yield,Rates,4.159
+2025-09-16,US10Y,US 10Y Yield,Rates,4.161
+2025-09-17,US10Y,US 10Y Yield,Rates,4.16
+2025-09-18,US10Y,US 10Y Yield,Rates,4.16
+2025-09-19,US10Y,US 10Y Yield,Rates,4.161
+2025-09-22,US10Y,US 10Y Yield,Rates,4.163
+2025-09-23,US10Y,US 10Y Yield,Rates,4.163
+2025-09-24,US10Y,US 10Y Yield,Rates,4.166
+2025-09-25,US10Y,US 10Y Yield,Rates,4.167
+2025-09-26,US10Y,US 10Y Yield,Rates,4.166
+2025-09-29,US10Y,US 10Y Yield,Rates,4.165
+2025-09-30,US10Y,US 10Y Yield,Rates,4.165
+2025-10-01,US10Y,US 10Y Yield,Rates,4.167
+2025-10-02,US10Y,US 10Y Yield,Rates,4.17
+2025-10-03,US10Y,US 10Y Yield,Rates,4.171
+2025-10-06,US10Y,US 10Y Yield,Rates,4.173
+2025-10-07,US10Y,US 10Y Yield,Rates,4.175
+2025-10-08,US10Y,US 10Y Yield,Rates,4.175
+2025-10-09,US10Y,US 10Y Yield,Rates,4.176
+2025-10-10,US10Y,US 10Y Yield,Rates,4.175
+2025-10-13,US10Y,US 10Y Yield,Rates,4.175
+2025-10-14,US10Y,US 10Y Yield,Rates,4.175
+2025-10-15,US10Y,US 10Y Yield,Rates,4.177
+2025-10-16,US10Y,US 10Y Yield,Rates,4.176
+2025-10-17,US10Y,US 10Y Yield,Rates,4.177
+2025-10-20,US10Y,US 10Y Yield,Rates,4.178
+2025-10-21,US10Y,US 10Y Yield,Rates,4.178
+2025-10-22,US10Y,US 10Y Yield,Rates,4.178
+2025-10-23,US10Y,US 10Y Yield,Rates,4.177
+2025-10-24,US10Y,US 10Y Yield,Rates,4.179
+2025-10-27,US10Y,US 10Y Yield,Rates,4.179
+2025-10-28,US10Y,US 10Y Yield,Rates,4.18
+2025-10-29,US10Y,US 10Y Yield,Rates,4.18
+2025-10-30,US10Y,US 10Y Yield,Rates,4.181
+2025-10-31,US10Y,US 10Y Yield,Rates,4.181
+2025-11-03,US10Y,US 10Y Yield,Rates,4.182
+2025-11-04,US10Y,US 10Y Yield,Rates,4.182
+2025-11-05,US10Y,US 10Y Yield,Rates,4.185
+2025-11-06,US10Y,US 10Y Yield,Rates,4.187
+2025-11-07,US10Y,US 10Y Yield,Rates,4.187
+2025-11-10,US10Y,US 10Y Yield,Rates,4.187
+2025-11-11,US10Y,US 10Y Yield,Rates,4.185
+2025-11-12,US10Y,US 10Y Yield,Rates,4.185
+2025-11-13,US10Y,US 10Y Yield,Rates,4.185
+2025-11-14,US10Y,US 10Y Yield,Rates,4.184
+2025-11-17,US10Y,US 10Y Yield,Rates,4.186
+2025-11-18,US10Y,US 10Y Yield,Rates,4.185
+2025-11-19,US10Y,US 10Y Yield,Rates,4.185
+2025-11-20,US10Y,US 10Y Yield,Rates,4.185
+2025-11-21,US10Y,US 10Y Yield,Rates,4.188
+2025-11-24,US10Y,US 10Y Yield,Rates,4.191
+2025-11-25,US10Y,US 10Y Yield,Rates,4.191
+2025-11-26,US10Y,US 10Y Yield,Rates,4.191
+2025-11-27,US10Y,US 10Y Yield,Rates,4.191
+2025-11-28,US10Y,US 10Y Yield,Rates,4.192
+2025-12-01,US10Y,US 10Y Yield,Rates,4.193
+2025-12-02,US10Y,US 10Y Yield,Rates,4.195
+2025-12-03,US10Y,US 10Y Yield,Rates,4.194
+2025-12-04,US10Y,US 10Y Yield,Rates,4.194
+2025-12-05,US10Y,US 10Y Yield,Rates,4.193
+2025-12-08,US10Y,US 10Y Yield,Rates,4.193
+2025-12-09,US10Y,US 10Y Yield,Rates,4.194
+2025-12-10,US10Y,US 10Y Yield,Rates,4.195
+2025-12-11,US10Y,US 10Y Yield,Rates,4.196
+2025-12-12,US10Y,US 10Y Yield,Rates,4.197
+2025-12-15,US10Y,US 10Y Yield,Rates,4.195
+2025-12-16,US10Y,US 10Y Yield,Rates,4.197
+2025-12-17,US10Y,US 10Y Yield,Rates,4.198
+2025-12-18,US10Y,US 10Y Yield,Rates,4.198
+2025-12-19,US10Y,US 10Y Yield,Rates,4.199
+2025-12-22,US10Y,US 10Y Yield,Rates,4.2
+2025-12-23,US10Y,US 10Y Yield,Rates,4.2
+2025-12-24,US10Y,US 10Y Yield,Rates,4.201
+2025-12-25,US10Y,US 10Y Yield,Rates,4.201
+2025-12-26,US10Y,US 10Y Yield,Rates,4.201
+2025-12-29,US10Y,US 10Y Yield,Rates,4.202
+2025-12-30,US10Y,US 10Y Yield,Rates,4.201
+2025-12-31,US10Y,US 10Y Yield,Rates,4.202
+2026-01-01,US10Y,US 10Y Yield,Rates,4.203
+2026-01-02,US10Y,US 10Y Yield,Rates,4.203
+2026-01-05,US10Y,US 10Y Yield,Rates,4.205
+2026-01-06,US10Y,US 10Y Yield,Rates,4.205
+2026-01-07,US10Y,US 10Y Yield,Rates,4.206
+2026-01-08,US10Y,US 10Y Yield,Rates,4.207
+2026-01-09,US10Y,US 10Y Yield,Rates,4.208
+2026-01-12,US10Y,US 10Y Yield,Rates,4.208
+2026-01-13,US10Y,US 10Y Yield,Rates,4.21
+2026-01-14,US10Y,US 10Y Yield,Rates,4.21
+2026-01-15,US10Y,US 10Y Yield,Rates,4.212
+2026-01-16,US10Y,US 10Y Yield,Rates,4.213
+2026-01-19,US10Y,US 10Y Yield,Rates,4.212
+2026-01-20,US10Y,US 10Y Yield,Rates,4.213
+2026-01-21,US10Y,US 10Y Yield,Rates,4.214
+2026-01-22,US10Y,US 10Y Yield,Rates,4.213
+2026-01-23,US10Y,US 10Y Yield,Rates,4.214
+2026-01-26,US10Y,US 10Y Yield,Rates,4.214
+2026-01-27,US10Y,US 10Y Yield,Rates,4.214
+2026-01-28,US10Y,US 10Y Yield,Rates,4.216
+2026-01-29,US10Y,US 10Y Yield,Rates,4.216
+2026-01-30,US10Y,US 10Y Yield,Rates,4.217
+2026-02-02,US10Y,US 10Y Yield,Rates,4.233
+2026-02-03,US10Y,US 10Y Yield,Rates,4.245
+2026-02-04,US10Y,US 10Y Yield,Rates,4.259
+2026-02-05,US10Y,US 10Y Yield,Rates,4.274
+2026-02-06,US10Y,US 10Y Yield,Rates,4.288
+2026-02-09,US10Y,US 10Y Yield,Rates,4.304
+2026-02-10,US10Y,US 10Y Yield,Rates,4.318
+2026-02-11,US10Y,US 10Y Yield,Rates,4.332
+2026-02-12,US10Y,US 10Y Yield,Rates,4.348
+2026-02-13,US10Y,US 10Y Yield,Rates,4.363
+2026-02-16,US10Y,US 10Y Yield,Rates,4.378
+2026-02-17,US10Y,US 10Y Yield,Rates,4.393
+2026-02-18,US10Y,US 10Y Yield,Rates,4.407
+2026-02-19,US10Y,US 10Y Yield,Rates,4.422
+2026-02-20,US10Y,US 10Y Yield,Rates,4.437
+2026-02-23,US10Y,US 10Y Yield,Rates,4.455
+2026-02-24,US10Y,US 10Y Yield,Rates,4.469
+2026-02-25,US10Y,US 10Y Yield,Rates,4.483
+2026-02-26,US10Y,US 10Y Yield,Rates,4.496
+2026-02-27,US10Y,US 10Y Yield,Rates,4.511
+2026-03-02,US10Y,US 10Y Yield,Rates,4.527
+2026-03-03,US10Y,US 10Y Yield,Rates,4.541
+2026-03-04,US10Y,US 10Y Yield,Rates,4.556
+2026-03-05,US10Y,US 10Y Yield,Rates,4.572
+2026-03-06,US10Y,US 10Y Yield,Rates,4.588
+2026-03-09,US10Y,US 10Y Yield,Rates,4.604
+2026-03-10,US10Y,US 10Y Yield,Rates,4.621
+2026-03-11,US10Y,US 10Y Yield,Rates,4.635
+2026-03-12,US10Y,US 10Y Yield,Rates,4.649
+2026-03-13,US10Y,US 10Y Yield,Rates,4.665
+2026-03-16,US10Y,US 10Y Yield,Rates,4.681
+2026-03-17,US10Y,US 10Y Yield,Rates,4.697
+2026-03-18,US10Y,US 10Y Yield,Rates,4.712
+2026-03-19,US10Y,US 10Y Yield,Rates,4.726
+2026-03-20,US10Y,US 10Y Yield,Rates,4.74
+2026-03-23,US10Y,US 10Y Yield,Rates,4.755
+2026-03-24,US10Y,US 10Y Yield,Rates,4.77
+2026-03-25,US10Y,US 10Y Yield,Rates,4.784
+2026-03-26,US10Y,US 10Y Yield,Rates,4.799
+2026-03-27,US10Y,US 10Y Yield,Rates,4.815
+2026-03-30,US10Y,US 10Y Yield,Rates,4.831
+2026-03-31,US10Y,US 10Y Yield,Rates,4.847
+2026-04-01,US10Y,US 10Y Yield,Rates,4.86
+2026-04-02,US10Y,US 10Y Yield,Rates,4.874
+2026-04-03,US10Y,US 10Y Yield,Rates,4.889
+2026-04-06,US10Y,US 10Y Yield,Rates,4.905
+2026-04-07,US10Y,US 10Y Yield,Rates,4.918
+2026-04-08,US10Y,US 10Y Yield,Rates,4.933
+2026-04-09,US10Y,US 10Y Yield,Rates,4.947
+2026-04-10,US10Y,US 10Y Yield,Rates,4.963
+2026-04-13,US10Y,US 10Y Yield,Rates,4.977
+2026-04-14,US10Y,US 10Y Yield,Rates,4.994
+2026-04-15,US10Y,US 10Y Yield,Rates,5.007
+2026-04-16,US10Y,US 10Y Yield,Rates,5.023
+2026-04-17,US10Y,US 10Y Yield,Rates,5.04
+2026-04-20,US10Y,US 10Y Yield,Rates,5.055
+2026-04-21,US10Y,US 10Y Yield,Rates,5.07
+2026-04-22,US10Y,US 10Y Yield,Rates,5.085
+2026-04-23,US10Y,US 10Y Yield,Rates,5.101
+2026-04-24,US10Y,US 10Y Yield,Rates,5.118
+2026-04-27,US10Y,US 10Y Yield,Rates,5.133
+2026-04-28,US10Y,US 10Y Yield,Rates,5.149
+2026-04-29,US10Y,US 10Y Yield,Rates,5.164
+2026-04-30,US10Y,US 10Y Yield,Rates,5.179
+2026-05-01,US10Y,US 10Y Yield,Rates,5.196
+2026-05-04,US10Y,US 10Y Yield,Rates,5.211
+2026-05-05,US10Y,US 10Y Yield,Rates,5.225
+2026-05-06,US10Y,US 10Y Yield,Rates,5.241
+2026-05-07,US10Y,US 10Y Yield,Rates,5.257
+2026-05-08,US10Y,US 10Y Yield,Rates,5.274
+2025-05-12,US2Y,US 2Y Yield,Rates,4.35
+2025-05-13,US2Y,US 2Y Yield,Rates,4.351
+2025-05-14,US2Y,US 2Y Yield,Rates,4.352
+2025-05-15,US2Y,US 2Y Yield,Rates,4.353
+2025-05-16,US2Y,US 2Y Yield,Rates,4.353
+2025-05-19,US2Y,US 2Y Yield,Rates,4.351
+2025-05-20,US2Y,US 2Y Yield,Rates,4.351
+2025-05-21,US2Y,US 2Y Yield,Rates,4.353
+2025-05-22,US2Y,US 2Y Yield,Rates,4.354
+2025-05-23,US2Y,US 2Y Yield,Rates,4.355
+2025-05-26,US2Y,US 2Y Yield,Rates,4.355
+2025-05-27,US2Y,US 2Y Yield,Rates,4.355
+2025-05-28,US2Y,US 2Y Yield,Rates,4.354
+2025-05-29,US2Y,US 2Y Yield,Rates,4.353
+2025-05-30,US2Y,US 2Y Yield,Rates,4.354
+2025-06-02,US2Y,US 2Y Yield,Rates,4.356
+2025-06-03,US2Y,US 2Y Yield,Rates,4.356
+2025-06-04,US2Y,US 2Y Yield,Rates,4.358
+2025-06-05,US2Y,US 2Y Yield,Rates,4.357
+2025-06-06,US2Y,US 2Y Yield,Rates,4.358
+2025-06-09,US2Y,US 2Y Yield,Rates,4.358
+2025-06-10,US2Y,US 2Y Yield,Rates,4.359
+2025-06-11,US2Y,US 2Y Yield,Rates,4.361
+2025-06-12,US2Y,US 2Y Yield,Rates,4.362
+2025-06-13,US2Y,US 2Y Yield,Rates,4.361
+2025-06-16,US2Y,US 2Y Yield,Rates,4.361
+2025-06-17,US2Y,US 2Y Yield,Rates,4.362
+2025-06-18,US2Y,US 2Y Yield,Rates,4.363
+2025-06-19,US2Y,US 2Y Yield,Rates,4.363
+2025-06-20,US2Y,US 2Y Yield,Rates,4.364
+2025-06-23,US2Y,US 2Y Yield,Rates,4.365
+2025-06-24,US2Y,US 2Y Yield,Rates,4.365
+2025-06-25,US2Y,US 2Y Yield,Rates,4.364
+2025-06-26,US2Y,US 2Y Yield,Rates,4.363
+2025-06-27,US2Y,US 2Y Yield,Rates,4.363
+2025-06-30,US2Y,US 2Y Yield,Rates,4.364
+2025-07-01,US2Y,US 2Y Yield,Rates,4.365
+2025-07-02,US2Y,US 2Y Yield,Rates,4.366
+2025-07-03,US2Y,US 2Y Yield,Rates,4.367
+2025-07-04,US2Y,US 2Y Yield,Rates,4.367
+2025-07-07,US2Y,US 2Y Yield,Rates,4.368
+2025-07-08,US2Y,US 2Y Yield,Rates,4.368
+2025-07-09,US2Y,US 2Y Yield,Rates,4.367
+2025-07-10,US2Y,US 2Y Yield,Rates,4.368
+2025-07-11,US2Y,US 2Y Yield,Rates,4.369
+2025-07-14,US2Y,US 2Y Yield,Rates,4.369
+2025-07-15,US2Y,US 2Y Yield,Rates,4.369
+2025-07-16,US2Y,US 2Y Yield,Rates,4.372
+2025-07-17,US2Y,US 2Y Yield,Rates,4.371
+2025-07-18,US2Y,US 2Y Yield,Rates,4.371
+2025-07-21,US2Y,US 2Y Yield,Rates,4.372
+2025-07-22,US2Y,US 2Y Yield,Rates,4.374
+2025-07-23,US2Y,US 2Y Yield,Rates,4.375
+2025-07-24,US2Y,US 2Y Yield,Rates,4.377
+2025-07-25,US2Y,US 2Y Yield,Rates,4.379
+2025-07-28,US2Y,US 2Y Yield,Rates,4.378
+2025-07-29,US2Y,US 2Y Yield,Rates,4.379
+2025-07-30,US2Y,US 2Y Yield,Rates,4.38
+2025-07-31,US2Y,US 2Y Yield,Rates,4.381
+2025-08-01,US2Y,US 2Y Yield,Rates,4.381
+2025-08-04,US2Y,US 2Y Yield,Rates,4.382
+2025-08-05,US2Y,US 2Y Yield,Rates,4.385
+2025-08-06,US2Y,US 2Y Yield,Rates,4.385
+2025-08-07,US2Y,US 2Y Yield,Rates,4.385
+2025-08-08,US2Y,US 2Y Yield,Rates,4.384
+2025-08-11,US2Y,US 2Y Yield,Rates,4.385
+2025-08-12,US2Y,US 2Y Yield,Rates,4.385
+2025-08-13,US2Y,US 2Y Yield,Rates,4.385
+2025-08-14,US2Y,US 2Y Yield,Rates,4.384
+2025-08-15,US2Y,US 2Y Yield,Rates,4.384
+2025-08-18,US2Y,US 2Y Yield,Rates,4.385
+2025-08-19,US2Y,US 2Y Yield,Rates,4.386
+2025-08-20,US2Y,US 2Y Yield,Rates,4.387
+2025-08-21,US2Y,US 2Y Yield,Rates,4.388
+2025-08-22,US2Y,US 2Y Yield,Rates,4.388
+2025-08-25,US2Y,US 2Y Yield,Rates,4.388
+2025-08-26,US2Y,US 2Y Yield,Rates,4.389
+2025-08-27,US2Y,US 2Y Yield,Rates,4.391
+2025-08-28,US2Y,US 2Y Yield,Rates,4.392
+2025-08-29,US2Y,US 2Y Yield,Rates,4.393
+2025-09-01,US2Y,US 2Y Yield,Rates,4.392
+2025-09-02,US2Y,US 2Y Yield,Rates,4.392
+2025-09-03,US2Y,US 2Y Yield,Rates,4.393
+2025-09-04,US2Y,US 2Y Yield,Rates,4.394
+2025-09-05,US2Y,US 2Y Yield,Rates,4.395
+2025-09-08,US2Y,US 2Y Yield,Rates,4.396
+2025-09-09,US2Y,US 2Y Yield,Rates,4.397
+2025-09-10,US2Y,US 2Y Yield,Rates,4.398
+2025-09-11,US2Y,US 2Y Yield,Rates,4.398
+2025-09-12,US2Y,US 2Y Yield,Rates,4.399
+2025-09-15,US2Y,US 2Y Yield,Rates,4.399
+2025-09-16,US2Y,US 2Y Yield,Rates,4.399
+2025-09-17,US2Y,US 2Y Yield,Rates,4.4
+2025-09-18,US2Y,US 2Y Yield,Rates,4.399
+2025-09-19,US2Y,US 2Y Yield,Rates,4.399
+2025-09-22,US2Y,US 2Y Yield,Rates,4.401
+2025-09-23,US2Y,US 2Y Yield,Rates,4.402
+2025-09-24,US2Y,US 2Y Yield,Rates,4.402
+2025-09-25,US2Y,US 2Y Yield,Rates,4.404
+2025-09-26,US2Y,US 2Y Yield,Rates,4.404
+2025-09-29,US2Y,US 2Y Yield,Rates,4.405
+2025-09-30,US2Y,US 2Y Yield,Rates,4.405
+2025-10-01,US2Y,US 2Y Yield,Rates,4.406
+2025-10-02,US2Y,US 2Y Yield,Rates,4.406
+2025-10-03,US2Y,US 2Y Yield,Rates,4.405
+2025-10-06,US2Y,US 2Y Yield,Rates,4.405
+2025-10-07,US2Y,US 2Y Yield,Rates,4.405
+2025-10-08,US2Y,US 2Y Yield,Rates,4.407
+2025-10-09,US2Y,US 2Y Yield,Rates,4.406
+2025-10-10,US2Y,US 2Y Yield,Rates,4.407
+2025-10-13,US2Y,US 2Y Yield,Rates,4.407
+2025-10-14,US2Y,US 2Y Yield,Rates,4.406
+2025-10-15,US2Y,US 2Y Yield,Rates,4.406
+2025-10-16,US2Y,US 2Y Yield,Rates,4.406
+2025-10-17,US2Y,US 2Y Yield,Rates,4.407
+2025-10-20,US2Y,US 2Y Yield,Rates,4.407
+2025-10-21,US2Y,US 2Y Yield,Rates,4.407
+2025-10-22,US2Y,US 2Y Yield,Rates,4.409
+2025-10-23,US2Y,US 2Y Yield,Rates,4.409
+2025-10-24,US2Y,US 2Y Yield,Rates,4.41
+2025-10-27,US2Y,US 2Y Yield,Rates,4.41
+2025-10-28,US2Y,US 2Y Yield,Rates,4.41
+2025-10-29,US2Y,US 2Y Yield,Rates,4.41
+2025-10-30,US2Y,US 2Y Yield,Rates,4.412
+2025-10-31,US2Y,US 2Y Yield,Rates,4.412
+2025-11-03,US2Y,US 2Y Yield,Rates,4.412
+2025-11-04,US2Y,US 2Y Yield,Rates,4.413
+2025-11-05,US2Y,US 2Y Yield,Rates,4.412
+2025-11-06,US2Y,US 2Y Yield,Rates,4.413
+2025-11-07,US2Y,US 2Y Yield,Rates,4.412
+2025-11-10,US2Y,US 2Y Yield,Rates,4.413
+2025-11-11,US2Y,US 2Y Yield,Rates,4.413
+2025-11-12,US2Y,US 2Y Yield,Rates,4.415
+2025-11-13,US2Y,US 2Y Yield,Rates,4.416
+2025-11-14,US2Y,US 2Y Yield,Rates,4.417
+2025-11-17,US2Y,US 2Y Yield,Rates,4.418
+2025-11-18,US2Y,US 2Y Yield,Rates,4.418
+2025-11-19,US2Y,US 2Y Yield,Rates,4.419
+2025-11-20,US2Y,US 2Y Yield,Rates,4.42
+2025-11-21,US2Y,US 2Y Yield,Rates,4.42
+2025-11-24,US2Y,US 2Y Yield,Rates,4.42
+2025-11-25,US2Y,US 2Y Yield,Rates,4.42
+2025-11-26,US2Y,US 2Y Yield,Rates,4.42
+2025-11-27,US2Y,US 2Y Yield,Rates,4.421
+2025-11-28,US2Y,US 2Y Yield,Rates,4.421
+2025-12-01,US2Y,US 2Y Yield,Rates,4.422
+2025-12-02,US2Y,US 2Y Yield,Rates,4.423
+2025-12-03,US2Y,US 2Y Yield,Rates,4.424
+2025-12-04,US2Y,US 2Y Yield,Rates,4.424
+2025-12-05,US2Y,US 2Y Yield,Rates,4.424
+2025-12-08,US2Y,US 2Y Yield,Rates,4.424
+2025-12-09,US2Y,US 2Y Yield,Rates,4.423
+2025-12-10,US2Y,US 2Y Yield,Rates,4.423
+2025-12-11,US2Y,US 2Y Yield,Rates,4.423
+2025-12-12,US2Y,US 2Y Yield,Rates,4.424
+2025-12-15,US2Y,US 2Y Yield,Rates,4.426
+2025-12-16,US2Y,US 2Y Yield,Rates,4.427
+2025-12-17,US2Y,US 2Y Yield,Rates,4.426
+2025-12-18,US2Y,US 2Y Yield,Rates,4.426
+2025-12-19,US2Y,US 2Y Yield,Rates,4.426
+2025-12-22,US2Y,US 2Y Yield,Rates,4.425
+2025-12-23,US2Y,US 2Y Yield,Rates,4.426
+2025-12-24,US2Y,US 2Y Yield,Rates,4.427
+2025-12-25,US2Y,US 2Y Yield,Rates,4.428
+2025-12-26,US2Y,US 2Y Yield,Rates,4.429
+2025-12-29,US2Y,US 2Y Yield,Rates,4.43
+2025-12-30,US2Y,US 2Y Yield,Rates,4.431
+2025-12-31,US2Y,US 2Y Yield,Rates,4.432
+2026-01-01,US2Y,US 2Y Yield,Rates,4.432
+2026-01-02,US2Y,US 2Y Yield,Rates,4.432
+2026-01-05,US2Y,US 2Y Yield,Rates,4.432
+2026-01-06,US2Y,US 2Y Yield,Rates,4.434
+2026-01-07,US2Y,US 2Y Yield,Rates,4.434
+2026-01-08,US2Y,US 2Y Yield,Rates,4.435
+2026-01-09,US2Y,US 2Y Yield,Rates,4.433
+2026-01-12,US2Y,US 2Y Yield,Rates,4.434
+2026-01-13,US2Y,US 2Y Yield,Rates,4.433
+2026-01-14,US2Y,US 2Y Yield,Rates,4.433
+2026-01-15,US2Y,US 2Y Yield,Rates,4.433
+2026-01-16,US2Y,US 2Y Yield,Rates,4.433
+2026-01-19,US2Y,US 2Y Yield,Rates,4.434
+2026-01-20,US2Y,US 2Y Yield,Rates,4.436
+2026-01-21,US2Y,US 2Y Yield,Rates,4.435
+2026-01-22,US2Y,US 2Y Yield,Rates,4.435
+2026-01-23,US2Y,US 2Y Yield,Rates,4.436
+2026-01-26,US2Y,US 2Y Yield,Rates,4.436
+2026-01-27,US2Y,US 2Y Yield,Rates,4.436
+2026-01-28,US2Y,US 2Y Yield,Rates,4.436
+2026-01-29,US2Y,US 2Y Yield,Rates,4.436
+2026-01-30,US2Y,US 2Y Yield,Rates,4.435
+2026-02-02,US2Y,US 2Y Yield,Rates,4.449
+2026-02-03,US2Y,US 2Y Yield,Rates,4.46
+2026-02-04,US2Y,US 2Y Yield,Rates,4.471
+2026-02-05,US2Y,US 2Y Yield,Rates,4.481
+2026-02-06,US2Y,US 2Y Yield,Rates,4.494
+2026-02-09,US2Y,US 2Y Yield,Rates,4.505
+2026-02-10,US2Y,US 2Y Yield,Rates,4.514
+2026-02-11,US2Y,US 2Y Yield,Rates,4.526
+2026-02-12,US2Y,US 2Y Yield,Rates,4.537
+2026-02-13,US2Y,US 2Y Yield,Rates,4.549
+2026-02-16,US2Y,US 2Y Yield,Rates,4.561
+2026-02-17,US2Y,US 2Y Yield,Rates,4.573
+2026-02-18,US2Y,US 2Y Yield,Rates,4.584
+2026-02-19,US2Y,US 2Y Yield,Rates,4.594
+2026-02-20,US2Y,US 2Y Yield,Rates,4.604
+2026-02-23,US2Y,US 2Y Yield,Rates,4.615
+2026-02-24,US2Y,US 2Y Yield,Rates,4.625
+2026-02-25,US2Y,US 2Y Yield,Rates,4.635
+2026-02-26,US2Y,US 2Y Yield,Rates,4.646
+2026-02-27,US2Y,US 2Y Yield,Rates,4.655
+2026-03-02,US2Y,US 2Y Yield,Rates,4.665
+2026-03-03,US2Y,US 2Y Yield,Rates,4.676
+2026-03-04,US2Y,US 2Y Yield,Rates,4.688
+2026-03-05,US2Y,US 2Y Yield,Rates,4.699
+2026-03-06,US2Y,US 2Y Yield,Rates,4.71
+2026-03-09,US2Y,US 2Y Yield,Rates,4.721
+2026-03-10,US2Y,US 2Y Yield,Rates,4.732
+2026-03-11,US2Y,US 2Y Yield,Rates,4.743
+2026-03-12,US2Y,US 2Y Yield,Rates,4.754
+2026-03-13,US2Y,US 2Y Yield,Rates,4.763
+2026-03-16,US2Y,US 2Y Yield,Rates,4.775
+2026-03-17,US2Y,US 2Y Yield,Rates,4.786
+2026-03-18,US2Y,US 2Y Yield,Rates,4.797
+2026-03-19,US2Y,US 2Y Yield,Rates,4.808
+2026-03-20,US2Y,US 2Y Yield,Rates,4.82
+2026-03-23,US2Y,US 2Y Yield,Rates,4.832
+2026-03-24,US2Y,US 2Y Yield,Rates,4.843
+2026-03-25,US2Y,US 2Y Yield,Rates,4.855
+2026-03-26,US2Y,US 2Y Yield,Rates,4.866
+2026-03-27,US2Y,US 2Y Yield,Rates,4.876
+2026-03-30,US2Y,US 2Y Yield,Rates,4.888
+2026-03-31,US2Y,US 2Y Yield,Rates,4.899
+2026-04-01,US2Y,US 2Y Yield,Rates,4.91
+2026-04-02,US2Y,US 2Y Yield,Rates,4.921
+2026-04-03,US2Y,US 2Y Yield,Rates,4.931
+2026-04-06,US2Y,US 2Y Yield,Rates,4.942
+2026-04-07,US2Y,US 2Y Yield,Rates,4.953
+2026-04-08,US2Y,US 2Y Yield,Rates,4.965
+2026-04-09,US2Y,US 2Y Yield,Rates,4.977
+2026-04-10,US2Y,US 2Y Yield,Rates,4.989
+2026-04-13,US2Y,US 2Y Yield,Rates,5.001
+2026-04-14,US2Y,US 2Y Yield,Rates,5.012
+2026-04-15,US2Y,US 2Y Yield,Rates,5.023
+2026-04-16,US2Y,US 2Y Yield,Rates,5.035
+2026-04-17,US2Y,US 2Y Yield,Rates,5.046
+2026-04-20,US2Y,US 2Y Yield,Rates,5.055
+2026-04-21,US2Y,US 2Y Yield,Rates,5.066
+2026-04-22,US2Y,US 2Y Yield,Rates,5.078
+2026-04-23,US2Y,US 2Y Yield,Rates,5.088
+2026-04-24,US2Y,US 2Y Yield,Rates,5.101
+2026-04-27,US2Y,US 2Y Yield,Rates,5.113
+2026-04-28,US2Y,US 2Y Yield,Rates,5.123
+2026-04-29,US2Y,US 2Y Yield,Rates,5.134
+2026-04-30,US2Y,US 2Y Yield,Rates,5.145
+2026-05-01,US2Y,US 2Y Yield,Rates,5.156
+2026-05-04,US2Y,US 2Y Yield,Rates,5.166
+2026-05-05,US2Y,US 2Y Yield,Rates,5.177
+2026-05-06,US2Y,US 2Y Yield,Rates,5.187
+2026-05-07,US2Y,US 2Y Yield,Rates,5.198
+2026-05-08,US2Y,US 2Y Yield,Rates,5.208
+2025-05-12,DXY,Dollar Index,FX,102.51
+2025-05-13,DXY,Dollar Index,FX,102.95
+2025-05-14,DXY,Dollar Index,FX,102.91
+2025-05-15,DXY,Dollar Index,FX,103.05
+2025-05-16,DXY,Dollar Index,FX,103.05
+2025-05-19,DXY,Dollar Index,FX,103.18
+2025-05-20,DXY,Dollar Index,FX,102.87
+2025-05-21,DXY,Dollar Index,FX,102.78
+2025-05-22,DXY,Dollar Index,FX,102.46
+2025-05-23,DXY,Dollar Index,FX,102.22
+2025-05-26,DXY,Dollar Index,FX,102.07
+2025-05-27,DXY,Dollar Index,FX,101.65
+2025-05-28,DXY,Dollar Index,FX,101.57
+2025-05-29,DXY,Dollar Index,FX,101.44
+2025-05-30,DXY,Dollar Index,FX,101.18
+2025-06-02,DXY,Dollar Index,FX,101.19
+2025-06-03,DXY,Dollar Index,FX,101.24
+2025-06-04,DXY,Dollar Index,FX,101.08
+2025-06-05,DXY,Dollar Index,FX,101.65
+2025-06-06,DXY,Dollar Index,FX,101.88
+2025-06-09,DXY,Dollar Index,FX,102.23
+2025-06-10,DXY,Dollar Index,FX,102.2
+2025-06-11,DXY,Dollar Index,FX,102.49
+2025-06-12,DXY,Dollar Index,FX,102.75
+2025-06-13,DXY,Dollar Index,FX,102.55
+2025-06-16,DXY,Dollar Index,FX,102.44
+2025-06-17,DXY,Dollar Index,FX,103.25
+2025-06-18,DXY,Dollar Index,FX,103.21
+2025-06-19,DXY,Dollar Index,FX,103.4
+2025-06-20,DXY,Dollar Index,FX,103.41
+2025-06-23,DXY,Dollar Index,FX,103.69
+2025-06-24,DXY,Dollar Index,FX,103.5
+2025-06-25,DXY,Dollar Index,FX,103.3
+2025-06-26,DXY,Dollar Index,FX,103.66
+2025-06-27,DXY,Dollar Index,FX,103.77
+2025-06-30,DXY,Dollar Index,FX,103.19
+2025-07-01,DXY,Dollar Index,FX,103.25
+2025-07-02,DXY,Dollar Index,FX,103.26
+2025-07-03,DXY,Dollar Index,FX,103.5
+2025-07-04,DXY,Dollar Index,FX,103.64
+2025-07-07,DXY,Dollar Index,FX,103.78
+2025-07-08,DXY,Dollar Index,FX,103.86
+2025-07-09,DXY,Dollar Index,FX,103.98
+2025-07-10,DXY,Dollar Index,FX,103.73
+2025-07-11,DXY,Dollar Index,FX,103.56
+2025-07-14,DXY,Dollar Index,FX,103.38
+2025-07-15,DXY,Dollar Index,FX,103.07
+2025-07-16,DXY,Dollar Index,FX,103.31
+2025-07-17,DXY,Dollar Index,FX,103.61
+2025-07-18,DXY,Dollar Index,FX,103.8
+2025-07-21,DXY,Dollar Index,FX,103.67
+2025-07-22,DXY,Dollar Index,FX,103.55
+2025-07-23,DXY,Dollar Index,FX,103.46
+2025-07-24,DXY,Dollar Index,FX,103.76
+2025-07-25,DXY,Dollar Index,FX,103.91
+2025-07-28,DXY,Dollar Index,FX,104.37
+2025-07-29,DXY,Dollar Index,FX,104.12
+2025-07-30,DXY,Dollar Index,FX,104.07
+2025-07-31,DXY,Dollar Index,FX,103.74
+2025-08-01,DXY,Dollar Index,FX,103.36
+2025-08-04,DXY,Dollar Index,FX,103.31
+2025-08-05,DXY,Dollar Index,FX,103.22
+2025-08-06,DXY,Dollar Index,FX,103.07
+2025-08-07,DXY,Dollar Index,FX,102.65
+2025-08-08,DXY,Dollar Index,FX,102.68
+2025-08-11,DXY,Dollar Index,FX,102.58
+2025-08-12,DXY,Dollar Index,FX,102.79
+2025-08-13,DXY,Dollar Index,FX,102.9
+2025-08-14,DXY,Dollar Index,FX,102.53
+2025-08-15,DXY,Dollar Index,FX,102.6
+2025-08-18,DXY,Dollar Index,FX,102.4
+2025-08-19,DXY,Dollar Index,FX,102.76
+2025-08-20,DXY,Dollar Index,FX,102.7
+2025-08-21,DXY,Dollar Index,FX,102.53
+2025-08-22,DXY,Dollar Index,FX,102.38
+2025-08-25,DXY,Dollar Index,FX,101.94
+2025-08-26,DXY,Dollar Index,FX,102.22
+2025-08-27,DXY,Dollar Index,FX,102.71
+2025-08-28,DXY,Dollar Index,FX,102.21
+2025-08-29,DXY,Dollar Index,FX,102.09
+2025-09-01,DXY,Dollar Index,FX,102.0
+2025-09-02,DXY,Dollar Index,FX,101.8
+2025-09-03,DXY,Dollar Index,FX,102.05
+2025-09-04,DXY,Dollar Index,FX,102.31
+2025-09-05,DXY,Dollar Index,FX,102.19
+2025-09-08,DXY,Dollar Index,FX,102.66
+2025-09-09,DXY,Dollar Index,FX,102.61
+2025-09-10,DXY,Dollar Index,FX,102.49
+2025-09-11,DXY,Dollar Index,FX,102.5
+2025-09-12,DXY,Dollar Index,FX,102.26
+2025-09-15,DXY,Dollar Index,FX,102.57
+2025-09-16,DXY,Dollar Index,FX,102.67
+2025-09-17,DXY,Dollar Index,FX,102.53
+2025-09-18,DXY,Dollar Index,FX,102.43
+2025-09-19,DXY,Dollar Index,FX,102.15
+2025-09-22,DXY,Dollar Index,FX,102.17
+2025-09-23,DXY,Dollar Index,FX,101.79
+2025-09-24,DXY,Dollar Index,FX,101.74
+2025-09-25,DXY,Dollar Index,FX,101.57
+2025-09-26,DXY,Dollar Index,FX,101.67
+2025-09-29,DXY,Dollar Index,FX,101.9
+2025-09-30,DXY,Dollar Index,FX,102.07
+2025-10-01,DXY,Dollar Index,FX,102.0
+2025-10-02,DXY,Dollar Index,FX,101.79
+2025-10-03,DXY,Dollar Index,FX,101.69
+2025-10-06,DXY,Dollar Index,FX,101.66
+2025-10-07,DXY,Dollar Index,FX,101.77
+2025-10-08,DXY,Dollar Index,FX,101.6
+2025-10-09,DXY,Dollar Index,FX,101.35
+2025-10-10,DXY,Dollar Index,FX,101.38
+2025-10-13,DXY,Dollar Index,FX,101.72
+2025-10-14,DXY,Dollar Index,FX,102.19
+2025-10-15,DXY,Dollar Index,FX,102.39
+2025-10-16,DXY,Dollar Index,FX,102.14
+2025-10-17,DXY,Dollar Index,FX,102.5
+2025-10-20,DXY,Dollar Index,FX,102.3
+2025-10-21,DXY,Dollar Index,FX,102.11
+2025-10-22,DXY,Dollar Index,FX,102.24
+2025-10-23,DXY,Dollar Index,FX,101.91
+2025-10-24,DXY,Dollar Index,FX,102.13
+2025-10-27,DXY,Dollar Index,FX,102.14
+2025-10-28,DXY,Dollar Index,FX,102.28
+2025-10-29,DXY,Dollar Index,FX,102.1
+2025-10-30,DXY,Dollar Index,FX,102.35
+2025-10-31,DXY,Dollar Index,FX,102.52
+2025-11-03,DXY,Dollar Index,FX,102.47
+2025-11-04,DXY,Dollar Index,FX,102.75
+2025-11-05,DXY,Dollar Index,FX,102.11
+2025-11-06,DXY,Dollar Index,FX,102.25
+2025-11-07,DXY,Dollar Index,FX,102.28
+2025-11-10,DXY,Dollar Index,FX,102.13
+2025-11-11,DXY,Dollar Index,FX,102.23
+2025-11-12,DXY,Dollar Index,FX,102.41
+2025-11-13,DXY,Dollar Index,FX,102.28
+2025-11-14,DXY,Dollar Index,FX,102.31
+2025-11-17,DXY,Dollar Index,FX,102.36
+2025-11-18,DXY,Dollar Index,FX,102.52
+2025-11-19,DXY,Dollar Index,FX,102.9
+2025-11-20,DXY,Dollar Index,FX,102.84
+2025-11-21,DXY,Dollar Index,FX,103.25
+2025-11-24,DXY,Dollar Index,FX,102.97
+2025-11-25,DXY,Dollar Index,FX,103.12
+2025-11-26,DXY,Dollar Index,FX,102.74
+2025-11-27,DXY,Dollar Index,FX,102.82
+2025-11-28,DXY,Dollar Index,FX,103.07
+2025-12-01,DXY,Dollar Index,FX,103.66
+2025-12-02,DXY,Dollar Index,FX,103.73
+2025-12-03,DXY,Dollar Index,FX,103.6
+2025-12-04,DXY,Dollar Index,FX,103.93
+2025-12-05,DXY,Dollar Index,FX,104.0
+2025-12-08,DXY,Dollar Index,FX,104.08
+2025-12-09,DXY,Dollar Index,FX,104.38
+2025-12-10,DXY,Dollar Index,FX,104.72
+2025-12-11,DXY,Dollar Index,FX,104.32
+2025-12-12,DXY,Dollar Index,FX,104.38
+2025-12-15,DXY,Dollar Index,FX,104.43
+2025-12-16,DXY,Dollar Index,FX,104.19
+2025-12-17,DXY,Dollar Index,FX,103.81
+2025-12-18,DXY,Dollar Index,FX,103.84
+2025-12-19,DXY,Dollar Index,FX,103.75
+2025-12-22,DXY,Dollar Index,FX,103.6
+2025-12-23,DXY,Dollar Index,FX,103.6
+2025-12-24,DXY,Dollar Index,FX,103.53
+2025-12-25,DXY,Dollar Index,FX,103.56
+2025-12-26,DXY,Dollar Index,FX,104.0
+2025-12-29,DXY,Dollar Index,FX,104.01
+2025-12-30,DXY,Dollar Index,FX,104.51
+2025-12-31,DXY,Dollar Index,FX,104.85
+2026-01-01,DXY,Dollar Index,FX,105.11
+2026-01-02,DXY,Dollar Index,FX,104.93
+2026-01-05,DXY,Dollar Index,FX,104.85
+2026-01-06,DXY,Dollar Index,FX,104.61
+2026-01-07,DXY,Dollar Index,FX,104.71
+2026-01-08,DXY,Dollar Index,FX,104.69
+2026-01-09,DXY,Dollar Index,FX,104.79
+2026-01-12,DXY,Dollar Index,FX,104.85
+2026-01-13,DXY,Dollar Index,FX,104.88
+2026-01-14,DXY,Dollar Index,FX,104.76
+2026-01-15,DXY,Dollar Index,FX,104.48
+2026-01-16,DXY,Dollar Index,FX,104.34
+2026-01-19,DXY,Dollar Index,FX,104.5
+2026-01-20,DXY,Dollar Index,FX,104.42
+2026-01-21,DXY,Dollar Index,FX,104.37
+2026-01-22,DXY,Dollar Index,FX,104.55
+2026-01-23,DXY,Dollar Index,FX,104.64
+2026-01-26,DXY,Dollar Index,FX,104.21
+2026-01-27,DXY,Dollar Index,FX,104.14
+2026-01-28,DXY,Dollar Index,FX,103.87
+2026-01-29,DXY,Dollar Index,FX,103.8
+2026-01-30,DXY,Dollar Index,FX,103.85
+2026-02-02,DXY,Dollar Index,FX,104.02
+2026-02-03,DXY,Dollar Index,FX,104.48
+2026-02-04,DXY,Dollar Index,FX,104.38
+2026-02-05,DXY,Dollar Index,FX,104.33
+2026-02-06,DXY,Dollar Index,FX,104.51
+2026-02-09,DXY,Dollar Index,FX,104.79
+2026-02-10,DXY,Dollar Index,FX,104.54
+2026-02-11,DXY,Dollar Index,FX,104.75
+2026-02-12,DXY,Dollar Index,FX,104.95
+2026-02-13,DXY,Dollar Index,FX,104.94
+2026-02-16,DXY,Dollar Index,FX,104.89
+2026-02-17,DXY,Dollar Index,FX,105.11
+2026-02-18,DXY,Dollar Index,FX,105.25
+2026-02-19,DXY,Dollar Index,FX,105.38
+2026-02-20,DXY,Dollar Index,FX,105.22
+2026-02-23,DXY,Dollar Index,FX,104.8
+2026-02-24,DXY,Dollar Index,FX,104.81
+2026-02-25,DXY,Dollar Index,FX,104.77
+2026-02-26,DXY,Dollar Index,FX,104.92
+2026-02-27,DXY,Dollar Index,FX,104.76
+2026-03-02,DXY,Dollar Index,FX,104.97
+2026-03-03,DXY,Dollar Index,FX,105.12
+2026-03-04,DXY,Dollar Index,FX,104.97
+2026-03-05,DXY,Dollar Index,FX,105.26
+2026-03-06,DXY,Dollar Index,FX,105.22
+2026-03-09,DXY,Dollar Index,FX,105.09
+2026-03-10,DXY,Dollar Index,FX,105.21
+2026-03-11,DXY,Dollar Index,FX,105.27
+2026-03-12,DXY,Dollar Index,FX,105.09
+2026-03-13,DXY,Dollar Index,FX,105.32
+2026-03-16,DXY,Dollar Index,FX,105.38
+2026-03-17,DXY,Dollar Index,FX,105.26
+2026-03-18,DXY,Dollar Index,FX,104.87
+2026-03-19,DXY,Dollar Index,FX,105.06
+2026-03-20,DXY,Dollar Index,FX,105.17
+2026-03-23,DXY,Dollar Index,FX,105.28
+2026-03-24,DXY,Dollar Index,FX,105.73
+2026-03-25,DXY,Dollar Index,FX,105.17
+2026-03-26,DXY,Dollar Index,FX,105.6
+2026-03-27,DXY,Dollar Index,FX,106.06
+2026-03-30,DXY,Dollar Index,FX,105.9
+2026-03-31,DXY,Dollar Index,FX,106.28
+2026-04-01,DXY,Dollar Index,FX,106.17
+2026-04-02,DXY,Dollar Index,FX,106.01
+2026-04-03,DXY,Dollar Index,FX,106.1
+2026-04-06,DXY,Dollar Index,FX,106.7
+2026-04-07,DXY,Dollar Index,FX,106.92
+2026-04-08,DXY,Dollar Index,FX,107.06
+2026-04-09,DXY,Dollar Index,FX,107.43
+2026-04-10,DXY,Dollar Index,FX,107.4
+2026-04-13,DXY,Dollar Index,FX,107.94
+2026-04-14,DXY,Dollar Index,FX,108.5
+2026-04-15,DXY,Dollar Index,FX,108.76
+2026-04-16,DXY,Dollar Index,FX,108.69
+2026-04-17,DXY,Dollar Index,FX,109.13
+2026-04-20,DXY,Dollar Index,FX,109.36
+2026-04-21,DXY,Dollar Index,FX,109.68
+2026-04-22,DXY,Dollar Index,FX,110.15
+2026-04-23,DXY,Dollar Index,FX,110.42
+2026-04-24,DXY,Dollar Index,FX,110.33
+2026-04-27,DXY,Dollar Index,FX,110.9
+2026-04-28,DXY,Dollar Index,FX,111.14
+2026-04-29,DXY,Dollar Index,FX,111.39
+2026-04-30,DXY,Dollar Index,FX,111.72
+2026-05-01,DXY,Dollar Index,FX,111.97
+2026-05-04,DXY,Dollar Index,FX,112.34
+2026-05-05,DXY,Dollar Index,FX,112.56
+2026-05-06,DXY,Dollar Index,FX,112.67
+2026-05-07,DXY,Dollar Index,FX,112.68
+2026-05-08,DXY,Dollar Index,FX,112.7
+2025-05-12,USDKRW,USD/KRW,FX,1338.68
+2025-05-13,USDKRW,USD/KRW,FX,1343.38
+2025-05-14,USDKRW,USD/KRW,FX,1341.91
+2025-05-15,USDKRW,USD/KRW,FX,1341.55
+2025-05-16,USDKRW,USD/KRW,FX,1341.28
+2025-05-19,USDKRW,USD/KRW,FX,1344.04
+2025-05-20,USDKRW,USD/KRW,FX,1347.38
+2025-05-21,USDKRW,USD/KRW,FX,1357.03
+2025-05-22,USDKRW,USD/KRW,FX,1350.79
+2025-05-23,USDKRW,USD/KRW,FX,1350.12
+2025-05-26,USDKRW,USD/KRW,FX,1353.29
+2025-05-27,USDKRW,USD/KRW,FX,1345.8
+2025-05-28,USDKRW,USD/KRW,FX,1354.53
+2025-05-29,USDKRW,USD/KRW,FX,1354.54
+2025-05-30,USDKRW,USD/KRW,FX,1351.37
+2025-06-02,USDKRW,USD/KRW,FX,1356.59
+2025-06-03,USDKRW,USD/KRW,FX,1346.81
+2025-06-04,USDKRW,USD/KRW,FX,1348.5
+2025-06-05,USDKRW,USD/KRW,FX,1344.52
+2025-06-06,USDKRW,USD/KRW,FX,1345.18
+2025-06-09,USDKRW,USD/KRW,FX,1347.69
+2025-06-10,USDKRW,USD/KRW,FX,1352.2
+2025-06-11,USDKRW,USD/KRW,FX,1354.94
+2025-06-12,USDKRW,USD/KRW,FX,1365.64
+2025-06-13,USDKRW,USD/KRW,FX,1366.76
+2025-06-16,USDKRW,USD/KRW,FX,1365.96
+2025-06-17,USDKRW,USD/KRW,FX,1372.66
+2025-06-18,USDKRW,USD/KRW,FX,1373.19
+2025-06-19,USDKRW,USD/KRW,FX,1376.06
+2025-06-20,USDKRW,USD/KRW,FX,1357.95
+2025-06-23,USDKRW,USD/KRW,FX,1360.94
+2025-06-24,USDKRW,USD/KRW,FX,1361.42
+2025-06-25,USDKRW,USD/KRW,FX,1360.17
+2025-06-26,USDKRW,USD/KRW,FX,1357.86
+2025-06-27,USDKRW,USD/KRW,FX,1362.95
+2025-06-30,USDKRW,USD/KRW,FX,1354.0
+2025-07-01,USDKRW,USD/KRW,FX,1369.69
+2025-07-02,USDKRW,USD/KRW,FX,1375.98
+2025-07-03,USDKRW,USD/KRW,FX,1378.5
+2025-07-04,USDKRW,USD/KRW,FX,1388.38
+2025-07-07,USDKRW,USD/KRW,FX,1390.4
+2025-07-08,USDKRW,USD/KRW,FX,1386.71
+2025-07-09,USDKRW,USD/KRW,FX,1392.32
+2025-07-10,USDKRW,USD/KRW,FX,1384.95
+2025-07-11,USDKRW,USD/KRW,FX,1388.42
+2025-07-14,USDKRW,USD/KRW,FX,1394.77
+2025-07-15,USDKRW,USD/KRW,FX,1397.87
+2025-07-16,USDKRW,USD/KRW,FX,1391.22
+2025-07-17,USDKRW,USD/KRW,FX,1392.63
+2025-07-18,USDKRW,USD/KRW,FX,1392.4
+2025-07-21,USDKRW,USD/KRW,FX,1389.11
+2025-07-22,USDKRW,USD/KRW,FX,1378.15
+2025-07-23,USDKRW,USD/KRW,FX,1372.66
+2025-07-24,USDKRW,USD/KRW,FX,1370.45
+2025-07-25,USDKRW,USD/KRW,FX,1375.99
+2025-07-28,USDKRW,USD/KRW,FX,1389.35
+2025-07-29,USDKRW,USD/KRW,FX,1393.57
+2025-07-30,USDKRW,USD/KRW,FX,1389.73
+2025-07-31,USDKRW,USD/KRW,FX,1387.64
+2025-08-01,USDKRW,USD/KRW,FX,1392.81
+2025-08-04,USDKRW,USD/KRW,FX,1395.67
+2025-08-05,USDKRW,USD/KRW,FX,1397.41
+2025-08-06,USDKRW,USD/KRW,FX,1398.35
+2025-08-07,USDKRW,USD/KRW,FX,1403.95
+2025-08-08,USDKRW,USD/KRW,FX,1414.63
+2025-08-11,USDKRW,USD/KRW,FX,1414.32
+2025-08-12,USDKRW,USD/KRW,FX,1414.71
+2025-08-13,USDKRW,USD/KRW,FX,1416.77
+2025-08-14,USDKRW,USD/KRW,FX,1414.0
+2025-08-15,USDKRW,USD/KRW,FX,1402.64
+2025-08-18,USDKRW,USD/KRW,FX,1404.52
+2025-08-19,USDKRW,USD/KRW,FX,1400.33
+2025-08-20,USDKRW,USD/KRW,FX,1406.18
+2025-08-21,USDKRW,USD/KRW,FX,1406.43
+2025-08-22,USDKRW,USD/KRW,FX,1413.14
+2025-08-25,USDKRW,USD/KRW,FX,1408.2
+2025-08-26,USDKRW,USD/KRW,FX,1413.06
+2025-08-27,USDKRW,USD/KRW,FX,1404.25
+2025-08-28,USDKRW,USD/KRW,FX,1408.1
+2025-08-29,USDKRW,USD/KRW,FX,1406.16
+2025-09-01,USDKRW,USD/KRW,FX,1409.99
+2025-09-02,USDKRW,USD/KRW,FX,1407.42
+2025-09-03,USDKRW,USD/KRW,FX,1409.98
+2025-09-04,USDKRW,USD/KRW,FX,1411.64
+2025-09-05,USDKRW,USD/KRW,FX,1412.72
+2025-09-08,USDKRW,USD/KRW,FX,1414.09
+2025-09-09,USDKRW,USD/KRW,FX,1421.59
+2025-09-10,USDKRW,USD/KRW,FX,1417.98
+2025-09-11,USDKRW,USD/KRW,FX,1424.13
+2025-09-12,USDKRW,USD/KRW,FX,1421.56
+2025-09-15,USDKRW,USD/KRW,FX,1426.78
+2025-09-16,USDKRW,USD/KRW,FX,1437.69
+2025-09-17,USDKRW,USD/KRW,FX,1432.9
+2025-09-18,USDKRW,USD/KRW,FX,1421.35
+2025-09-19,USDKRW,USD/KRW,FX,1421.44
+2025-09-22,USDKRW,USD/KRW,FX,1417.31
+2025-09-23,USDKRW,USD/KRW,FX,1414.04
+2025-09-24,USDKRW,USD/KRW,FX,1411.77
+2025-09-25,USDKRW,USD/KRW,FX,1408.53
+2025-09-26,USDKRW,USD/KRW,FX,1415.02
+2025-09-29,USDKRW,USD/KRW,FX,1420.06
+2025-09-30,USDKRW,USD/KRW,FX,1425.32
+2025-10-01,USDKRW,USD/KRW,FX,1436.39
+2025-10-02,USDKRW,USD/KRW,FX,1432.08
+2025-10-03,USDKRW,USD/KRW,FX,1419.18
+2025-10-06,USDKRW,USD/KRW,FX,1428.89
+2025-10-07,USDKRW,USD/KRW,FX,1429.84
+2025-10-08,USDKRW,USD/KRW,FX,1429.3
+2025-10-09,USDKRW,USD/KRW,FX,1420.07
+2025-10-10,USDKRW,USD/KRW,FX,1413.19
+2025-10-13,USDKRW,USD/KRW,FX,1416.5
+2025-10-14,USDKRW,USD/KRW,FX,1415.72
+2025-10-15,USDKRW,USD/KRW,FX,1405.03
+2025-10-16,USDKRW,USD/KRW,FX,1400.43
+2025-10-17,USDKRW,USD/KRW,FX,1405.64
+2025-10-20,USDKRW,USD/KRW,FX,1412.05
+2025-10-21,USDKRW,USD/KRW,FX,1413.27
+2025-10-22,USDKRW,USD/KRW,FX,1427.5
+2025-10-23,USDKRW,USD/KRW,FX,1432.89
+2025-10-24,USDKRW,USD/KRW,FX,1442.27
+2025-10-27,USDKRW,USD/KRW,FX,1449.35
+2025-10-28,USDKRW,USD/KRW,FX,1453.97
+2025-10-29,USDKRW,USD/KRW,FX,1447.6
+2025-10-30,USDKRW,USD/KRW,FX,1439.97
+2025-10-31,USDKRW,USD/KRW,FX,1436.76
+2025-11-03,USDKRW,USD/KRW,FX,1438.61
+2025-11-04,USDKRW,USD/KRW,FX,1439.21
+2025-11-05,USDKRW,USD/KRW,FX,1441.73
+2025-11-06,USDKRW,USD/KRW,FX,1442.3
+2025-11-07,USDKRW,USD/KRW,FX,1445.41
+2025-11-10,USDKRW,USD/KRW,FX,1451.13
+2025-11-11,USDKRW,USD/KRW,FX,1451.93
+2025-11-12,USDKRW,USD/KRW,FX,1451.25
+2025-11-13,USDKRW,USD/KRW,FX,1438.75
+2025-11-14,USDKRW,USD/KRW,FX,1443.96
+2025-11-17,USDKRW,USD/KRW,FX,1440.89
+2025-11-18,USDKRW,USD/KRW,FX,1437.16
+2025-11-19,USDKRW,USD/KRW,FX,1442.39
+2025-11-20,USDKRW,USD/KRW,FX,1447.91
+2025-11-21,USDKRW,USD/KRW,FX,1452.24
+2025-11-24,USDKRW,USD/KRW,FX,1457.99
+2025-11-25,USDKRW,USD/KRW,FX,1453.31
+2025-11-26,USDKRW,USD/KRW,FX,1453.04
+2025-11-27,USDKRW,USD/KRW,FX,1451.14
+2025-11-28,USDKRW,USD/KRW,FX,1460.82
+2025-12-01,USDKRW,USD/KRW,FX,1466.12
+2025-12-02,USDKRW,USD/KRW,FX,1465.75
+2025-12-03,USDKRW,USD/KRW,FX,1470.93
+2025-12-04,USDKRW,USD/KRW,FX,1473.72
+2025-12-05,USDKRW,USD/KRW,FX,1473.95
+2025-12-08,USDKRW,USD/KRW,FX,1477.17
+2025-12-09,USDKRW,USD/KRW,FX,1482.36
+2025-12-10,USDKRW,USD/KRW,FX,1482.39
+2025-12-11,USDKRW,USD/KRW,FX,1476.64
+2025-12-12,USDKRW,USD/KRW,FX,1479.18
+2025-12-15,USDKRW,USD/KRW,FX,1478.49
+2025-12-16,USDKRW,USD/KRW,FX,1473.2
+2025-12-17,USDKRW,USD/KRW,FX,1469.84
+2025-12-18,USDKRW,USD/KRW,FX,1469.12
+2025-12-19,USDKRW,USD/KRW,FX,1469.78
+2025-12-22,USDKRW,USD/KRW,FX,1473.15
+2025-12-23,USDKRW,USD/KRW,FX,1472.49
+2025-12-24,USDKRW,USD/KRW,FX,1475.2
+2025-12-25,USDKRW,USD/KRW,FX,1473.62
+2025-12-26,USDKRW,USD/KRW,FX,1476.74
+2025-12-29,USDKRW,USD/KRW,FX,1479.08
+2025-12-30,USDKRW,USD/KRW,FX,1482.23
+2025-12-31,USDKRW,USD/KRW,FX,1489.85
+2026-01-01,USDKRW,USD/KRW,FX,1488.48
+2026-01-02,USDKRW,USD/KRW,FX,1480.25
+2026-01-05,USDKRW,USD/KRW,FX,1479.85
+2026-01-06,USDKRW,USD/KRW,FX,1484.01
+2026-01-07,USDKRW,USD/KRW,FX,1484.05
+2026-01-08,USDKRW,USD/KRW,FX,1485.57
+2026-01-09,USDKRW,USD/KRW,FX,1476.43
+2026-01-12,USDKRW,USD/KRW,FX,1471.89
+2026-01-13,USDKRW,USD/KRW,FX,1474.39
+2026-01-14,USDKRW,USD/KRW,FX,1478.08
+2026-01-15,USDKRW,USD/KRW,FX,1473.83
+2026-01-16,USDKRW,USD/KRW,FX,1475.31
+2026-01-19,USDKRW,USD/KRW,FX,1471.19
+2026-01-20,USDKRW,USD/KRW,FX,1464.76
+2026-01-21,USDKRW,USD/KRW,FX,1464.6
+2026-01-22,USDKRW,USD/KRW,FX,1465.15
+2026-01-23,USDKRW,USD/KRW,FX,1466.58
+2026-01-26,USDKRW,USD/KRW,FX,1469.7
+2026-01-27,USDKRW,USD/KRW,FX,1477.66
+2026-01-28,USDKRW,USD/KRW,FX,1481.87
+2026-01-29,USDKRW,USD/KRW,FX,1479.27
+2026-01-30,USDKRW,USD/KRW,FX,1483.38
+2026-02-02,USDKRW,USD/KRW,FX,1476.51
+2026-02-03,USDKRW,USD/KRW,FX,1477.76
+2026-02-04,USDKRW,USD/KRW,FX,1483.92
+2026-02-05,USDKRW,USD/KRW,FX,1488.15
+2026-02-06,USDKRW,USD/KRW,FX,1493.16
+2026-02-09,USDKRW,USD/KRW,FX,1503.82
+2026-02-10,USDKRW,USD/KRW,FX,1500.61
+2026-02-11,USDKRW,USD/KRW,FX,1505.46
+2026-02-12,USDKRW,USD/KRW,FX,1505.64
+2026-02-13,USDKRW,USD/KRW,FX,1512.19
+2026-02-16,USDKRW,USD/KRW,FX,1513.5
+2026-02-17,USDKRW,USD/KRW,FX,1518.34
+2026-02-18,USDKRW,USD/KRW,FX,1527.27
+2026-02-19,USDKRW,USD/KRW,FX,1531.36
+2026-02-20,USDKRW,USD/KRW,FX,1530.98
+2026-02-23,USDKRW,USD/KRW,FX,1529.77
+2026-02-24,USDKRW,USD/KRW,FX,1526.83
+2026-02-25,USDKRW,USD/KRW,FX,1533.18
+2026-02-26,USDKRW,USD/KRW,FX,1541.05
+2026-02-27,USDKRW,USD/KRW,FX,1540.6
+2026-03-02,USDKRW,USD/KRW,FX,1531.74
+2026-03-03,USDKRW,USD/KRW,FX,1529.26
+2026-03-04,USDKRW,USD/KRW,FX,1532.54
+2026-03-05,USDKRW,USD/KRW,FX,1528.45
+2026-03-06,USDKRW,USD/KRW,FX,1519.01
+2026-03-09,USDKRW,USD/KRW,FX,1517.71
+2026-03-10,USDKRW,USD/KRW,FX,1507.98
+2026-03-11,USDKRW,USD/KRW,FX,1510.83
+2026-03-12,USDKRW,USD/KRW,FX,1509.9
+2026-03-13,USDKRW,USD/KRW,FX,1511.45
+2026-03-16,USDKRW,USD/KRW,FX,1519.59
+2026-03-17,USDKRW,USD/KRW,FX,1516.1
+2026-03-18,USDKRW,USD/KRW,FX,1506.09
+2026-03-19,USDKRW,USD/KRW,FX,1507.36
+2026-03-20,USDKRW,USD/KRW,FX,1511.3
+2026-03-23,USDKRW,USD/KRW,FX,1505.27
+2026-03-24,USDKRW,USD/KRW,FX,1504.9
+2026-03-25,USDKRW,USD/KRW,FX,1504.69
+2026-03-26,USDKRW,USD/KRW,FX,1506.51
+2026-03-27,USDKRW,USD/KRW,FX,1504.98
+2026-03-30,USDKRW,USD/KRW,FX,1520.78
+2026-03-31,USDKRW,USD/KRW,FX,1521.22
+2026-04-01,USDKRW,USD/KRW,FX,1524.1
+2026-04-02,USDKRW,USD/KRW,FX,1523.46
+2026-04-03,USDKRW,USD/KRW,FX,1511.35
+2026-04-06,USDKRW,USD/KRW,FX,1520.66
+2026-04-07,USDKRW,USD/KRW,FX,1505.93
+2026-04-08,USDKRW,USD/KRW,FX,1515.18
+2026-04-09,USDKRW,USD/KRW,FX,1510.31
+2026-04-10,USDKRW,USD/KRW,FX,1505.31
+2026-04-13,USDKRW,USD/KRW,FX,1506.94
+2026-04-14,USDKRW,USD/KRW,FX,1520.77
+2026-04-15,USDKRW,USD/KRW,FX,1524.77
+2026-04-16,USDKRW,USD/KRW,FX,1526.08
+2026-04-17,USDKRW,USD/KRW,FX,1524.35
+2026-04-20,USDKRW,USD/KRW,FX,1530.21
+2026-04-21,USDKRW,USD/KRW,FX,1530.66
+2026-04-22,USDKRW,USD/KRW,FX,1536.93
+2026-04-23,USDKRW,USD/KRW,FX,1528.84
+2026-04-24,USDKRW,USD/KRW,FX,1534.15
+2026-04-27,USDKRW,USD/KRW,FX,1538.36
+2026-04-28,USDKRW,USD/KRW,FX,1533.56
+2026-04-29,USDKRW,USD/KRW,FX,1530.54
+2026-04-30,USDKRW,USD/KRW,FX,1532.27
+2026-05-01,USDKRW,USD/KRW,FX,1532.19
+2026-05-04,USDKRW,USD/KRW,FX,1536.27
+2026-05-05,USDKRW,USD/KRW,FX,1531.09
+2026-05-06,USDKRW,USD/KRW,FX,1528.87
+2026-05-07,USDKRW,USD/KRW,FX,1542.68
+2026-05-08,USDKRW,USD/KRW,FX,1540.65
+2025-05-12,USDJPY,USD/JPY,FX,150.81
+2025-05-13,USDJPY,USD/JPY,FX,150.74
+2025-05-14,USDJPY,USD/JPY,FX,150.63
+2025-05-15,USDJPY,USD/JPY,FX,151.19
+2025-05-16,USDJPY,USD/JPY,FX,150.95
+2025-05-19,USDJPY,USD/JPY,FX,151.37
+2025-05-20,USDJPY,USD/JPY,FX,151.01
+2025-05-21,USDJPY,USD/JPY,FX,151.4
+2025-05-22,USDJPY,USD/JPY,FX,151.34
+2025-05-23,USDJPY,USD/JPY,FX,151.31
+2025-05-26,USDJPY,USD/JPY,FX,151.32
+2025-05-27,USDJPY,USD/JPY,FX,151.63
+2025-05-28,USDJPY,USD/JPY,FX,151.14
+2025-05-29,USDJPY,USD/JPY,FX,150.77
+2025-05-30,USDJPY,USD/JPY,FX,151.75
+2025-06-02,USDJPY,USD/JPY,FX,152.05
+2025-06-03,USDJPY,USD/JPY,FX,151.96
+2025-06-04,USDJPY,USD/JPY,FX,152.33
+2025-06-05,USDJPY,USD/JPY,FX,152.39
+2025-06-06,USDJPY,USD/JPY,FX,151.44
+2025-06-09,USDJPY,USD/JPY,FX,151.6
+2025-06-10,USDJPY,USD/JPY,FX,151.63
+2025-06-11,USDJPY,USD/JPY,FX,151.88
+2025-06-12,USDJPY,USD/JPY,FX,151.61
+2025-06-13,USDJPY,USD/JPY,FX,151.6
+2025-06-16,USDJPY,USD/JPY,FX,152.22
+2025-06-17,USDJPY,USD/JPY,FX,152.24
+2025-06-18,USDJPY,USD/JPY,FX,152.14
+2025-06-19,USDJPY,USD/JPY,FX,152.4
+2025-06-20,USDJPY,USD/JPY,FX,152.31
+2025-06-23,USDJPY,USD/JPY,FX,152.9
+2025-06-24,USDJPY,USD/JPY,FX,152.91
+2025-06-25,USDJPY,USD/JPY,FX,153.17
+2025-06-26,USDJPY,USD/JPY,FX,152.94
+2025-06-27,USDJPY,USD/JPY,FX,152.46
+2025-06-30,USDJPY,USD/JPY,FX,152.87
+2025-07-01,USDJPY,USD/JPY,FX,153.08
+2025-07-02,USDJPY,USD/JPY,FX,153.46
+2025-07-03,USDJPY,USD/JPY,FX,153.88
+2025-07-04,USDJPY,USD/JPY,FX,153.28
+2025-07-07,USDJPY,USD/JPY,FX,153.41
+2025-07-08,USDJPY,USD/JPY,FX,152.56
+2025-07-09,USDJPY,USD/JPY,FX,152.87
+2025-07-10,USDJPY,USD/JPY,FX,152.43
+2025-07-11,USDJPY,USD/JPY,FX,152.71
+2025-07-14,USDJPY,USD/JPY,FX,153.1
+2025-07-15,USDJPY,USD/JPY,FX,152.91
+2025-07-16,USDJPY,USD/JPY,FX,152.95
+2025-07-17,USDJPY,USD/JPY,FX,153.55
+2025-07-18,USDJPY,USD/JPY,FX,152.83
+2025-07-21,USDJPY,USD/JPY,FX,153.16
+2025-07-22,USDJPY,USD/JPY,FX,153.25
+2025-07-23,USDJPY,USD/JPY,FX,153.71
+2025-07-24,USDJPY,USD/JPY,FX,152.97
+2025-07-25,USDJPY,USD/JPY,FX,152.99
+2025-07-28,USDJPY,USD/JPY,FX,153.5
+2025-07-29,USDJPY,USD/JPY,FX,154.14
+2025-07-30,USDJPY,USD/JPY,FX,153.78
+2025-07-31,USDJPY,USD/JPY,FX,153.65
+2025-08-01,USDJPY,USD/JPY,FX,154.49
+2025-08-04,USDJPY,USD/JPY,FX,153.81
+2025-08-05,USDJPY,USD/JPY,FX,153.77
+2025-08-06,USDJPY,USD/JPY,FX,153.83
+2025-08-07,USDJPY,USD/JPY,FX,153.88
+2025-08-08,USDJPY,USD/JPY,FX,153.42
+2025-08-11,USDJPY,USD/JPY,FX,153.82
+2025-08-12,USDJPY,USD/JPY,FX,154.19
+2025-08-13,USDJPY,USD/JPY,FX,154.98
+2025-08-14,USDJPY,USD/JPY,FX,154.56
+2025-08-15,USDJPY,USD/JPY,FX,154.28
+2025-08-18,USDJPY,USD/JPY,FX,154.73
+2025-08-19,USDJPY,USD/JPY,FX,155.51
+2025-08-20,USDJPY,USD/JPY,FX,155.44
+2025-08-21,USDJPY,USD/JPY,FX,154.65
+2025-08-22,USDJPY,USD/JPY,FX,154.48
+2025-08-25,USDJPY,USD/JPY,FX,154.85
+2025-08-26,USDJPY,USD/JPY,FX,155.09
+2025-08-27,USDJPY,USD/JPY,FX,155.52
+2025-08-28,USDJPY,USD/JPY,FX,156.34
+2025-08-29,USDJPY,USD/JPY,FX,156.05
+2025-09-01,USDJPY,USD/JPY,FX,155.54
+2025-09-02,USDJPY,USD/JPY,FX,154.89
+2025-09-03,USDJPY,USD/JPY,FX,154.74
+2025-09-04,USDJPY,USD/JPY,FX,155.13
+2025-09-05,USDJPY,USD/JPY,FX,155.84
+2025-09-08,USDJPY,USD/JPY,FX,155.85
+2025-09-09,USDJPY,USD/JPY,FX,155.77
+2025-09-10,USDJPY,USD/JPY,FX,155.62
+2025-09-11,USDJPY,USD/JPY,FX,156.1
+2025-09-12,USDJPY,USD/JPY,FX,155.66
+2025-09-15,USDJPY,USD/JPY,FX,155.52
+2025-09-16,USDJPY,USD/JPY,FX,155.4
+2025-09-17,USDJPY,USD/JPY,FX,155.3
+2025-09-18,USDJPY,USD/JPY,FX,156.07
+2025-09-19,USDJPY,USD/JPY,FX,155.57
+2025-09-22,USDJPY,USD/JPY,FX,156.64
+2025-09-23,USDJPY,USD/JPY,FX,156.26
+2025-09-24,USDJPY,USD/JPY,FX,155.8
+2025-09-25,USDJPY,USD/JPY,FX,155.43
+2025-09-26,USDJPY,USD/JPY,FX,155.67
+2025-09-29,USDJPY,USD/JPY,FX,155.6
+2025-09-30,USDJPY,USD/JPY,FX,156.07
+2025-10-01,USDJPY,USD/JPY,FX,155.63
+2025-10-02,USDJPY,USD/JPY,FX,154.81
+2025-10-03,USDJPY,USD/JPY,FX,154.59
+2025-10-06,USDJPY,USD/JPY,FX,154.69
+2025-10-07,USDJPY,USD/JPY,FX,153.97
+2025-10-08,USDJPY,USD/JPY,FX,153.89
+2025-10-09,USDJPY,USD/JPY,FX,154.12
+2025-10-10,USDJPY,USD/JPY,FX,153.73
+2025-10-13,USDJPY,USD/JPY,FX,153.34
+2025-10-14,USDJPY,USD/JPY,FX,152.82
+2025-10-15,USDJPY,USD/JPY,FX,152.76
+2025-10-16,USDJPY,USD/JPY,FX,152.97
+2025-10-17,USDJPY,USD/JPY,FX,154.24
+2025-10-20,USDJPY,USD/JPY,FX,154.79
+2025-10-21,USDJPY,USD/JPY,FX,154.22
+2025-10-22,USDJPY,USD/JPY,FX,153.53
+2025-10-23,USDJPY,USD/JPY,FX,153.51
+2025-10-24,USDJPY,USD/JPY,FX,154.27
+2025-10-27,USDJPY,USD/JPY,FX,154.61
+2025-10-28,USDJPY,USD/JPY,FX,154.41
+2025-10-29,USDJPY,USD/JPY,FX,154.92
+2025-10-30,USDJPY,USD/JPY,FX,155.61
+2025-10-31,USDJPY,USD/JPY,FX,156.35
+2025-11-03,USDJPY,USD/JPY,FX,155.91
+2025-11-04,USDJPY,USD/JPY,FX,156.18
+2025-11-05,USDJPY,USD/JPY,FX,155.64
+2025-11-06,USDJPY,USD/JPY,FX,155.34
+2025-11-07,USDJPY,USD/JPY,FX,154.82
+2025-11-10,USDJPY,USD/JPY,FX,154.78
+2025-11-11,USDJPY,USD/JPY,FX,154.19
+2025-11-12,USDJPY,USD/JPY,FX,154.63
+2025-11-13,USDJPY,USD/JPY,FX,154.71
+2025-11-14,USDJPY,USD/JPY,FX,154.4
+2025-11-17,USDJPY,USD/JPY,FX,154.71
+2025-11-18,USDJPY,USD/JPY,FX,155.52
+2025-11-19,USDJPY,USD/JPY,FX,155.77
+2025-11-20,USDJPY,USD/JPY,FX,155.59
+2025-11-21,USDJPY,USD/JPY,FX,155.56
+2025-11-24,USDJPY,USD/JPY,FX,155.6
+2025-11-25,USDJPY,USD/JPY,FX,155.37
+2025-11-26,USDJPY,USD/JPY,FX,154.67
+2025-11-27,USDJPY,USD/JPY,FX,154.59
+2025-11-28,USDJPY,USD/JPY,FX,155.26
+2025-12-01,USDJPY,USD/JPY,FX,154.97
+2025-12-02,USDJPY,USD/JPY,FX,154.17
+2025-12-03,USDJPY,USD/JPY,FX,154.22
+2025-12-04,USDJPY,USD/JPY,FX,154.82
+2025-12-05,USDJPY,USD/JPY,FX,154.1
+2025-12-08,USDJPY,USD/JPY,FX,154.28
+2025-12-09,USDJPY,USD/JPY,FX,154.55
+2025-12-10,USDJPY,USD/JPY,FX,154.88
+2025-12-11,USDJPY,USD/JPY,FX,155.22
+2025-12-12,USDJPY,USD/JPY,FX,155.57
+2025-12-15,USDJPY,USD/JPY,FX,154.91
+2025-12-16,USDJPY,USD/JPY,FX,155.26
+2025-12-17,USDJPY,USD/JPY,FX,155.96
+2025-12-18,USDJPY,USD/JPY,FX,155.92
+2025-12-19,USDJPY,USD/JPY,FX,156.15
+2025-12-22,USDJPY,USD/JPY,FX,155.72
+2025-12-23,USDJPY,USD/JPY,FX,156.38
+2025-12-24,USDJPY,USD/JPY,FX,156.13
+2025-12-25,USDJPY,USD/JPY,FX,156.94
+2025-12-26,USDJPY,USD/JPY,FX,156.79
+2025-12-29,USDJPY,USD/JPY,FX,157.14
+2025-12-30,USDJPY,USD/JPY,FX,156.91
+2025-12-31,USDJPY,USD/JPY,FX,157.81
+2026-01-01,USDJPY,USD/JPY,FX,156.89
+2026-01-02,USDJPY,USD/JPY,FX,157.07
+2026-01-05,USDJPY,USD/JPY,FX,156.09
+2026-01-06,USDJPY,USD/JPY,FX,155.52
+2026-01-07,USDJPY,USD/JPY,FX,156.4
+2026-01-08,USDJPY,USD/JPY,FX,156.81
+2026-01-09,USDJPY,USD/JPY,FX,155.84
+2026-01-12,USDJPY,USD/JPY,FX,155.82
+2026-01-13,USDJPY,USD/JPY,FX,155.5
+2026-01-14,USDJPY,USD/JPY,FX,155.73
+2026-01-15,USDJPY,USD/JPY,FX,156.55
+2026-01-16,USDJPY,USD/JPY,FX,156.82
+2026-01-19,USDJPY,USD/JPY,FX,156.97
+2026-01-20,USDJPY,USD/JPY,FX,157.16
+2026-01-21,USDJPY,USD/JPY,FX,156.59
+2026-01-22,USDJPY,USD/JPY,FX,156.86
+2026-01-23,USDJPY,USD/JPY,FX,157.23
+2026-01-26,USDJPY,USD/JPY,FX,156.87
+2026-01-27,USDJPY,USD/JPY,FX,156.5
+2026-01-28,USDJPY,USD/JPY,FX,157.1
+2026-01-29,USDJPY,USD/JPY,FX,157.13
+2026-01-30,USDJPY,USD/JPY,FX,156.51
+2026-02-02,USDJPY,USD/JPY,FX,156.3
+2026-02-03,USDJPY,USD/JPY,FX,156.08
+2026-02-04,USDJPY,USD/JPY,FX,156.04
+2026-02-05,USDJPY,USD/JPY,FX,155.99
+2026-02-06,USDJPY,USD/JPY,FX,155.86
+2026-02-09,USDJPY,USD/JPY,FX,156.63
+2026-02-10,USDJPY,USD/JPY,FX,157.01
+2026-02-11,USDJPY,USD/JPY,FX,157.69
+2026-02-12,USDJPY,USD/JPY,FX,156.87
+2026-02-13,USDJPY,USD/JPY,FX,156.91
+2026-02-16,USDJPY,USD/JPY,FX,157.45
+2026-02-17,USDJPY,USD/JPY,FX,157.78
+2026-02-18,USDJPY,USD/JPY,FX,157.44
+2026-02-19,USDJPY,USD/JPY,FX,157.07
+2026-02-20,USDJPY,USD/JPY,FX,157.51
+2026-02-23,USDJPY,USD/JPY,FX,157.41
+2026-02-24,USDJPY,USD/JPY,FX,157.71
+2026-02-25,USDJPY,USD/JPY,FX,157.78
+2026-02-26,USDJPY,USD/JPY,FX,157.72
+2026-02-27,USDJPY,USD/JPY,FX,157.78
+2026-03-02,USDJPY,USD/JPY,FX,157.39
+2026-03-03,USDJPY,USD/JPY,FX,158.2
+2026-03-04,USDJPY,USD/JPY,FX,158.47
+2026-03-05,USDJPY,USD/JPY,FX,159.15
+2026-03-06,USDJPY,USD/JPY,FX,158.92
+2026-03-09,USDJPY,USD/JPY,FX,158.69
+2026-03-10,USDJPY,USD/JPY,FX,158.56
+2026-03-11,USDJPY,USD/JPY,FX,158.19
+2026-03-12,USDJPY,USD/JPY,FX,158.55
+2026-03-13,USDJPY,USD/JPY,FX,158.93
+2026-03-16,USDJPY,USD/JPY,FX,158.73
+2026-03-17,USDJPY,USD/JPY,FX,158.63
+2026-03-18,USDJPY,USD/JPY,FX,158.87
+2026-03-19,USDJPY,USD/JPY,FX,158.57
+2026-03-20,USDJPY,USD/JPY,FX,158.44
+2026-03-23,USDJPY,USD/JPY,FX,159.26
+2026-03-24,USDJPY,USD/JPY,FX,158.98
+2026-03-25,USDJPY,USD/JPY,FX,158.82
+2026-03-26,USDJPY,USD/JPY,FX,160.1
+2026-03-27,USDJPY,USD/JPY,FX,159.17
+2026-03-30,USDJPY,USD/JPY,FX,158.71
+2026-03-31,USDJPY,USD/JPY,FX,159.67
+2026-04-01,USDJPY,USD/JPY,FX,159.58
+2026-04-02,USDJPY,USD/JPY,FX,159.94
+2026-04-03,USDJPY,USD/JPY,FX,161.07
+2026-04-06,USDJPY,USD/JPY,FX,160.85
+2026-04-07,USDJPY,USD/JPY,FX,160.7
+2026-04-08,USDJPY,USD/JPY,FX,161.03
+2026-04-09,USDJPY,USD/JPY,FX,161.13
+2026-04-10,USDJPY,USD/JPY,FX,161.02
+2026-04-13,USDJPY,USD/JPY,FX,161.11
+2026-04-14,USDJPY,USD/JPY,FX,160.62
+2026-04-15,USDJPY,USD/JPY,FX,160.99
+2026-04-16,USDJPY,USD/JPY,FX,161.56
+2026-04-17,USDJPY,USD/JPY,FX,161.64
+2026-04-20,USDJPY,USD/JPY,FX,161.69
+2026-04-21,USDJPY,USD/JPY,FX,162.13
+2026-04-22,USDJPY,USD/JPY,FX,162.04
+2026-04-23,USDJPY,USD/JPY,FX,162.06
+2026-04-24,USDJPY,USD/JPY,FX,162.2
+2026-04-27,USDJPY,USD/JPY,FX,163.09
+2026-04-28,USDJPY,USD/JPY,FX,163.24
+2026-04-29,USDJPY,USD/JPY,FX,163.37
+2026-04-30,USDJPY,USD/JPY,FX,163.47
+2026-05-01,USDJPY,USD/JPY,FX,163.46
+2026-05-04,USDJPY,USD/JPY,FX,163.16
+2026-05-05,USDJPY,USD/JPY,FX,162.89
+2026-05-06,USDJPY,USD/JPY,FX,163.49
+2026-05-07,USDJPY,USD/JPY,FX,163.39
+2026-05-08,USDJPY,USD/JPY,FX,163.61
+2025-05-12,USDCNY,USD/CNY,FX,7.1946
+2025-05-13,USDCNY,USD/CNY,FX,7.1796
+2025-05-14,USDCNY,USD/CNY,FX,7.1748
+2025-05-15,USDCNY,USD/CNY,FX,7.1916
+2025-05-16,USDCNY,USD/CNY,FX,7.1879
+2025-05-19,USDCNY,USD/CNY,FX,7.1814
+2025-05-20,USDCNY,USD/CNY,FX,7.1779
+2025-05-21,USDCNY,USD/CNY,FX,7.1758
+2025-05-22,USDCNY,USD/CNY,FX,7.1803
+2025-05-23,USDCNY,USD/CNY,FX,7.1778
+2025-05-26,USDCNY,USD/CNY,FX,7.179
+2025-05-27,USDCNY,USD/CNY,FX,7.1759
+2025-05-28,USDCNY,USD/CNY,FX,7.1827
+2025-05-29,USDCNY,USD/CNY,FX,7.1892
+2025-05-30,USDCNY,USD/CNY,FX,7.1948
+2025-06-02,USDCNY,USD/CNY,FX,7.2053
+2025-06-03,USDCNY,USD/CNY,FX,7.2076
+2025-06-04,USDCNY,USD/CNY,FX,7.2252
+2025-06-05,USDCNY,USD/CNY,FX,7.2343
+2025-06-06,USDCNY,USD/CNY,FX,7.2553
+2025-06-09,USDCNY,USD/CNY,FX,7.2584
+2025-06-10,USDCNY,USD/CNY,FX,7.2656
+2025-06-11,USDCNY,USD/CNY,FX,7.2619
+2025-06-12,USDCNY,USD/CNY,FX,7.2663
+2025-06-13,USDCNY,USD/CNY,FX,7.2801
+2025-06-16,USDCNY,USD/CNY,FX,7.2802
+2025-06-17,USDCNY,USD/CNY,FX,7.302
+2025-06-18,USDCNY,USD/CNY,FX,7.3067
+2025-06-19,USDCNY,USD/CNY,FX,7.3297
+2025-06-20,USDCNY,USD/CNY,FX,7.3219
+2025-06-23,USDCNY,USD/CNY,FX,7.3231
+2025-06-24,USDCNY,USD/CNY,FX,7.3217
+2025-06-25,USDCNY,USD/CNY,FX,7.3379
+2025-06-26,USDCNY,USD/CNY,FX,7.3498
+2025-06-27,USDCNY,USD/CNY,FX,7.3531
+2025-06-30,USDCNY,USD/CNY,FX,7.3519
+2025-07-01,USDCNY,USD/CNY,FX,7.3557
+2025-07-02,USDCNY,USD/CNY,FX,7.3682
+2025-07-03,USDCNY,USD/CNY,FX,7.3819
+2025-07-04,USDCNY,USD/CNY,FX,7.385
+2025-07-07,USDCNY,USD/CNY,FX,7.3833
+2025-07-08,USDCNY,USD/CNY,FX,7.3879
+2025-07-09,USDCNY,USD/CNY,FX,7.3927
+2025-07-10,USDCNY,USD/CNY,FX,7.3988
+2025-07-11,USDCNY,USD/CNY,FX,7.3964
+2025-07-14,USDCNY,USD/CNY,FX,7.4197
+2025-07-15,USDCNY,USD/CNY,FX,7.4148
+2025-07-16,USDCNY,USD/CNY,FX,7.4351
+2025-07-17,USDCNY,USD/CNY,FX,7.4537
+2025-07-18,USDCNY,USD/CNY,FX,7.4669
+2025-07-21,USDCNY,USD/CNY,FX,7.491
+2025-07-22,USDCNY,USD/CNY,FX,7.4991
+2025-07-23,USDCNY,USD/CNY,FX,7.4965
+2025-07-24,USDCNY,USD/CNY,FX,7.4912
+2025-07-25,USDCNY,USD/CNY,FX,7.4838
+2025-07-28,USDCNY,USD/CNY,FX,7.4943
+2025-07-29,USDCNY,USD/CNY,FX,7.4768
+2025-07-30,USDCNY,USD/CNY,FX,7.4597
+2025-07-31,USDCNY,USD/CNY,FX,7.4777
+2025-08-01,USDCNY,USD/CNY,FX,7.4893
+2025-08-04,USDCNY,USD/CNY,FX,7.4935
+2025-08-05,USDCNY,USD/CNY,FX,7.5036
+2025-08-06,USDCNY,USD/CNY,FX,7.5116
+2025-08-07,USDCNY,USD/CNY,FX,7.5078
+2025-08-08,USDCNY,USD/CNY,FX,7.4885
+2025-08-11,USDCNY,USD/CNY,FX,7.5019
+2025-08-12,USDCNY,USD/CNY,FX,7.505
+2025-08-13,USDCNY,USD/CNY,FX,7.4861
+2025-08-14,USDCNY,USD/CNY,FX,7.4852
+2025-08-15,USDCNY,USD/CNY,FX,7.4768
+2025-08-18,USDCNY,USD/CNY,FX,7.4725
+2025-08-19,USDCNY,USD/CNY,FX,7.4654
+2025-08-20,USDCNY,USD/CNY,FX,7.4687
+2025-08-21,USDCNY,USD/CNY,FX,7.4627
+2025-08-22,USDCNY,USD/CNY,FX,7.4453
+2025-08-25,USDCNY,USD/CNY,FX,7.4496
+2025-08-26,USDCNY,USD/CNY,FX,7.4515
+2025-08-27,USDCNY,USD/CNY,FX,7.4305
+2025-08-28,USDCNY,USD/CNY,FX,7.4313
+2025-08-29,USDCNY,USD/CNY,FX,7.4377
+2025-09-01,USDCNY,USD/CNY,FX,7.4317
+2025-09-02,USDCNY,USD/CNY,FX,7.4296
+2025-09-03,USDCNY,USD/CNY,FX,7.4162
+2025-09-04,USDCNY,USD/CNY,FX,7.3911
+2025-09-05,USDCNY,USD/CNY,FX,7.3929
+2025-09-08,USDCNY,USD/CNY,FX,7.3875
+2025-09-09,USDCNY,USD/CNY,FX,7.3882
+2025-09-10,USDCNY,USD/CNY,FX,7.3811
+2025-09-11,USDCNY,USD/CNY,FX,7.3738
+2025-09-12,USDCNY,USD/CNY,FX,7.3714
+2025-09-15,USDCNY,USD/CNY,FX,7.3665
+2025-09-16,USDCNY,USD/CNY,FX,7.3727
+2025-09-17,USDCNY,USD/CNY,FX,7.3636
+2025-09-18,USDCNY,USD/CNY,FX,7.3427
+2025-09-19,USDCNY,USD/CNY,FX,7.3407
+2025-09-22,USDCNY,USD/CNY,FX,7.3217
+2025-09-23,USDCNY,USD/CNY,FX,7.2885
+2025-09-24,USDCNY,USD/CNY,FX,7.2724
+2025-09-25,USDCNY,USD/CNY,FX,7.2641
+2025-09-26,USDCNY,USD/CNY,FX,7.2519
+2025-09-29,USDCNY,USD/CNY,FX,7.2312
+2025-09-30,USDCNY,USD/CNY,FX,7.226
+2025-10-01,USDCNY,USD/CNY,FX,7.2376
+2025-10-02,USDCNY,USD/CNY,FX,7.245
+2025-10-03,USDCNY,USD/CNY,FX,7.243
+2025-10-06,USDCNY,USD/CNY,FX,7.2519
+2025-10-07,USDCNY,USD/CNY,FX,7.2452
+2025-10-08,USDCNY,USD/CNY,FX,7.2336
+2025-10-09,USDCNY,USD/CNY,FX,7.2403
+2025-10-10,USDCNY,USD/CNY,FX,7.2268
+2025-10-13,USDCNY,USD/CNY,FX,7.23
+2025-10-14,USDCNY,USD/CNY,FX,7.2293
+2025-10-15,USDCNY,USD/CNY,FX,7.2249
+2025-10-16,USDCNY,USD/CNY,FX,7.2197
+2025-10-17,USDCNY,USD/CNY,FX,7.2331
+2025-10-20,USDCNY,USD/CNY,FX,7.2152
+2025-10-21,USDCNY,USD/CNY,FX,7.2191
+2025-10-22,USDCNY,USD/CNY,FX,7.2168
+2025-10-23,USDCNY,USD/CNY,FX,7.2095
+2025-10-24,USDCNY,USD/CNY,FX,7.2114
+2025-10-27,USDCNY,USD/CNY,FX,7.2167
+2025-10-28,USDCNY,USD/CNY,FX,7.2179
+2025-10-29,USDCNY,USD/CNY,FX,7.2229
+2025-10-30,USDCNY,USD/CNY,FX,7.2416
+2025-10-31,USDCNY,USD/CNY,FX,7.2372
+2025-11-03,USDCNY,USD/CNY,FX,7.2447
+2025-11-04,USDCNY,USD/CNY,FX,7.2275
+2025-11-05,USDCNY,USD/CNY,FX,7.2359
+2025-11-06,USDCNY,USD/CNY,FX,7.2176
+2025-11-07,USDCNY,USD/CNY,FX,7.2283
+2025-11-10,USDCNY,USD/CNY,FX,7.2263
+2025-11-11,USDCNY,USD/CNY,FX,7.2319
+2025-11-12,USDCNY,USD/CNY,FX,7.2189
+2025-11-13,USDCNY,USD/CNY,FX,7.2232
+2025-11-14,USDCNY,USD/CNY,FX,7.2367
+2025-11-17,USDCNY,USD/CNY,FX,7.2481
+2025-11-18,USDCNY,USD/CNY,FX,7.2521
+2025-11-19,USDCNY,USD/CNY,FX,7.2563
+2025-11-20,USDCNY,USD/CNY,FX,7.274
+2025-11-21,USDCNY,USD/CNY,FX,7.2869
+2025-11-24,USDCNY,USD/CNY,FX,7.2841
+2025-11-25,USDCNY,USD/CNY,FX,7.2817
+2025-11-26,USDCNY,USD/CNY,FX,7.2783
+2025-11-27,USDCNY,USD/CNY,FX,7.2823
+2025-11-28,USDCNY,USD/CNY,FX,7.2731
+2025-12-01,USDCNY,USD/CNY,FX,7.2524
+2025-12-02,USDCNY,USD/CNY,FX,7.2541
+2025-12-03,USDCNY,USD/CNY,FX,7.2613
+2025-12-04,USDCNY,USD/CNY,FX,7.2676
+2025-12-05,USDCNY,USD/CNY,FX,7.2842
+2025-12-08,USDCNY,USD/CNY,FX,7.2731
+2025-12-09,USDCNY,USD/CNY,FX,7.271
+2025-12-10,USDCNY,USD/CNY,FX,7.2579
+2025-12-11,USDCNY,USD/CNY,FX,7.2643
+2025-12-12,USDCNY,USD/CNY,FX,7.2665
+2025-12-15,USDCNY,USD/CNY,FX,7.2641
+2025-12-16,USDCNY,USD/CNY,FX,7.2677
+2025-12-17,USDCNY,USD/CNY,FX,7.2624
+2025-12-18,USDCNY,USD/CNY,FX,7.2532
+2025-12-19,USDCNY,USD/CNY,FX,7.274
+2025-12-22,USDCNY,USD/CNY,FX,7.2858
+2025-12-23,USDCNY,USD/CNY,FX,7.2857
+2025-12-24,USDCNY,USD/CNY,FX,7.2696
+2025-12-25,USDCNY,USD/CNY,FX,7.2688
+2025-12-26,USDCNY,USD/CNY,FX,7.2769
+2025-12-29,USDCNY,USD/CNY,FX,7.28
+2025-12-30,USDCNY,USD/CNY,FX,7.2927
+2025-12-31,USDCNY,USD/CNY,FX,7.3078
+2026-01-01,USDCNY,USD/CNY,FX,7.3072
+2026-01-02,USDCNY,USD/CNY,FX,7.302
+2026-01-05,USDCNY,USD/CNY,FX,7.2962
+2026-01-06,USDCNY,USD/CNY,FX,7.2911
+2026-01-07,USDCNY,USD/CNY,FX,7.3012
+2026-01-08,USDCNY,USD/CNY,FX,7.2955
+2026-01-09,USDCNY,USD/CNY,FX,7.2749
+2026-01-12,USDCNY,USD/CNY,FX,7.2791
+2026-01-13,USDCNY,USD/CNY,FX,7.2765
+2026-01-14,USDCNY,USD/CNY,FX,7.2694
+2026-01-15,USDCNY,USD/CNY,FX,7.2447
+2026-01-16,USDCNY,USD/CNY,FX,7.2562
+2026-01-19,USDCNY,USD/CNY,FX,7.262
+2026-01-20,USDCNY,USD/CNY,FX,7.2463
+2026-01-21,USDCNY,USD/CNY,FX,7.2453
+2026-01-22,USDCNY,USD/CNY,FX,7.2299
+2026-01-23,USDCNY,USD/CNY,FX,7.2111
+2026-01-26,USDCNY,USD/CNY,FX,7.1837
+2026-01-27,USDCNY,USD/CNY,FX,7.1894
+2026-01-28,USDCNY,USD/CNY,FX,7.196
+2026-01-29,USDCNY,USD/CNY,FX,7.1888
+2026-01-30,USDCNY,USD/CNY,FX,7.1844
+2026-02-02,USDCNY,USD/CNY,FX,7.2032
+2026-02-03,USDCNY,USD/CNY,FX,7.193
+2026-02-04,USDCNY,USD/CNY,FX,7.1778
+2026-02-05,USDCNY,USD/CNY,FX,7.1777
+2026-02-06,USDCNY,USD/CNY,FX,7.1823
+2026-02-09,USDCNY,USD/CNY,FX,7.1771
+2026-02-10,USDCNY,USD/CNY,FX,7.159
+2026-02-11,USDCNY,USD/CNY,FX,7.1484
+2026-02-12,USDCNY,USD/CNY,FX,7.1544
+2026-02-13,USDCNY,USD/CNY,FX,7.1609
+2026-02-16,USDCNY,USD/CNY,FX,7.1399
+2026-02-17,USDCNY,USD/CNY,FX,7.1243
+2026-02-18,USDCNY,USD/CNY,FX,7.1114
+2026-02-19,USDCNY,USD/CNY,FX,7.1095
+2026-02-20,USDCNY,USD/CNY,FX,7.133
+2026-02-23,USDCNY,USD/CNY,FX,7.1283
+2026-02-24,USDCNY,USD/CNY,FX,7.1277
+2026-02-25,USDCNY,USD/CNY,FX,7.1173
+2026-02-26,USDCNY,USD/CNY,FX,7.1456
+2026-02-27,USDCNY,USD/CNY,FX,7.1377
+2026-03-02,USDCNY,USD/CNY,FX,7.131
+2026-03-03,USDCNY,USD/CNY,FX,7.1321
+2026-03-04,USDCNY,USD/CNY,FX,7.1165
+2026-03-05,USDCNY,USD/CNY,FX,7.1253
+2026-03-06,USDCNY,USD/CNY,FX,7.125
+2026-03-09,USDCNY,USD/CNY,FX,7.1154
+2026-03-10,USDCNY,USD/CNY,FX,7.1089
+2026-03-11,USDCNY,USD/CNY,FX,7.0877
+2026-03-12,USDCNY,USD/CNY,FX,7.082
+2026-03-13,USDCNY,USD/CNY,FX,7.0571
+2026-03-16,USDCNY,USD/CNY,FX,7.053
+2026-03-17,USDCNY,USD/CNY,FX,7.0487
+2026-03-18,USDCNY,USD/CNY,FX,7.0435
+2026-03-19,USDCNY,USD/CNY,FX,7.0387
+2026-03-20,USDCNY,USD/CNY,FX,7.0312
+2026-03-23,USDCNY,USD/CNY,FX,7.0472
+2026-03-24,USDCNY,USD/CNY,FX,7.0659
+2026-03-25,USDCNY,USD/CNY,FX,7.0666
+2026-03-26,USDCNY,USD/CNY,FX,7.0825
+2026-03-27,USDCNY,USD/CNY,FX,7.0821
+2026-03-30,USDCNY,USD/CNY,FX,7.0821
+2026-03-31,USDCNY,USD/CNY,FX,7.0763
+2026-04-01,USDCNY,USD/CNY,FX,7.088
+2026-04-02,USDCNY,USD/CNY,FX,7.099
+2026-04-03,USDCNY,USD/CNY,FX,7.0887
+2026-04-06,USDCNY,USD/CNY,FX,7.095
+2026-04-07,USDCNY,USD/CNY,FX,7.0938
+2026-04-08,USDCNY,USD/CNY,FX,7.0884
+2026-04-09,USDCNY,USD/CNY,FX,7.0932
+2026-04-10,USDCNY,USD/CNY,FX,7.0767
+2026-04-13,USDCNY,USD/CNY,FX,7.0772
+2026-04-14,USDCNY,USD/CNY,FX,7.1042
+2026-04-15,USDCNY,USD/CNY,FX,7.1149
+2026-04-16,USDCNY,USD/CNY,FX,7.1079
+2026-04-17,USDCNY,USD/CNY,FX,7.1202
+2026-04-20,USDCNY,USD/CNY,FX,7.1274
+2026-04-21,USDCNY,USD/CNY,FX,7.1301
+2026-04-22,USDCNY,USD/CNY,FX,7.1298
+2026-04-23,USDCNY,USD/CNY,FX,7.1363
+2026-04-24,USDCNY,USD/CNY,FX,7.1361
+2026-04-27,USDCNY,USD/CNY,FX,7.1408
+2026-04-28,USDCNY,USD/CNY,FX,7.156
+2026-04-29,USDCNY,USD/CNY,FX,7.1721
+2026-04-30,USDCNY,USD/CNY,FX,7.164
+2026-05-01,USDCNY,USD/CNY,FX,7.1654
+2026-05-04,USDCNY,USD/CNY,FX,7.1907
+2026-05-05,USDCNY,USD/CNY,FX,7.2181
+2026-05-06,USDCNY,USD/CNY,FX,7.2292
+2026-05-07,USDCNY,USD/CNY,FX,7.2546
+2026-05-08,USDCNY,USD/CNY,FX,7.2754
+2025-05-12,EURUSD,EUR/USD,FX,1.0847
+2025-05-13,EURUSD,EUR/USD,FX,1.0799
+2025-05-14,EURUSD,EUR/USD,FX,1.0799
+2025-05-15,EURUSD,EUR/USD,FX,1.0769
+2025-05-16,EURUSD,EUR/USD,FX,1.0774
+2025-05-19,EURUSD,EUR/USD,FX,1.0817
+2025-05-20,EURUSD,EUR/USD,FX,1.0825
+2025-05-21,EURUSD,EUR/USD,FX,1.0808
+2025-05-22,EURUSD,EUR/USD,FX,1.0783
+2025-05-23,EURUSD,EUR/USD,FX,1.074
+2025-05-26,EURUSD,EUR/USD,FX,1.0698
+2025-05-27,EURUSD,EUR/USD,FX,1.074
+2025-05-28,EURUSD,EUR/USD,FX,1.0764
+2025-05-29,EURUSD,EUR/USD,FX,1.0765
+2025-05-30,EURUSD,EUR/USD,FX,1.0766
+2025-06-02,EURUSD,EUR/USD,FX,1.0769
+2025-06-03,EURUSD,EUR/USD,FX,1.0774
+2025-06-04,EURUSD,EUR/USD,FX,1.0812
+2025-06-05,EURUSD,EUR/USD,FX,1.0826
+2025-06-06,EURUSD,EUR/USD,FX,1.0785
+2025-06-09,EURUSD,EUR/USD,FX,1.0816
+2025-06-10,EURUSD,EUR/USD,FX,1.0776
+2025-06-11,EURUSD,EUR/USD,FX,1.0772
+2025-06-12,EURUSD,EUR/USD,FX,1.0745
+2025-06-13,EURUSD,EUR/USD,FX,1.0752
+2025-06-16,EURUSD,EUR/USD,FX,1.0729
+2025-06-17,EURUSD,EUR/USD,FX,1.0702
+2025-06-18,EURUSD,EUR/USD,FX,1.0684
+2025-06-19,EURUSD,EUR/USD,FX,1.071
+2025-06-20,EURUSD,EUR/USD,FX,1.0712
+2025-06-23,EURUSD,EUR/USD,FX,1.0734
+2025-06-24,EURUSD,EUR/USD,FX,1.0772
+2025-06-25,EURUSD,EUR/USD,FX,1.0784
+2025-06-26,EURUSD,EUR/USD,FX,1.0803
+2025-06-27,EURUSD,EUR/USD,FX,1.0786
+2025-06-30,EURUSD,EUR/USD,FX,1.079
+2025-07-01,EURUSD,EUR/USD,FX,1.0769
+2025-07-02,EURUSD,EUR/USD,FX,1.0788
+2025-07-03,EURUSD,EUR/USD,FX,1.0815
+2025-07-04,EURUSD,EUR/USD,FX,1.0843
+2025-07-07,EURUSD,EUR/USD,FX,1.0847
+2025-07-08,EURUSD,EUR/USD,FX,1.0873
+2025-07-09,EURUSD,EUR/USD,FX,1.0875
+2025-07-10,EURUSD,EUR/USD,FX,1.0865
+2025-07-11,EURUSD,EUR/USD,FX,1.0882
+2025-07-14,EURUSD,EUR/USD,FX,1.0903
+2025-07-15,EURUSD,EUR/USD,FX,1.0959
+2025-07-16,EURUSD,EUR/USD,FX,1.098
+2025-07-17,EURUSD,EUR/USD,FX,1.0956
+2025-07-18,EURUSD,EUR/USD,FX,1.0935
+2025-07-21,EURUSD,EUR/USD,FX,1.0906
+2025-07-22,EURUSD,EUR/USD,FX,1.091
+2025-07-23,EURUSD,EUR/USD,FX,1.0885
+2025-07-24,EURUSD,EUR/USD,FX,1.0919
+2025-07-25,EURUSD,EUR/USD,FX,1.0913
+2025-07-28,EURUSD,EUR/USD,FX,1.0928
+2025-07-29,EURUSD,EUR/USD,FX,1.0932
+2025-07-30,EURUSD,EUR/USD,FX,1.094
+2025-07-31,EURUSD,EUR/USD,FX,1.0915
+2025-08-01,EURUSD,EUR/USD,FX,1.0913
+2025-08-04,EURUSD,EUR/USD,FX,1.0901
+2025-08-05,EURUSD,EUR/USD,FX,1.0897
+2025-08-06,EURUSD,EUR/USD,FX,1.0898
+2025-08-07,EURUSD,EUR/USD,FX,1.0912
+2025-08-08,EURUSD,EUR/USD,FX,1.0898
+2025-08-11,EURUSD,EUR/USD,FX,1.0915
+2025-08-12,EURUSD,EUR/USD,FX,1.0919
+2025-08-13,EURUSD,EUR/USD,FX,1.0955
+2025-08-14,EURUSD,EUR/USD,FX,1.0871
+2025-08-15,EURUSD,EUR/USD,FX,1.0851
+2025-08-18,EURUSD,EUR/USD,FX,1.0877
+2025-08-19,EURUSD,EUR/USD,FX,1.0812
+2025-08-20,EURUSD,EUR/USD,FX,1.0842
+2025-08-21,EURUSD,EUR/USD,FX,1.0839
+2025-08-22,EURUSD,EUR/USD,FX,1.0785
+2025-08-25,EURUSD,EUR/USD,FX,1.0796
+2025-08-26,EURUSD,EUR/USD,FX,1.0765
+2025-08-27,EURUSD,EUR/USD,FX,1.0738
+2025-08-28,EURUSD,EUR/USD,FX,1.0766
+2025-08-29,EURUSD,EUR/USD,FX,1.0751
+2025-09-01,EURUSD,EUR/USD,FX,1.0722
+2025-09-02,EURUSD,EUR/USD,FX,1.0763
+2025-09-03,EURUSD,EUR/USD,FX,1.0778
+2025-09-04,EURUSD,EUR/USD,FX,1.0764
+2025-09-05,EURUSD,EUR/USD,FX,1.0739
+2025-09-08,EURUSD,EUR/USD,FX,1.0727
+2025-09-09,EURUSD,EUR/USD,FX,1.0758
+2025-09-10,EURUSD,EUR/USD,FX,1.0728
+2025-09-11,EURUSD,EUR/USD,FX,1.0692
+2025-09-12,EURUSD,EUR/USD,FX,1.0715
+2025-09-15,EURUSD,EUR/USD,FX,1.0702
+2025-09-16,EURUSD,EUR/USD,FX,1.0698
+2025-09-17,EURUSD,EUR/USD,FX,1.0705
+2025-09-18,EURUSD,EUR/USD,FX,1.069
+2025-09-19,EURUSD,EUR/USD,FX,1.0627
+2025-09-22,EURUSD,EUR/USD,FX,1.0617
+2025-09-23,EURUSD,EUR/USD,FX,1.064
+2025-09-24,EURUSD,EUR/USD,FX,1.0686
+2025-09-25,EURUSD,EUR/USD,FX,1.0678
+2025-09-26,EURUSD,EUR/USD,FX,1.0673
+2025-09-29,EURUSD,EUR/USD,FX,1.0701
+2025-09-30,EURUSD,EUR/USD,FX,1.0711
+2025-10-01,EURUSD,EUR/USD,FX,1.0714
+2025-10-02,EURUSD,EUR/USD,FX,1.0664
+2025-10-03,EURUSD,EUR/USD,FX,1.0651
+2025-10-06,EURUSD,EUR/USD,FX,1.0653
+2025-10-07,EURUSD,EUR/USD,FX,1.0615
+2025-10-08,EURUSD,EUR/USD,FX,1.0604
+2025-10-09,EURUSD,EUR/USD,FX,1.0642
+2025-10-10,EURUSD,EUR/USD,FX,1.0634
+2025-10-13,EURUSD,EUR/USD,FX,1.06
+2025-10-14,EURUSD,EUR/USD,FX,1.0555
+2025-10-15,EURUSD,EUR/USD,FX,1.0554
+2025-10-16,EURUSD,EUR/USD,FX,1.0541
+2025-10-17,EURUSD,EUR/USD,FX,1.0521
+2025-10-20,EURUSD,EUR/USD,FX,1.0526
+2025-10-21,EURUSD,EUR/USD,FX,1.0534
+2025-10-22,EURUSD,EUR/USD,FX,1.0539
+2025-10-23,EURUSD,EUR/USD,FX,1.0549
+2025-10-24,EURUSD,EUR/USD,FX,1.0522
+2025-10-27,EURUSD,EUR/USD,FX,1.051
+2025-10-28,EURUSD,EUR/USD,FX,1.0505
+2025-10-29,EURUSD,EUR/USD,FX,1.0506
+2025-10-30,EURUSD,EUR/USD,FX,1.0533
+2025-10-31,EURUSD,EUR/USD,FX,1.0519
+2025-11-03,EURUSD,EUR/USD,FX,1.0505
+2025-11-04,EURUSD,EUR/USD,FX,1.0543
+2025-11-05,EURUSD,EUR/USD,FX,1.0551
+2025-11-06,EURUSD,EUR/USD,FX,1.0523
+2025-11-07,EURUSD,EUR/USD,FX,1.0521
+2025-11-10,EURUSD,EUR/USD,FX,1.0497
+2025-11-11,EURUSD,EUR/USD,FX,1.0476
+2025-11-12,EURUSD,EUR/USD,FX,1.0451
+2025-11-13,EURUSD,EUR/USD,FX,1.0438
+2025-11-14,EURUSD,EUR/USD,FX,1.0491
+2025-11-17,EURUSD,EUR/USD,FX,1.052
+2025-11-18,EURUSD,EUR/USD,FX,1.0558
+2025-11-19,EURUSD,EUR/USD,FX,1.0589
+2025-11-20,EURUSD,EUR/USD,FX,1.0592
+2025-11-21,EURUSD,EUR/USD,FX,1.0608
+2025-11-24,EURUSD,EUR/USD,FX,1.0617
+2025-11-25,EURUSD,EUR/USD,FX,1.0598
+2025-11-26,EURUSD,EUR/USD,FX,1.0577
+2025-11-27,EURUSD,EUR/USD,FX,1.0604
+2025-11-28,EURUSD,EUR/USD,FX,1.0582
+2025-12-01,EURUSD,EUR/USD,FX,1.0593
+2025-12-02,EURUSD,EUR/USD,FX,1.0614
+2025-12-03,EURUSD,EUR/USD,FX,1.0638
+2025-12-04,EURUSD,EUR/USD,FX,1.0652
+2025-12-05,EURUSD,EUR/USD,FX,1.063
+2025-12-08,EURUSD,EUR/USD,FX,1.0648
+2025-12-09,EURUSD,EUR/USD,FX,1.065
+2025-12-10,EURUSD,EUR/USD,FX,1.0632
+2025-12-11,EURUSD,EUR/USD,FX,1.0591
+2025-12-12,EURUSD,EUR/USD,FX,1.0606
+2025-12-15,EURUSD,EUR/USD,FX,1.0574
+2025-12-16,EURUSD,EUR/USD,FX,1.0539
+2025-12-17,EURUSD,EUR/USD,FX,1.0583
+2025-12-18,EURUSD,EUR/USD,FX,1.0559
+2025-12-19,EURUSD,EUR/USD,FX,1.0553
+2025-12-22,EURUSD,EUR/USD,FX,1.0558
+2025-12-23,EURUSD,EUR/USD,FX,1.0562
+2025-12-24,EURUSD,EUR/USD,FX,1.0541
+2025-12-25,EURUSD,EUR/USD,FX,1.0527
+2025-12-26,EURUSD,EUR/USD,FX,1.0547
+2025-12-29,EURUSD,EUR/USD,FX,1.0542
+2025-12-30,EURUSD,EUR/USD,FX,1.0543
+2025-12-31,EURUSD,EUR/USD,FX,1.0493
+2026-01-01,EURUSD,EUR/USD,FX,1.0481
+2026-01-02,EURUSD,EUR/USD,FX,1.0501
+2026-01-05,EURUSD,EUR/USD,FX,1.0483
+2026-01-06,EURUSD,EUR/USD,FX,1.0461
+2026-01-07,EURUSD,EUR/USD,FX,1.0469
+2026-01-08,EURUSD,EUR/USD,FX,1.0481
+2026-01-09,EURUSD,EUR/USD,FX,1.0487
+2026-01-12,EURUSD,EUR/USD,FX,1.0472
+2026-01-13,EURUSD,EUR/USD,FX,1.0487
+2026-01-14,EURUSD,EUR/USD,FX,1.0522
+2026-01-15,EURUSD,EUR/USD,FX,1.0546
+2026-01-16,EURUSD,EUR/USD,FX,1.0507
+2026-01-19,EURUSD,EUR/USD,FX,1.0571
+2026-01-20,EURUSD,EUR/USD,FX,1.0536
+2026-01-21,EURUSD,EUR/USD,FX,1.0504
+2026-01-22,EURUSD,EUR/USD,FX,1.0506
+2026-01-23,EURUSD,EUR/USD,FX,1.05
+2026-01-26,EURUSD,EUR/USD,FX,1.0503
+2026-01-27,EURUSD,EUR/USD,FX,1.0528
+2026-01-28,EURUSD,EUR/USD,FX,1.0545
+2026-01-29,EURUSD,EUR/USD,FX,1.0518
+2026-01-30,EURUSD,EUR/USD,FX,1.0514
+2026-02-02,EURUSD,EUR/USD,FX,1.0526
+2026-02-03,EURUSD,EUR/USD,FX,1.0539
+2026-02-04,EURUSD,EUR/USD,FX,1.0553
+2026-02-05,EURUSD,EUR/USD,FX,1.056
+2026-02-06,EURUSD,EUR/USD,FX,1.0565
+2026-02-09,EURUSD,EUR/USD,FX,1.0541
+2026-02-10,EURUSD,EUR/USD,FX,1.0498
+2026-02-11,EURUSD,EUR/USD,FX,1.0496
+2026-02-12,EURUSD,EUR/USD,FX,1.0473
+2026-02-13,EURUSD,EUR/USD,FX,1.049
+2026-02-16,EURUSD,EUR/USD,FX,1.0458
+2026-02-17,EURUSD,EUR/USD,FX,1.0437
+2026-02-18,EURUSD,EUR/USD,FX,1.0416
+2026-02-19,EURUSD,EUR/USD,FX,1.0426
+2026-02-20,EURUSD,EUR/USD,FX,1.0432
+2026-02-23,EURUSD,EUR/USD,FX,1.0421
+2026-02-24,EURUSD,EUR/USD,FX,1.0416
+2026-02-25,EURUSD,EUR/USD,FX,1.0442
+2026-02-26,EURUSD,EUR/USD,FX,1.039
+2026-02-27,EURUSD,EUR/USD,FX,1.0396
+2026-03-02,EURUSD,EUR/USD,FX,1.0411
+2026-03-03,EURUSD,EUR/USD,FX,1.0428
+2026-03-04,EURUSD,EUR/USD,FX,1.0436
+2026-03-05,EURUSD,EUR/USD,FX,1.0408
+2026-03-06,EURUSD,EUR/USD,FX,1.0386
+2026-03-09,EURUSD,EUR/USD,FX,1.0392
+2026-03-10,EURUSD,EUR/USD,FX,1.037
+2026-03-11,EURUSD,EUR/USD,FX,1.0356
+2026-03-12,EURUSD,EUR/USD,FX,1.0314
+2026-03-13,EURUSD,EUR/USD,FX,1.0279
+2026-03-16,EURUSD,EUR/USD,FX,1.0279
+2026-03-17,EURUSD,EUR/USD,FX,1.0262
+2026-03-18,EURUSD,EUR/USD,FX,1.0237
+2026-03-19,EURUSD,EUR/USD,FX,1.0227
+2026-03-20,EURUSD,EUR/USD,FX,1.0227
+2026-03-23,EURUSD,EUR/USD,FX,1.0215
+2026-03-24,EURUSD,EUR/USD,FX,1.0213
+2026-03-25,EURUSD,EUR/USD,FX,1.021
+2026-03-26,EURUSD,EUR/USD,FX,1.0199
+2026-03-27,EURUSD,EUR/USD,FX,1.0194
+2026-03-30,EURUSD,EUR/USD,FX,1.017
+2026-03-31,EURUSD,EUR/USD,FX,1.0155
+2026-04-01,EURUSD,EUR/USD,FX,1.011
+2026-04-02,EURUSD,EUR/USD,FX,1.0081
+2026-04-03,EURUSD,EUR/USD,FX,1.0052
+2026-04-06,EURUSD,EUR/USD,FX,1.004
+2026-04-07,EURUSD,EUR/USD,FX,1.0063
+2026-04-08,EURUSD,EUR/USD,FX,1.006
+2026-04-09,EURUSD,EUR/USD,FX,1.0062
+2026-04-10,EURUSD,EUR/USD,FX,1.0039
+2026-04-13,EURUSD,EUR/USD,FX,1.0044
+2026-04-14,EURUSD,EUR/USD,FX,1.0081
+2026-04-15,EURUSD,EUR/USD,FX,1.0078
+2026-04-16,EURUSD,EUR/USD,FX,1.0059
+2026-04-17,EURUSD,EUR/USD,FX,1.0033
+2026-04-20,EURUSD,EUR/USD,FX,1.0038
+2026-04-21,EURUSD,EUR/USD,FX,1.0017
+2026-04-22,EURUSD,EUR/USD,FX,1.0033
+2026-04-23,EURUSD,EUR/USD,FX,1.0011
+2026-04-24,EURUSD,EUR/USD,FX,0.9974
+2026-04-27,EURUSD,EUR/USD,FX,0.9985
+2026-04-28,EURUSD,EUR/USD,FX,0.9957
+2026-04-29,EURUSD,EUR/USD,FX,0.9971
+2026-04-30,EURUSD,EUR/USD,FX,0.9994
+2026-05-01,EURUSD,EUR/USD,FX,0.9982
+2026-05-04,EURUSD,EUR/USD,FX,0.9987
+2026-05-05,EURUSD,EUR/USD,FX,1.0018
+2026-05-06,EURUSD,EUR/USD,FX,1.0008
+2026-05-07,EURUSD,EUR/USD,FX,1.0044
+2026-05-08,EURUSD,EUR/USD,FX,1.0037
+2025-05-12,GOLD,Gold,Commodity,2307.36
+2025-05-13,GOLD,Gold,Commodity,2309.21
+2025-05-14,GOLD,Gold,Commodity,2312.9
+2025-05-15,GOLD,Gold,Commodity,2329.28
+2025-05-16,GOLD,Gold,Commodity,2342.4
+2025-05-19,GOLD,Gold,Commodity,2348.4
+2025-05-20,GOLD,Gold,Commodity,2358.53
+2025-05-21,GOLD,Gold,Commodity,2362.05
+2025-05-22,GOLD,Gold,Commodity,2374.31
+2025-05-23,GOLD,Gold,Commodity,2368.03
+2025-05-26,GOLD,Gold,Commodity,2353.84
+2025-05-27,GOLD,Gold,Commodity,2358.02
+2025-05-28,GOLD,Gold,Commodity,2397.37
+2025-05-29,GOLD,Gold,Commodity,2410.37
+2025-05-30,GOLD,Gold,Commodity,2401.7
+2025-06-02,GOLD,Gold,Commodity,2423.28
+2025-06-03,GOLD,Gold,Commodity,2397.74
+2025-06-04,GOLD,Gold,Commodity,2395.71
+2025-06-05,GOLD,Gold,Commodity,2403.06
+2025-06-06,GOLD,Gold,Commodity,2395.04
+2025-06-09,GOLD,Gold,Commodity,2388.22
+2025-06-10,GOLD,Gold,Commodity,2387.54
+2025-06-11,GOLD,Gold,Commodity,2381.54
+2025-06-12,GOLD,Gold,Commodity,2372.13
+2025-06-13,GOLD,Gold,Commodity,2358.51
+2025-06-16,GOLD,Gold,Commodity,2338.25
+2025-06-17,GOLD,Gold,Commodity,2326.5
+2025-06-18,GOLD,Gold,Commodity,2326.9
+2025-06-19,GOLD,Gold,Commodity,2342.76
+2025-06-20,GOLD,Gold,Commodity,2335.26
+2025-06-23,GOLD,Gold,Commodity,2320.1
+2025-06-24,GOLD,Gold,Commodity,2344.24
+2025-06-25,GOLD,Gold,Commodity,2329.96
+2025-06-26,GOLD,Gold,Commodity,2333.05
+2025-06-27,GOLD,Gold,Commodity,2321.7
+2025-06-30,GOLD,Gold,Commodity,2313.4
+2025-07-01,GOLD,Gold,Commodity,2320.44
+2025-07-02,GOLD,Gold,Commodity,2328.51
+2025-07-03,GOLD,Gold,Commodity,2347.89
+2025-07-04,GOLD,Gold,Commodity,2358.9
+2025-07-07,GOLD,Gold,Commodity,2362.63
+2025-07-08,GOLD,Gold,Commodity,2372.98
+2025-07-09,GOLD,Gold,Commodity,2359.77
+2025-07-10,GOLD,Gold,Commodity,2378.3
+2025-07-11,GOLD,Gold,Commodity,2387.25
+2025-07-14,GOLD,Gold,Commodity,2395.55
+2025-07-15,GOLD,Gold,Commodity,2405.38
+2025-07-16,GOLD,Gold,Commodity,2385.19
+2025-07-17,GOLD,Gold,Commodity,2370.04
+2025-07-18,GOLD,Gold,Commodity,2372.93
+2025-07-21,GOLD,Gold,Commodity,2375.93
+2025-07-22,GOLD,Gold,Commodity,2384.98
+2025-07-23,GOLD,Gold,Commodity,2387.3
+2025-07-24,GOLD,Gold,Commodity,2385.36
+2025-07-25,GOLD,Gold,Commodity,2404.0
+2025-07-28,GOLD,Gold,Commodity,2409.6
+2025-07-29,GOLD,Gold,Commodity,2420.87
+2025-07-30,GOLD,Gold,Commodity,2438.63
+2025-07-31,GOLD,Gold,Commodity,2457.44
+2025-08-01,GOLD,Gold,Commodity,2462.37
+2025-08-04,GOLD,Gold,Commodity,2473.25
+2025-08-05,GOLD,Gold,Commodity,2477.28
+2025-08-06,GOLD,Gold,Commodity,2493.23
+2025-08-07,GOLD,Gold,Commodity,2527.27
+2025-08-08,GOLD,Gold,Commodity,2511.27
+2025-08-11,GOLD,Gold,Commodity,2499.7
+2025-08-12,GOLD,Gold,Commodity,2523.15
+2025-08-13,GOLD,Gold,Commodity,2525.59
+2025-08-14,GOLD,Gold,Commodity,2518.63
+2025-08-15,GOLD,Gold,Commodity,2507.63
+2025-08-18,GOLD,Gold,Commodity,2521.16
+2025-08-19,GOLD,Gold,Commodity,2529.0
+2025-08-20,GOLD,Gold,Commodity,2558.78
+2025-08-21,GOLD,Gold,Commodity,2556.62
+2025-08-22,GOLD,Gold,Commodity,2569.65
+2025-08-25,GOLD,Gold,Commodity,2594.29
+2025-08-26,GOLD,Gold,Commodity,2571.06
+2025-08-27,GOLD,Gold,Commodity,2553.88
+2025-08-28,GOLD,Gold,Commodity,2557.07
+2025-08-29,GOLD,Gold,Commodity,2547.29
+2025-09-01,GOLD,Gold,Commodity,2539.84
+2025-09-02,GOLD,Gold,Commodity,2528.73
+2025-09-03,GOLD,Gold,Commodity,2525.45
+2025-09-04,GOLD,Gold,Commodity,2510.69
+2025-09-05,GOLD,Gold,Commodity,2490.36
+2025-09-08,GOLD,Gold,Commodity,2495.07
+2025-09-09,GOLD,Gold,Commodity,2495.9
+2025-09-10,GOLD,Gold,Commodity,2509.52
+2025-09-11,GOLD,Gold,Commodity,2516.35
+2025-09-12,GOLD,Gold,Commodity,2521.73
+2025-09-15,GOLD,Gold,Commodity,2532.13
+2025-09-16,GOLD,Gold,Commodity,2517.25
+2025-09-17,GOLD,Gold,Commodity,2508.78
+2025-09-18,GOLD,Gold,Commodity,2512.02
+2025-09-19,GOLD,Gold,Commodity,2525.25
+2025-09-22,GOLD,Gold,Commodity,2534.22
+2025-09-23,GOLD,Gold,Commodity,2530.22
+2025-09-24,GOLD,Gold,Commodity,2526.66
+2025-09-25,GOLD,Gold,Commodity,2529.77
+2025-09-26,GOLD,Gold,Commodity,2511.61
+2025-09-29,GOLD,Gold,Commodity,2523.84
+2025-09-30,GOLD,Gold,Commodity,2535.05
+2025-10-01,GOLD,Gold,Commodity,2548.76
+2025-10-02,GOLD,Gold,Commodity,2563.59
+2025-10-03,GOLD,Gold,Commodity,2578.66
+2025-10-06,GOLD,Gold,Commodity,2549.3
+2025-10-07,GOLD,Gold,Commodity,2552.62
+2025-10-08,GOLD,Gold,Commodity,2530.67
+2025-10-09,GOLD,Gold,Commodity,2516.24
+2025-10-10,GOLD,Gold,Commodity,2514.34
+2025-10-13,GOLD,Gold,Commodity,2532.38
+2025-10-14,GOLD,Gold,Commodity,2537.7
+2025-10-15,GOLD,Gold,Commodity,2541.58
+2025-10-16,GOLD,Gold,Commodity,2569.26
+2025-10-17,GOLD,Gold,Commodity,2573.52
+2025-10-20,GOLD,Gold,Commodity,2559.48
+2025-10-21,GOLD,Gold,Commodity,2538.78
+2025-10-22,GOLD,Gold,Commodity,2526.27
+2025-10-23,GOLD,Gold,Commodity,2528.83
+2025-10-24,GOLD,Gold,Commodity,2506.39
+2025-10-27,GOLD,Gold,Commodity,2514.0
+2025-10-28,GOLD,Gold,Commodity,2519.75
+2025-10-29,GOLD,Gold,Commodity,2510.04
+2025-10-30,GOLD,Gold,Commodity,2512.84
+2025-10-31,GOLD,Gold,Commodity,2521.94
+2025-11-03,GOLD,Gold,Commodity,2513.76
+2025-11-04,GOLD,Gold,Commodity,2526.26
+2025-11-05,GOLD,Gold,Commodity,2516.91
+2025-11-06,GOLD,Gold,Commodity,2527.35
+2025-11-07,GOLD,Gold,Commodity,2551.08
+2025-11-10,GOLD,Gold,Commodity,2557.7
+2025-11-11,GOLD,Gold,Commodity,2539.9
+2025-11-12,GOLD,Gold,Commodity,2543.04
+2025-11-13,GOLD,Gold,Commodity,2546.09
+2025-11-14,GOLD,Gold,Commodity,2534.8
+2025-11-17,GOLD,Gold,Commodity,2517.53
+2025-11-18,GOLD,Gold,Commodity,2513.66
+2025-11-19,GOLD,Gold,Commodity,2528.67
+2025-11-20,GOLD,Gold,Commodity,2543.03
+2025-11-21,GOLD,Gold,Commodity,2563.3
+2025-11-24,GOLD,Gold,Commodity,2564.61
+2025-11-25,GOLD,Gold,Commodity,2596.84
+2025-11-26,GOLD,Gold,Commodity,2585.68
+2025-11-27,GOLD,Gold,Commodity,2594.53
+2025-11-28,GOLD,Gold,Commodity,2592.78
+2025-12-01,GOLD,Gold,Commodity,2617.97
+2025-12-02,GOLD,Gold,Commodity,2620.46
+2025-12-03,GOLD,Gold,Commodity,2606.21
+2025-12-04,GOLD,Gold,Commodity,2611.91
+2025-12-05,GOLD,Gold,Commodity,2596.23
+2025-12-08,GOLD,Gold,Commodity,2584.49
+2025-12-09,GOLD,Gold,Commodity,2600.66
+2025-12-10,GOLD,Gold,Commodity,2602.1
+2025-12-11,GOLD,Gold,Commodity,2617.18
+2025-12-12,GOLD,Gold,Commodity,2605.13
+2025-12-15,GOLD,Gold,Commodity,2627.0
+2025-12-16,GOLD,Gold,Commodity,2625.8
+2025-12-17,GOLD,Gold,Commodity,2596.45
+2025-12-18,GOLD,Gold,Commodity,2583.9
+2025-12-19,GOLD,Gold,Commodity,2563.57
+2025-12-22,GOLD,Gold,Commodity,2542.3
+2025-12-23,GOLD,Gold,Commodity,2551.25
+2025-12-24,GOLD,Gold,Commodity,2557.93
+2025-12-25,GOLD,Gold,Commodity,2568.02
+2025-12-26,GOLD,Gold,Commodity,2557.59
+2025-12-29,GOLD,Gold,Commodity,2566.6
+2025-12-30,GOLD,Gold,Commodity,2544.77
+2025-12-31,GOLD,Gold,Commodity,2538.08
+2026-01-01,GOLD,Gold,Commodity,2536.26
+2026-01-02,GOLD,Gold,Commodity,2528.09
+2026-01-05,GOLD,Gold,Commodity,2530.04
+2026-01-06,GOLD,Gold,Commodity,2530.03
+2026-01-07,GOLD,Gold,Commodity,2537.44
+2026-01-08,GOLD,Gold,Commodity,2542.24
+2026-01-09,GOLD,Gold,Commodity,2556.9
+2026-01-12,GOLD,Gold,Commodity,2549.54
+2026-01-13,GOLD,Gold,Commodity,2559.44
+2026-01-14,GOLD,Gold,Commodity,2563.55
+2026-01-15,GOLD,Gold,Commodity,2567.06
+2026-01-16,GOLD,Gold,Commodity,2568.82
+2026-01-19,GOLD,Gold,Commodity,2535.21
+2026-01-20,GOLD,Gold,Commodity,2563.93
+2026-01-21,GOLD,Gold,Commodity,2549.34
+2026-01-22,GOLD,Gold,Commodity,2536.58
+2026-01-23,GOLD,Gold,Commodity,2531.05
+2026-01-26,GOLD,Gold,Commodity,2510.46
+2026-01-27,GOLD,Gold,Commodity,2536.02
+2026-01-28,GOLD,Gold,Commodity,2525.8
+2026-01-29,GOLD,Gold,Commodity,2514.6
+2026-01-30,GOLD,Gold,Commodity,2501.21
+2026-02-02,GOLD,Gold,Commodity,2508.29
+2026-02-03,GOLD,Gold,Commodity,2529.78
+2026-02-04,GOLD,Gold,Commodity,2534.38
+2026-02-05,GOLD,Gold,Commodity,2523.04
+2026-02-06,GOLD,Gold,Commodity,2543.48
+2026-02-09,GOLD,Gold,Commodity,2548.21
+2026-02-10,GOLD,Gold,Commodity,2537.56
+2026-02-11,GOLD,Gold,Commodity,2536.84
+2026-02-12,GOLD,Gold,Commodity,2539.22
+2026-02-13,GOLD,Gold,Commodity,2543.22
+2026-02-16,GOLD,Gold,Commodity,2543.64
+2026-02-17,GOLD,Gold,Commodity,2544.4
+2026-02-18,GOLD,Gold,Commodity,2573.26
+2026-02-19,GOLD,Gold,Commodity,2617.46
+2026-02-20,GOLD,Gold,Commodity,2620.66
+2026-02-23,GOLD,Gold,Commodity,2606.75
+2026-02-24,GOLD,Gold,Commodity,2590.87
+2026-02-25,GOLD,Gold,Commodity,2604.09
+2026-02-26,GOLD,Gold,Commodity,2579.35
+2026-02-27,GOLD,Gold,Commodity,2577.21
+2026-03-02,GOLD,Gold,Commodity,2584.03
+2026-03-03,GOLD,Gold,Commodity,2587.63
+2026-03-04,GOLD,Gold,Commodity,2582.19
+2026-03-05,GOLD,Gold,Commodity,2611.56
+2026-03-06,GOLD,Gold,Commodity,2625.01
+2026-03-09,GOLD,Gold,Commodity,2618.65
+2026-03-10,GOLD,Gold,Commodity,2632.08
+2026-03-11,GOLD,Gold,Commodity,2630.37
+2026-03-12,GOLD,Gold,Commodity,2623.5
+2026-03-13,GOLD,Gold,Commodity,2618.44
+2026-03-16,GOLD,Gold,Commodity,2638.46
+2026-03-17,GOLD,Gold,Commodity,2631.13
+2026-03-18,GOLD,Gold,Commodity,2631.62
+2026-03-19,GOLD,Gold,Commodity,2649.42
+2026-03-20,GOLD,Gold,Commodity,2656.05
+2026-03-23,GOLD,Gold,Commodity,2661.76
+2026-03-24,GOLD,Gold,Commodity,2653.12
+2026-03-25,GOLD,Gold,Commodity,2692.28
+2026-03-26,GOLD,Gold,Commodity,2707.68
+2026-03-27,GOLD,Gold,Commodity,2671.48
+2026-03-30,GOLD,Gold,Commodity,2694.73
+2026-03-31,GOLD,Gold,Commodity,2676.38
+2026-04-01,GOLD,Gold,Commodity,2656.87
+2026-04-02,GOLD,Gold,Commodity,2648.32
+2026-04-03,GOLD,Gold,Commodity,2670.96
+2026-04-06,GOLD,Gold,Commodity,2669.35
+2026-04-07,GOLD,Gold,Commodity,2675.56
+2026-04-08,GOLD,Gold,Commodity,2651.66
+2026-04-09,GOLD,Gold,Commodity,2671.73
+2026-04-10,GOLD,Gold,Commodity,2670.5
+2026-04-13,GOLD,Gold,Commodity,2652.96
+2026-04-14,GOLD,Gold,Commodity,2661.28
+2026-04-15,GOLD,Gold,Commodity,2672.33
+2026-04-16,GOLD,Gold,Commodity,2676.99
+2026-04-17,GOLD,Gold,Commodity,2701.08
+2026-04-20,GOLD,Gold,Commodity,2713.96
+2026-04-21,GOLD,Gold,Commodity,2741.91
+2026-04-22,GOLD,Gold,Commodity,2744.57
+2026-04-23,GOLD,Gold,Commodity,2749.98
+2026-04-24,GOLD,Gold,Commodity,2767.87
+2026-04-27,GOLD,Gold,Commodity,2790.8
+2026-04-28,GOLD,Gold,Commodity,2788.96
+2026-04-29,GOLD,Gold,Commodity,2824.27
+2026-04-30,GOLD,Gold,Commodity,2830.03
+2026-05-01,GOLD,Gold,Commodity,2833.93
+2026-05-04,GOLD,Gold,Commodity,2845.27
+2026-05-05,GOLD,Gold,Commodity,2834.5
+2026-05-06,GOLD,Gold,Commodity,2810.31
+2026-05-07,GOLD,Gold,Commodity,2848.74
+2026-05-08,GOLD,Gold,Commodity,2870.72
+2025-05-12,WTI,WTI Oil,Commodity,77.14
+2025-05-13,WTI,WTI Oil,Commodity,77.28
+2025-05-14,WTI,WTI Oil,Commodity,77.87
+2025-05-15,WTI,WTI Oil,Commodity,77.43
+2025-05-16,WTI,WTI Oil,Commodity,78.78
+2025-05-19,WTI,WTI Oil,Commodity,78.33
+2025-05-20,WTI,WTI Oil,Commodity,79.29
+2025-05-21,WTI,WTI Oil,Commodity,78.72
+2025-05-22,WTI,WTI Oil,Commodity,79.22
+2025-05-23,WTI,WTI Oil,Commodity,80.73
+2025-05-26,WTI,WTI Oil,Commodity,81.22
+2025-05-27,WTI,WTI Oil,Commodity,80.78
+2025-05-28,WTI,WTI Oil,Commodity,81.03
+2025-05-29,WTI,WTI Oil,Commodity,81.78
+2025-05-30,WTI,WTI Oil,Commodity,81.4
+2025-06-02,WTI,WTI Oil,Commodity,81.06
+2025-06-03,WTI,WTI Oil,Commodity,82.82
+2025-06-04,WTI,WTI Oil,Commodity,84.26
+2025-06-05,WTI,WTI Oil,Commodity,83.64
+2025-06-06,WTI,WTI Oil,Commodity,82.37
+2025-06-09,WTI,WTI Oil,Commodity,81.15
+2025-06-10,WTI,WTI Oil,Commodity,80.12
+2025-06-11,WTI,WTI Oil,Commodity,79.9
+2025-06-12,WTI,WTI Oil,Commodity,79.88
+2025-06-13,WTI,WTI Oil,Commodity,78.61
+2025-06-16,WTI,WTI Oil,Commodity,78.81
+2025-06-17,WTI,WTI Oil,Commodity,76.12
+2025-06-18,WTI,WTI Oil,Commodity,76.3
+2025-06-19,WTI,WTI Oil,Commodity,77.82
+2025-06-20,WTI,WTI Oil,Commodity,76.74
+2025-06-23,WTI,WTI Oil,Commodity,74.14
+2025-06-24,WTI,WTI Oil,Commodity,74.34
+2025-06-25,WTI,WTI Oil,Commodity,75.02
+2025-06-26,WTI,WTI Oil,Commodity,74.7
+2025-06-27,WTI,WTI Oil,Commodity,74.96
+2025-06-30,WTI,WTI Oil,Commodity,76.17
+2025-07-01,WTI,WTI Oil,Commodity,77.76
+2025-07-02,WTI,WTI Oil,Commodity,78.37
+2025-07-03,WTI,WTI Oil,Commodity,77.25
+2025-07-04,WTI,WTI Oil,Commodity,77.46
+2025-07-07,WTI,WTI Oil,Commodity,76.57
+2025-07-08,WTI,WTI Oil,Commodity,76.6
+2025-07-09,WTI,WTI Oil,Commodity,76.42
+2025-07-10,WTI,WTI Oil,Commodity,75.94
+2025-07-11,WTI,WTI Oil,Commodity,77.37
+2025-07-14,WTI,WTI Oil,Commodity,77.19
+2025-07-15,WTI,WTI Oil,Commodity,75.85
+2025-07-16,WTI,WTI Oil,Commodity,76.23
+2025-07-17,WTI,WTI Oil,Commodity,76.89
+2025-07-18,WTI,WTI Oil,Commodity,76.96
+2025-07-21,WTI,WTI Oil,Commodity,76.27
+2025-07-22,WTI,WTI Oil,Commodity,75.89
+2025-07-23,WTI,WTI Oil,Commodity,75.38
+2025-07-24,WTI,WTI Oil,Commodity,74.94
+2025-07-25,WTI,WTI Oil,Commodity,74.32
+2025-07-28,WTI,WTI Oil,Commodity,74.13
+2025-07-29,WTI,WTI Oil,Commodity,72.94
+2025-07-30,WTI,WTI Oil,Commodity,73.16
+2025-07-31,WTI,WTI Oil,Commodity,72.47
+2025-08-01,WTI,WTI Oil,Commodity,73.24
+2025-08-04,WTI,WTI Oil,Commodity,73.57
+2025-08-05,WTI,WTI Oil,Commodity,74.9
+2025-08-06,WTI,WTI Oil,Commodity,73.67
+2025-08-07,WTI,WTI Oil,Commodity,74.91
+2025-08-08,WTI,WTI Oil,Commodity,74.79
+2025-08-11,WTI,WTI Oil,Commodity,75.33
+2025-08-12,WTI,WTI Oil,Commodity,76.12
+2025-08-13,WTI,WTI Oil,Commodity,76.98
+2025-08-14,WTI,WTI Oil,Commodity,77.02
+2025-08-15,WTI,WTI Oil,Commodity,77.42
+2025-08-18,WTI,WTI Oil,Commodity,77.31
+2025-08-19,WTI,WTI Oil,Commodity,77.96
+2025-08-20,WTI,WTI Oil,Commodity,77.1
+2025-08-21,WTI,WTI Oil,Commodity,77.44
+2025-08-22,WTI,WTI Oil,Commodity,78.84
+2025-08-25,WTI,WTI Oil,Commodity,80.71
+2025-08-26,WTI,WTI Oil,Commodity,81.71
+2025-08-27,WTI,WTI Oil,Commodity,83.1
+2025-08-28,WTI,WTI Oil,Commodity,83.59
+2025-08-29,WTI,WTI Oil,Commodity,84.61
+2025-09-01,WTI,WTI Oil,Commodity,86.54
+2025-09-02,WTI,WTI Oil,Commodity,86.44
+2025-09-03,WTI,WTI Oil,Commodity,84.75
+2025-09-04,WTI,WTI Oil,Commodity,84.54
+2025-09-05,WTI,WTI Oil,Commodity,84.68
+2025-09-08,WTI,WTI Oil,Commodity,83.8
+2025-09-09,WTI,WTI Oil,Commodity,82.56
+2025-09-10,WTI,WTI Oil,Commodity,82.03
+2025-09-11,WTI,WTI Oil,Commodity,80.78
+2025-09-12,WTI,WTI Oil,Commodity,81.62
+2025-09-15,WTI,WTI Oil,Commodity,83.25
+2025-09-16,WTI,WTI Oil,Commodity,83.89
+2025-09-17,WTI,WTI Oil,Commodity,82.45
+2025-09-18,WTI,WTI Oil,Commodity,82.62
+2025-09-19,WTI,WTI Oil,Commodity,81.73
+2025-09-22,WTI,WTI Oil,Commodity,81.97
+2025-09-23,WTI,WTI Oil,Commodity,81.13
+2025-09-24,WTI,WTI Oil,Commodity,82.06
+2025-09-25,WTI,WTI Oil,Commodity,82.72
+2025-09-26,WTI,WTI Oil,Commodity,82.38
+2025-09-29,WTI,WTI Oil,Commodity,82.85
+2025-09-30,WTI,WTI Oil,Commodity,82.89
+2025-10-01,WTI,WTI Oil,Commodity,84.59
+2025-10-02,WTI,WTI Oil,Commodity,82.64
+2025-10-03,WTI,WTI Oil,Commodity,83.03
+2025-10-06,WTI,WTI Oil,Commodity,84.26
+2025-10-07,WTI,WTI Oil,Commodity,83.88
+2025-10-08,WTI,WTI Oil,Commodity,83.37
+2025-10-09,WTI,WTI Oil,Commodity,83.54
+2025-10-10,WTI,WTI Oil,Commodity,82.61
+2025-10-13,WTI,WTI Oil,Commodity,82.08
+2025-10-14,WTI,WTI Oil,Commodity,81.07
+2025-10-15,WTI,WTI Oil,Commodity,80.91
+2025-10-16,WTI,WTI Oil,Commodity,78.88
+2025-10-17,WTI,WTI Oil,Commodity,78.32
+2025-10-20,WTI,WTI Oil,Commodity,78.86
+2025-10-21,WTI,WTI Oil,Commodity,78.52
+2025-10-22,WTI,WTI Oil,Commodity,78.15
+2025-10-23,WTI,WTI Oil,Commodity,79.01
+2025-10-24,WTI,WTI Oil,Commodity,80.53
+2025-10-27,WTI,WTI Oil,Commodity,79.84
+2025-10-28,WTI,WTI Oil,Commodity,81.03
+2025-10-29,WTI,WTI Oil,Commodity,79.36
+2025-10-30,WTI,WTI Oil,Commodity,78.58
+2025-10-31,WTI,WTI Oil,Commodity,79.12
+2025-11-03,WTI,WTI Oil,Commodity,79.41
+2025-11-04,WTI,WTI Oil,Commodity,79.56
+2025-11-05,WTI,WTI Oil,Commodity,80.42
+2025-11-06,WTI,WTI Oil,Commodity,80.27
+2025-11-07,WTI,WTI Oil,Commodity,81.05
+2025-11-10,WTI,WTI Oil,Commodity,80.62
+2025-11-11,WTI,WTI Oil,Commodity,80.07
+2025-11-12,WTI,WTI Oil,Commodity,78.31
+2025-11-13,WTI,WTI Oil,Commodity,79.0
+2025-11-14,WTI,WTI Oil,Commodity,78.23
+2025-11-17,WTI,WTI Oil,Commodity,79.23
+2025-11-18,WTI,WTI Oil,Commodity,80.24
+2025-11-19,WTI,WTI Oil,Commodity,80.08
+2025-11-20,WTI,WTI Oil,Commodity,80.22
+2025-11-21,WTI,WTI Oil,Commodity,80.47
+2025-11-24,WTI,WTI Oil,Commodity,80.32
+2025-11-25,WTI,WTI Oil,Commodity,78.97
+2025-11-26,WTI,WTI Oil,Commodity,80.4
+2025-11-27,WTI,WTI Oil,Commodity,79.91
+2025-11-28,WTI,WTI Oil,Commodity,80.47
+2025-12-01,WTI,WTI Oil,Commodity,80.81
+2025-12-02,WTI,WTI Oil,Commodity,81.14
+2025-12-03,WTI,WTI Oil,Commodity,81.41
+2025-12-04,WTI,WTI Oil,Commodity,82.36
+2025-12-05,WTI,WTI Oil,Commodity,81.55
+2025-12-08,WTI,WTI Oil,Commodity,82.57
+2025-12-09,WTI,WTI Oil,Commodity,82.79
+2025-12-10,WTI,WTI Oil,Commodity,82.87
+2025-12-11,WTI,WTI Oil,Commodity,82.51
+2025-12-12,WTI,WTI Oil,Commodity,82.51
+2025-12-15,WTI,WTI Oil,Commodity,83.13
+2025-12-16,WTI,WTI Oil,Commodity,82.0
+2025-12-17,WTI,WTI Oil,Commodity,80.35
+2025-12-18,WTI,WTI Oil,Commodity,80.12
+2025-12-19,WTI,WTI Oil,Commodity,80.83
+2025-12-22,WTI,WTI Oil,Commodity,80.57
+2025-12-23,WTI,WTI Oil,Commodity,81.93
+2025-12-24,WTI,WTI Oil,Commodity,83.23
+2025-12-25,WTI,WTI Oil,Commodity,84.66
+2025-12-26,WTI,WTI Oil,Commodity,86.16
+2025-12-29,WTI,WTI Oil,Commodity,86.45
+2025-12-30,WTI,WTI Oil,Commodity,87.06
+2025-12-31,WTI,WTI Oil,Commodity,86.36
+2026-01-01,WTI,WTI Oil,Commodity,83.59
+2026-01-02,WTI,WTI Oil,Commodity,84.01
+2026-01-05,WTI,WTI Oil,Commodity,83.24
+2026-01-06,WTI,WTI Oil,Commodity,83.04
+2026-01-07,WTI,WTI Oil,Commodity,80.57
+2026-01-08,WTI,WTI Oil,Commodity,81.44
+2026-01-09,WTI,WTI Oil,Commodity,81.24
+2026-01-12,WTI,WTI Oil,Commodity,80.65
+2026-01-13,WTI,WTI Oil,Commodity,79.53
+2026-01-14,WTI,WTI Oil,Commodity,78.74
+2026-01-15,WTI,WTI Oil,Commodity,77.93
+2026-01-16,WTI,WTI Oil,Commodity,77.0
+2026-01-19,WTI,WTI Oil,Commodity,75.68
+2026-01-20,WTI,WTI Oil,Commodity,75.47
+2026-01-21,WTI,WTI Oil,Commodity,75.14
+2026-01-22,WTI,WTI Oil,Commodity,75.9
+2026-01-23,WTI,WTI Oil,Commodity,74.27
+2026-01-26,WTI,WTI Oil,Commodity,73.85
+2026-01-27,WTI,WTI Oil,Commodity,73.03
+2026-01-28,WTI,WTI Oil,Commodity,73.3
+2026-01-29,WTI,WTI Oil,Commodity,73.23
+2026-01-30,WTI,WTI Oil,Commodity,73.94
+2026-02-02,WTI,WTI Oil,Commodity,75.51
+2026-02-03,WTI,WTI Oil,Commodity,75.46
+2026-02-04,WTI,WTI Oil,Commodity,75.87
+2026-02-05,WTI,WTI Oil,Commodity,75.13
+2026-02-06,WTI,WTI Oil,Commodity,74.95
+2026-02-09,WTI,WTI Oil,Commodity,74.91
+2026-02-10,WTI,WTI Oil,Commodity,76.77
+2026-02-11,WTI,WTI Oil,Commodity,75.65
+2026-02-12,WTI,WTI Oil,Commodity,75.47
+2026-02-13,WTI,WTI Oil,Commodity,75.42
+2026-02-16,WTI,WTI Oil,Commodity,74.68
+2026-02-17,WTI,WTI Oil,Commodity,74.93
+2026-02-18,WTI,WTI Oil,Commodity,74.88
+2026-02-19,WTI,WTI Oil,Commodity,74.92
+2026-02-20,WTI,WTI Oil,Commodity,74.21
+2026-02-23,WTI,WTI Oil,Commodity,74.81
+2026-02-24,WTI,WTI Oil,Commodity,73.91
+2026-02-25,WTI,WTI Oil,Commodity,73.53
+2026-02-26,WTI,WTI Oil,Commodity,74.22
+2026-02-27,WTI,WTI Oil,Commodity,75.41
+2026-03-02,WTI,WTI Oil,Commodity,74.68
+2026-03-03,WTI,WTI Oil,Commodity,75.18
+2026-03-04,WTI,WTI Oil,Commodity,75.05
+2026-03-05,WTI,WTI Oil,Commodity,75.94
+2026-03-06,WTI,WTI Oil,Commodity,76.0
+2026-03-09,WTI,WTI Oil,Commodity,77.5
+2026-03-10,WTI,WTI Oil,Commodity,78.88
+2026-03-11,WTI,WTI Oil,Commodity,77.92
+2026-03-12,WTI,WTI Oil,Commodity,77.57
+2026-03-13,WTI,WTI Oil,Commodity,76.84
+2026-03-16,WTI,WTI Oil,Commodity,76.73
+2026-03-17,WTI,WTI Oil,Commodity,75.02
+2026-03-18,WTI,WTI Oil,Commodity,73.49
+2026-03-19,WTI,WTI Oil,Commodity,74.36
+2026-03-20,WTI,WTI Oil,Commodity,74.64
+2026-03-23,WTI,WTI Oil,Commodity,75.29
+2026-03-24,WTI,WTI Oil,Commodity,74.46
+2026-03-25,WTI,WTI Oil,Commodity,73.5
+2026-03-26,WTI,WTI Oil,Commodity,73.31
+2026-03-27,WTI,WTI Oil,Commodity,74.52
+2026-03-30,WTI,WTI Oil,Commodity,74.58
+2026-03-31,WTI,WTI Oil,Commodity,74.73
+2026-04-01,WTI,WTI Oil,Commodity,75.79
+2026-04-02,WTI,WTI Oil,Commodity,76.13
+2026-04-03,WTI,WTI Oil,Commodity,76.3
+2026-04-06,WTI,WTI Oil,Commodity,76.69
+2026-04-07,WTI,WTI Oil,Commodity,76.52
+2026-04-08,WTI,WTI Oil,Commodity,77.97
+2026-04-09,WTI,WTI Oil,Commodity,77.88
+2026-04-10,WTI,WTI Oil,Commodity,77.22
+2026-04-13,WTI,WTI Oil,Commodity,77.86
+2026-04-14,WTI,WTI Oil,Commodity,78.76
+2026-04-15,WTI,WTI Oil,Commodity,78.33
+2026-04-16,WTI,WTI Oil,Commodity,79.03
+2026-04-17,WTI,WTI Oil,Commodity,80.07
+2026-04-20,WTI,WTI Oil,Commodity,76.87
+2026-04-21,WTI,WTI Oil,Commodity,75.31
+2026-04-22,WTI,WTI Oil,Commodity,75.69
+2026-04-23,WTI,WTI Oil,Commodity,74.87
+2026-04-24,WTI,WTI Oil,Commodity,76.41
+2026-04-27,WTI,WTI Oil,Commodity,76.73
+2026-04-28,WTI,WTI Oil,Commodity,76.66
+2026-04-29,WTI,WTI Oil,Commodity,76.75
+2026-04-30,WTI,WTI Oil,Commodity,76.42
+2026-05-01,WTI,WTI Oil,Commodity,75.86
+2026-05-04,WTI,WTI Oil,Commodity,76.0
+2026-05-05,WTI,WTI Oil,Commodity,76.94
+2026-05-06,WTI,WTI Oil,Commodity,75.54
+2026-05-07,WTI,WTI Oil,Commodity,75.78
+2026-05-08,WTI,WTI Oil,Commodity,75.4
+2025-05-12,COPPER,Copper,Commodity,4.3543
+2025-05-13,COPPER,Copper,Commodity,4.3222
+2025-05-14,COPPER,Copper,Commodity,4.3292
+2025-05-15,COPPER,Copper,Commodity,4.2838
+2025-05-16,COPPER,Copper,Commodity,4.284
+2025-05-19,COPPER,Copper,Commodity,4.274
+2025-05-20,COPPER,Copper,Commodity,4.2042
+2025-05-21,COPPER,Copper,Commodity,4.2233
+2025-05-22,COPPER,Copper,Commodity,4.1061
+2025-05-23,COPPER,Copper,Commodity,4.0924
+2025-05-26,COPPER,Copper,Commodity,4.0331
+2025-05-27,COPPER,Copper,Commodity,4.0454
+2025-05-28,COPPER,Copper,Commodity,4.0338
+2025-05-29,COPPER,Copper,Commodity,4.0688
+2025-05-30,COPPER,Copper,Commodity,4.0628
+2025-06-02,COPPER,Copper,Commodity,4.0564
+2025-06-03,COPPER,Copper,Commodity,4.1043
+2025-06-04,COPPER,Copper,Commodity,4.0877
+2025-06-05,COPPER,Copper,Commodity,4.089
+2025-06-06,COPPER,Copper,Commodity,4.15
+2025-06-09,COPPER,Copper,Commodity,4.1802
+2025-06-10,COPPER,Copper,Commodity,4.2658
+2025-06-11,COPPER,Copper,Commodity,4.2883
+2025-06-12,COPPER,Copper,Commodity,4.2686
+2025-06-13,COPPER,Copper,Commodity,4.3175
+2025-06-16,COPPER,Copper,Commodity,4.3603
+2025-06-17,COPPER,Copper,Commodity,4.3516
+2025-06-18,COPPER,Copper,Commodity,4.3782
+2025-06-19,COPPER,Copper,Commodity,4.3777
+2025-06-20,COPPER,Copper,Commodity,4.4027
+2025-06-23,COPPER,Copper,Commodity,4.4073
+2025-06-24,COPPER,Copper,Commodity,4.4047
+2025-06-25,COPPER,Copper,Commodity,4.4822
+2025-06-26,COPPER,Copper,Commodity,4.5058
+2025-06-27,COPPER,Copper,Commodity,4.4489
+2025-06-30,COPPER,Copper,Commodity,4.4612
+2025-07-01,COPPER,Copper,Commodity,4.4509
+2025-07-02,COPPER,Copper,Commodity,4.4677
+2025-07-03,COPPER,Copper,Commodity,4.4812
+2025-07-04,COPPER,Copper,Commodity,4.5004
+2025-07-07,COPPER,Copper,Commodity,4.4267
+2025-07-08,COPPER,Copper,Commodity,4.3598
+2025-07-09,COPPER,Copper,Commodity,4.4233
+2025-07-10,COPPER,Copper,Commodity,4.4245
+2025-07-11,COPPER,Copper,Commodity,4.4859
+2025-07-14,COPPER,Copper,Commodity,4.5117
+2025-07-15,COPPER,Copper,Commodity,4.4897
+2025-07-16,COPPER,Copper,Commodity,4.4158
+2025-07-17,COPPER,Copper,Commodity,4.4401
+2025-07-18,COPPER,Copper,Commodity,4.4647
+2025-07-21,COPPER,Copper,Commodity,4.5444
+2025-07-22,COPPER,Copper,Commodity,4.5366
+2025-07-23,COPPER,Copper,Commodity,4.5412
+2025-07-24,COPPER,Copper,Commodity,4.4602
+2025-07-25,COPPER,Copper,Commodity,4.4341
+2025-07-28,COPPER,Copper,Commodity,4.4457
+2025-07-29,COPPER,Copper,Commodity,4.4307
+2025-07-30,COPPER,Copper,Commodity,4.3925
+2025-07-31,COPPER,Copper,Commodity,4.4551
+2025-08-01,COPPER,Copper,Commodity,4.5266
+2025-08-04,COPPER,Copper,Commodity,4.4783
+2025-08-05,COPPER,Copper,Commodity,4.4826
+2025-08-06,COPPER,Copper,Commodity,4.4632
+2025-08-07,COPPER,Copper,Commodity,4.529
+2025-08-08,COPPER,Copper,Commodity,4.5392
+2025-08-11,COPPER,Copper,Commodity,4.5657
+2025-08-12,COPPER,Copper,Commodity,4.5221
+2025-08-13,COPPER,Copper,Commodity,4.5812
+2025-08-14,COPPER,Copper,Commodity,4.5664
+2025-08-15,COPPER,Copper,Commodity,4.6503
+2025-08-18,COPPER,Copper,Commodity,4.6998
+2025-08-19,COPPER,Copper,Commodity,4.6677
+2025-08-20,COPPER,Copper,Commodity,4.6908
+2025-08-21,COPPER,Copper,Commodity,4.7005
+2025-08-22,COPPER,Copper,Commodity,4.6883
+2025-08-25,COPPER,Copper,Commodity,4.7217
+2025-08-26,COPPER,Copper,Commodity,4.7185
+2025-08-27,COPPER,Copper,Commodity,4.7179
+2025-08-28,COPPER,Copper,Commodity,4.686
+2025-08-29,COPPER,Copper,Commodity,4.649
+2025-09-01,COPPER,Copper,Commodity,4.6504
+2025-09-02,COPPER,Copper,Commodity,4.6566
+2025-09-03,COPPER,Copper,Commodity,4.7045
+2025-09-04,COPPER,Copper,Commodity,4.6385
+2025-09-05,COPPER,Copper,Commodity,4.6415
+2025-09-08,COPPER,Copper,Commodity,4.7132
+2025-09-09,COPPER,Copper,Commodity,4.679
+2025-09-10,COPPER,Copper,Commodity,4.628
+2025-09-11,COPPER,Copper,Commodity,4.5829
+2025-09-12,COPPER,Copper,Commodity,4.6171
+2025-09-15,COPPER,Copper,Commodity,4.5565
+2025-09-16,COPPER,Copper,Commodity,4.5554
+2025-09-17,COPPER,Copper,Commodity,4.5229
+2025-09-18,COPPER,Copper,Commodity,4.495
+2025-09-19,COPPER,Copper,Commodity,4.4794
+2025-09-22,COPPER,Copper,Commodity,4.4609
+2025-09-23,COPPER,Copper,Commodity,4.4429
+2025-09-24,COPPER,Copper,Commodity,4.4389
+2025-09-25,COPPER,Copper,Commodity,4.4494
+2025-09-26,COPPER,Copper,Commodity,4.4279
+2025-09-29,COPPER,Copper,Commodity,4.4475
+2025-09-30,COPPER,Copper,Commodity,4.425
+2025-10-01,COPPER,Copper,Commodity,4.4039
+2025-10-02,COPPER,Copper,Commodity,4.4049
+2025-10-03,COPPER,Copper,Commodity,4.3285
+2025-10-06,COPPER,Copper,Commodity,4.2924
+2025-10-07,COPPER,Copper,Commodity,4.2632
+2025-10-08,COPPER,Copper,Commodity,4.2193
+2025-10-09,COPPER,Copper,Commodity,4.2093
+2025-10-10,COPPER,Copper,Commodity,4.1784
+2025-10-13,COPPER,Copper,Commodity,4.1404
+2025-10-14,COPPER,Copper,Commodity,4.1827
+2025-10-15,COPPER,Copper,Commodity,4.2701
+2025-10-16,COPPER,Copper,Commodity,4.3131
+2025-10-17,COPPER,Copper,Commodity,4.3266
+2025-10-20,COPPER,Copper,Commodity,4.376
+2025-10-21,COPPER,Copper,Commodity,4.3907
+2025-10-22,COPPER,Copper,Commodity,4.3803
+2025-10-23,COPPER,Copper,Commodity,4.3865
+2025-10-24,COPPER,Copper,Commodity,4.3731
+2025-10-27,COPPER,Copper,Commodity,4.2782
+2025-10-28,COPPER,Copper,Commodity,4.2438
+2025-10-29,COPPER,Copper,Commodity,4.2103
+2025-10-30,COPPER,Copper,Commodity,4.2325
+2025-10-31,COPPER,Copper,Commodity,4.2141
+2025-11-03,COPPER,Copper,Commodity,4.1403
+2025-11-04,COPPER,Copper,Commodity,4.1413
+2025-11-05,COPPER,Copper,Commodity,4.1554
+2025-11-06,COPPER,Copper,Commodity,4.1897
+2025-11-07,COPPER,Copper,Commodity,4.2074
+2025-11-10,COPPER,Copper,Commodity,4.3105
+2025-11-11,COPPER,Copper,Commodity,4.2758
+2025-11-12,COPPER,Copper,Commodity,4.3349
+2025-11-13,COPPER,Copper,Commodity,4.3776
+2025-11-14,COPPER,Copper,Commodity,4.3528
+2025-11-17,COPPER,Copper,Commodity,4.3502
+2025-11-18,COPPER,Copper,Commodity,4.3207
+2025-11-19,COPPER,Copper,Commodity,4.3184
+2025-11-20,COPPER,Copper,Commodity,4.3023
+2025-11-21,COPPER,Copper,Commodity,4.2863
+2025-11-24,COPPER,Copper,Commodity,4.2891
+2025-11-25,COPPER,Copper,Commodity,4.2478
+2025-11-26,COPPER,Copper,Commodity,4.2986
+2025-11-27,COPPER,Copper,Commodity,4.3394
+2025-11-28,COPPER,Copper,Commodity,4.3124
+2025-12-01,COPPER,Copper,Commodity,4.3526
+2025-12-02,COPPER,Copper,Commodity,4.3099
+2025-12-03,COPPER,Copper,Commodity,4.236
+2025-12-04,COPPER,Copper,Commodity,4.2522
+2025-12-05,COPPER,Copper,Commodity,4.2783
+2025-12-08,COPPER,Copper,Commodity,4.2494
+2025-12-09,COPPER,Copper,Commodity,4.2745
+2025-12-10,COPPER,Copper,Commodity,4.3609
+2025-12-11,COPPER,Copper,Commodity,4.4949
+2025-12-12,COPPER,Copper,Commodity,4.4583
+2025-12-15,COPPER,Copper,Commodity,4.4753
+2025-12-16,COPPER,Copper,Commodity,4.4227
+2025-12-17,COPPER,Copper,Commodity,4.5502
+2025-12-18,COPPER,Copper,Commodity,4.5326
+2025-12-19,COPPER,Copper,Commodity,4.5736
+2025-12-22,COPPER,Copper,Commodity,4.5799
+2025-12-23,COPPER,Copper,Commodity,4.5333
+2025-12-24,COPPER,Copper,Commodity,4.5256
+2025-12-25,COPPER,Copper,Commodity,4.4658
+2025-12-26,COPPER,Copper,Commodity,4.4386
+2025-12-29,COPPER,Copper,Commodity,4.4279
+2025-12-30,COPPER,Copper,Commodity,4.439
+2025-12-31,COPPER,Copper,Commodity,4.339
+2026-01-01,COPPER,Copper,Commodity,4.337
+2026-01-02,COPPER,Copper,Commodity,4.4483
+2026-01-05,COPPER,Copper,Commodity,4.4064
+2026-01-06,COPPER,Copper,Commodity,4.4211
+2026-01-07,COPPER,Copper,Commodity,4.4026
+2026-01-08,COPPER,Copper,Commodity,4.2784
+2026-01-09,COPPER,Copper,Commodity,4.2357
+2026-01-12,COPPER,Copper,Commodity,4.2065
+2026-01-13,COPPER,Copper,Commodity,4.2418
+2026-01-14,COPPER,Copper,Commodity,4.2398
+2026-01-15,COPPER,Copper,Commodity,4.2298
+2026-01-16,COPPER,Copper,Commodity,4.2575
+2026-01-19,COPPER,Copper,Commodity,4.2622
+2026-01-20,COPPER,Copper,Commodity,4.2541
+2026-01-21,COPPER,Copper,Commodity,4.2814
+2026-01-22,COPPER,Copper,Commodity,4.2213
+2026-01-23,COPPER,Copper,Commodity,4.2113
+2026-01-26,COPPER,Copper,Commodity,4.2627
+2026-01-27,COPPER,Copper,Commodity,4.1699
+2026-01-28,COPPER,Copper,Commodity,4.1354
+2026-01-29,COPPER,Copper,Commodity,4.1403
+2026-01-30,COPPER,Copper,Commodity,4.1481
+2026-02-02,COPPER,Copper,Commodity,4.129
+2026-02-03,COPPER,Copper,Commodity,4.1415
+2026-02-04,COPPER,Copper,Commodity,4.0996
+2026-02-05,COPPER,Copper,Commodity,4.1345
+2026-02-06,COPPER,Copper,Commodity,4.1372
+2026-02-09,COPPER,Copper,Commodity,4.207
+2026-02-10,COPPER,Copper,Commodity,4.2371
+2026-02-11,COPPER,Copper,Commodity,4.255
+2026-02-12,COPPER,Copper,Commodity,4.3097
+2026-02-13,COPPER,Copper,Commodity,4.2695
+2026-02-16,COPPER,Copper,Commodity,4.2514
+2026-02-17,COPPER,Copper,Commodity,4.1715
+2026-02-18,COPPER,Copper,Commodity,4.2025
+2026-02-19,COPPER,Copper,Commodity,4.2666
+2026-02-20,COPPER,Copper,Commodity,4.2405
+2026-02-23,COPPER,Copper,Commodity,4.1836
+2026-02-24,COPPER,Copper,Commodity,4.2255
+2026-02-25,COPPER,Copper,Commodity,4.1891
+2026-02-26,COPPER,Copper,Commodity,4.1629
+2026-02-27,COPPER,Copper,Commodity,4.2221
+2026-03-02,COPPER,Copper,Commodity,4.202
+2026-03-03,COPPER,Copper,Commodity,4.1893
+2026-03-04,COPPER,Copper,Commodity,4.2521
+2026-03-05,COPPER,Copper,Commodity,4.2726
+2026-03-06,COPPER,Copper,Commodity,4.2225
+2026-03-09,COPPER,Copper,Commodity,4.2817
+2026-03-10,COPPER,Copper,Commodity,4.2027
+2026-03-11,COPPER,Copper,Commodity,4.2409
+2026-03-12,COPPER,Copper,Commodity,4.2576
+2026-03-13,COPPER,Copper,Commodity,4.2313
+2026-03-16,COPPER,Copper,Commodity,4.1946
+2026-03-17,COPPER,Copper,Commodity,4.1442
+2026-03-18,COPPER,Copper,Commodity,4.2124
+2026-03-19,COPPER,Copper,Commodity,4.2143
+2026-03-20,COPPER,Copper,Commodity,4.1844
+2026-03-23,COPPER,Copper,Commodity,4.2053
+2026-03-24,COPPER,Copper,Commodity,4.253
+2026-03-25,COPPER,Copper,Commodity,4.2637
+2026-03-26,COPPER,Copper,Commodity,4.2907
+2026-03-27,COPPER,Copper,Commodity,4.3291
+2026-03-30,COPPER,Copper,Commodity,4.3291
+2026-03-31,COPPER,Copper,Commodity,4.3405
+2026-04-01,COPPER,Copper,Commodity,4.3333
+2026-04-02,COPPER,Copper,Commodity,4.2882
+2026-04-03,COPPER,Copper,Commodity,4.2319
+2026-04-06,COPPER,Copper,Commodity,4.2492
+2026-04-07,COPPER,Copper,Commodity,4.2175
+2026-04-08,COPPER,Copper,Commodity,4.2151
+2026-04-09,COPPER,Copper,Commodity,4.2032
+2026-04-10,COPPER,Copper,Commodity,4.2427
+2026-04-13,COPPER,Copper,Commodity,4.2534
+2026-04-14,COPPER,Copper,Commodity,4.2653
+2026-04-15,COPPER,Copper,Commodity,4.2521
+2026-04-16,COPPER,Copper,Commodity,4.2453
+2026-04-17,COPPER,Copper,Commodity,4.23
+2026-04-20,COPPER,Copper,Commodity,4.2398
+2026-04-21,COPPER,Copper,Commodity,4.166
+2026-04-22,COPPER,Copper,Commodity,4.1645
+2026-04-23,COPPER,Copper,Commodity,4.1793
+2026-04-24,COPPER,Copper,Commodity,4.1952
+2026-04-27,COPPER,Copper,Commodity,4.1495
+2026-04-28,COPPER,Copper,Commodity,4.1315
+2026-04-29,COPPER,Copper,Commodity,4.1154
+2026-04-30,COPPER,Copper,Commodity,4.0927
+2026-05-01,COPPER,Copper,Commodity,4.0425
+2026-05-04,COPPER,Copper,Commodity,3.9982
+2026-05-05,COPPER,Copper,Commodity,3.9981
+2026-05-06,COPPER,Copper,Commodity,4.0131
+2026-05-07,COPPER,Copper,Commodity,4.0186
+2026-05-08,COPPER,Copper,Commodity,3.9831
